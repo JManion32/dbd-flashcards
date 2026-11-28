@@ -17,7 +17,6 @@ const { killerPerks, killerAddOns, survivorPerks, survivorAddOns } = useData();
             type="perk"
             :game-items="killerPerks"
         />
-        <hr class="home-bottom-divider" />
         <HomeSection
             id="killer-addons"
             title="Killer Add-Ons"
@@ -25,7 +24,6 @@ const { killerPerks, killerAddOns, survivorPerks, survivorAddOns } = useData();
             type="add-on"
             :game-items="killerAddOns"
         />
-        <hr class="home-bottom-divider" />
         <HomeSection
             id="survivor-perks"
             title="Survivor Perks"
@@ -33,7 +31,6 @@ const { killerPerks, killerAddOns, survivorPerks, survivorAddOns } = useData();
             type="perk"
             :game-items="survivorPerks"
         />
-        <hr class="home-bottom-divider" />
         <HomeSection
             id="survivor-addons"
             title="Survivor Add-Ons"
@@ -41,9 +38,7 @@ const { killerPerks, killerAddOns, survivorPerks, survivorAddOns } = useData();
             type="add-on"
             :game-items="survivorAddOns"
         />
-        <hr class="home-bottom-divider" />
         <TestKnowledge />
-        <hr class="home-bottom-divider" />
         <HomeAbout id="home-about" />
     </div>
 </template>
@@ -53,7 +48,7 @@ const { killerPerks, killerAddOns, survivorPerks, survivorAddOns } = useData();
     flex-direction: column;
     align-items: center;
     width: 100%;
-    gap: 2rem;
+    gap: 1rem;
 }
 .home-bottom-divider {
     border: none;
