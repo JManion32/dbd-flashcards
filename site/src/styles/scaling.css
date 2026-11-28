@@ -14,6 +14,7 @@
     --home-section-width: 85%;
     --home-section-header: 1.5rem;
     --home-section-search: 12rem;
+    --home-container-gap: 0;
 
     /* Modal */
     --modal-padding: 1rem;
@@ -89,6 +90,7 @@
         --home-section-width: 70%;
         --home-section-header: 2rem;
         --home-section-search: 16rem;
+        --home-container-gap: 1rem;
 
         /* Modal */
         --modal-width: 44rem;

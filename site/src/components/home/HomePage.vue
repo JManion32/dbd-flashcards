@@ -48,7 +48,7 @@ const { killerPerks, killerAddOns, survivorPerks, survivorAddOns } = useData();
     flex-direction: column;
     align-items: center;
     width: 100%;
-    gap: 1rem;
+    gap: var(--home-container-gap);
 }
 .home-bottom-divider {
     border: none;
