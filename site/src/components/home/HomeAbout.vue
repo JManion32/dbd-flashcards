@@ -60,7 +60,7 @@ const isVisible = useRevealOnScroll(sectionRef);
                     target="_blank"
                     rel="noopener noreferrer"
                 >
-                    Watch on Twitch ➞
+                    twitch.tv/the_jman32 ➞
                 </a>
             </div>
         </div>
@@ -77,7 +77,7 @@ const isVisible = useRevealOnScroll(sectionRef);
     width: var(--home-section-width);
     display: flex;
     flex-direction: column;
-    margin-bottom: 7rem;
+    margin-bottom: 6rem;
 }
 
 .home-about-header {
@@ -157,7 +157,7 @@ const isVisible = useRevealOnScroll(sectionRef);
 }
 
 .home-about-disclaimer {
-    margin: 1.5rem 0 0;
+    margin: 2.5rem 0 0 0;
     text-align: center;
     font-size: 0.85rem;
     font-style: italic;
