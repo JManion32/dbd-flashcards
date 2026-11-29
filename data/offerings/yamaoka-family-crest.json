@@ -1,0 +1,24 @@
+{
+    "name": "Yamaoka Family Crest",
+    "id": "yamaoka-family-crest",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Rare",
+    "owner": "Realm",
+    "description": [
+        {
+            "type": "text",
+            "content": "Tremendously increases the chance of being sent to Yamaoka Estate."
+        },
+        {
+            "type": "text",
+            "content": "Does not stack."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"You never leave a broken home. You only run away until the memories stop haunting you.\"",
+    "version": "10.3.0"
+}

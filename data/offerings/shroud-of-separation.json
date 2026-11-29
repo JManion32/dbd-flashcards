@@ -1,0 +1,20 @@
+{
+    "name": "Shroud of Separation",
+    "id": "shroud-of-separation",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Very Rare",
+    "owner": "Shroud",
+    "description": [
+        {
+            "type": "text",
+            "content": "All Survivors start the Trial separated."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"A thin black shroud which is falling apart.\"",
+    "version": "10.3.0"
+}

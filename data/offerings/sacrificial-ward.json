@@ -1,0 +1,20 @@
+{
+    "name": "Sacrificial Ward",
+    "id": "sacrificial-ward",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Common",
+    "owner": "Ward",
+    "description": [
+        {
+            "type": "text",
+            "content": "Rejects all Offerings that would change which Realm the Trial is in."
+        },
+        {
+            "type": "text",
+            "content": "Only cancelled if [4] identical Realm Offerings are burned."
+        }
+    ],
+    "quote": "\"With blind eyes, we surrender our will and appeal to you for guidance.\"",
+    "version": "10.3.0"
+}

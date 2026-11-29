@@ -1,0 +1,16 @@
+{
+    "name": "Survivor Pudding",
+    "id": "survivor-pudding",
+    "side": "Killer",
+    "type": "Offering",
+    "rarity": "Uncommon",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants you [100%] bonus Bloodpoints in all categories."
+        }
+    ],
+    "quote": "\"A heavily salted pudding...\"",
+    "version": "10.3.0"
+}

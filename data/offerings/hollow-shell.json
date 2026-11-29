@@ -1,0 +1,16 @@
+{
+    "name": "Hollow Shell",
+    "id": "hollow-shell",
+    "side": "Killer",
+    "type": "Offering",
+    "rarity": "Uncommon",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants you [25%] bonus Bloodpoints in all categories."
+        }
+    ],
+    "quote": "\"An unidentifiable cocoon which was breached by whatever was inside.\"",
+    "version": "10.3.0"
+}

@@ -1,0 +1,16 @@
+{
+    "name": "Fresh Crispleaf Amaranth",
+    "id": "fresh-crispleaf-amaranth",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Uncommon",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants you [75%] bonus Bloodpoints in the Survival category."
+        }
+    ],
+    "quote": "\"The pale green leaves are highlighted with peculiar crimson veins. Amaranth is said to be everlasting.\"",
+    "version": "10.3.0"
+}

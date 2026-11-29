@@ -1,0 +1,24 @@
+{
+    "name": "Azarov's Key",
+    "id": "azarovs-key",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Rare",
+    "owner": "Realm",
+    "description": [
+        {
+            "type": "text",
+            "content": "Tremendously increases the chance of being sent to Autohaven Wreckers."
+        },
+        {
+            "type": "text",
+            "content": "Does not stack."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"A broken key belonging to a vehicle of unknown brand. A keychain attached to it identifies the owner as a certain A. Azarov.\"",
+    "version": "10.3.0"
+}

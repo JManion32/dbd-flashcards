@@ -1,0 +1,20 @@
+{
+    "name": "Murky Reagent",
+    "id": "murky-reagent",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Very Rare",
+    "owner": "Fog",
+    "description": [
+        {
+            "type": "text",
+            "content": "Greatly thickens the Dark Mist."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"The Mist seems to protect us from the beast, but it is a poison, a cancer, filling us with darkness and insanity.\" -Unknown, Notebook",
+    "version": "10.3.0"
+}

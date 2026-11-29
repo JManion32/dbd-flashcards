@@ -1,0 +1,24 @@
+{
+    "name": "RPD Badge",
+    "id": "rpd-badge",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Rare",
+    "owner": "Realm",
+    "description": [
+        {
+            "type": "text",
+            "content": "Tremendously increases the chance of being sent to Raccoon City Police Station."
+        },
+        {
+            "type": "text",
+            "content": "Does not stack."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"If we stay here that monster will find us.\"",
+    "version": "10.3.0"
+}

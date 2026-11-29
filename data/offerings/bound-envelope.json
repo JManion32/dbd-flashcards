@@ -1,0 +1,16 @@
+{
+    "name": "Bound Envelope",
+    "id": "bound-envelope",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Rare",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants all Survivors [25%] bonus Bloodpoints in all categories."
+        }
+    ],
+    "quote": "\"An opened envelope re-sealed and bound with 4 colored ribbons.\"",
+    "version": "10.3.0"
+}

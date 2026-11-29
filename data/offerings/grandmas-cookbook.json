@@ -1,0 +1,24 @@
+{
+    "name": "Grandma's Cookbook",
+    "id": "grandmas-cookbook",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Rare",
+    "owner": "Realm",
+    "description": [
+        {
+            "type": "text",
+            "content": "Tremendously increases the chance of being sent to Backwater Swamp."
+        },
+        {
+            "type": "text",
+            "content": "Does not stack."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"A leather-bound binder containing horrible human meat recipes such as the granny-slappin' good chilli.\"",
+    "version": "10.3.0"
+}

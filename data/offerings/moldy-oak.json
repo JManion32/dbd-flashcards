@@ -1,0 +1,20 @@
+{
+    "name": "Moldy Oak",
+    "id": "moldy-oak",
+    "side": "Killer",
+    "type": "Offering",
+    "rarity": "Uncommon",
+    "owner": "Hook",
+    "description": [
+        {
+            "type": "text",
+            "content": "Slightly decreases the distance between Hooks."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"A damp and decaying piece of oak replete with mould.\"",
+    "version": "10.3.0"
+}

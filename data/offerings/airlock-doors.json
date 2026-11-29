@@ -1,0 +1,24 @@
+{
+    "name": "Airlock Doors",
+    "id": "airlock-doors",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Rare",
+    "owner": "Realm",
+    "description": [
+        {
+            "type": "text",
+            "content": "Tremendously increases the chance of being sent to Nostromo Wreckage."
+        },
+        {
+            "type": "text",
+            "content": "Does not stack."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"You know the quarantine procedure. 24 hours for decontamination.\" -Ellen Ripley",
+    "version": "10.3.0"
+}

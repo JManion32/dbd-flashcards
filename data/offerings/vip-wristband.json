@@ -1,0 +1,24 @@
+{
+    "name": "VIP Wristband",
+    "id": "vip-wristband",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Rare",
+    "owner": "Realm",
+    "description": [
+        {
+            "type": "text",
+            "content": "Tremendously increases the chance of being sent to Trickster's Delusion."
+        },
+        {
+            "type": "text",
+            "content": "Does not stack."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"Mightee One Entertainment invites you to witness the future of virtual entertainment.\"",
+    "version": "10.3.0"
+}

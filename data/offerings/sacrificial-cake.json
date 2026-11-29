@@ -1,0 +1,16 @@
+{
+    "name": "Sacrificial Cake",
+    "id": "sacrificial-cake",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Event",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants all players [105%] bonus Bloodpoints in all categories."
+        }
+    ],
+    "quote": "\"Happy Anniversary! We are dying to celebrate many more with you!\" -The Dead by Daylight Team",
+    "version": "10.3.0"
+}

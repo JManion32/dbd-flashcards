@@ -1,0 +1,24 @@
+{
+    "name": "Charred Wedding Photograph",
+    "id": "charred-wedding-photograph",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Rare",
+    "owner": "Realm",
+    "description": [
+        {
+            "type": "text",
+            "content": "Tremendously increases the chance of being sent to Crotus Prenn Asylum."
+        },
+        {
+            "type": "text",
+            "content": "Does not stack."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"A burned portrait of a couple on their wedding day, the faces are completely charred and unidentifiable.\"",
+    "version": "10.3.0"
+}

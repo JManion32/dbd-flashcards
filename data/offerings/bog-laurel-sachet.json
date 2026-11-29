@@ -1,0 +1,16 @@
+{
+    "name": "Bog Laurel Sachet",
+    "id": "bog-laurel-sachet",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Common",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants you [50%] bonus Bloodpoints in the Objective category."
+        }
+    ],
+    "quote": "\"A palm-sized hand sewn sachet filled with dry leaves. Releases a faint tea-like aroma.\"",
+    "version": "10.3.0"
+}

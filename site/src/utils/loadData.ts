@@ -4,6 +4,7 @@ import lastUpdatedDates from 'virtual:last-updated';
 import killerList from '../../../data/validation/killers.json';
 import survivorList from '../../../data/validation/survivors.json';
 import itemList from '../../../data/validation/items.json';
+import offeringCategoryList from '../../../data/validation/offering-categories.json';
 
 // Glob keys are relative to this file ('../../../data/...'); git dates are keyed from the repo root ('data/...')
 function withLastUpdated(modules: Record<string, unknown>): GameItem[] {
@@ -43,6 +44,12 @@ const killerAddOnModules = import.meta.glob('../../../data/killer-add-ons/**/*.j
 });
 export const killerAddOns = withLastUpdated(killerAddOnModules);
 
+const offeringModules = import.meta.glob('../../../data/offerings/*.json', {
+    eager: true,
+    import: 'default',
+});
+export const offerings = withLastUpdated(offeringModules);
+
 const statusEffectModules = import.meta.glob('../../../data/status-effects/*.json', {
     eager: true,
     import: 'default',
@@ -62,6 +69,7 @@ const alphabeticalOwners = (list: string[]) => [
 export const killers = alphabeticalOwners(killerList);
 export const survivors = alphabeticalOwners(survivorList);
 export const items = alphabetical(itemList);
+export const offeringCategories = alphabetical(offeringCategoryList);
 
 // The validation lists are kept in release order (Universal first), so these are used as-is
 export const killersByRelease = [...killerList];

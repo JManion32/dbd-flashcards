@@ -1,0 +1,16 @@
+{
+    "name": "Ghastly Gateau",
+    "id": "ghastly-gateau",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Event",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants all players [104%] bonus Bloodpoints in all categories."
+        }
+    ],
+    "quote": "\"Happy Anniversary! Here is to many more!\" -The Dead by Daylight Team",
+    "version": "10.3.0"
+}

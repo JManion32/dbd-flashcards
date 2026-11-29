@@ -1,0 +1,20 @@
+{
+    "name": "Vigo's Blueprint",
+    "id": "vigos-blueprint",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Common",
+    "owner": "Blueprint",
+    "description": [
+        {
+            "type": "text",
+            "content": "Tremendously increases the chance of the Hatch spawning in the main building, if the map has one."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"A clever design that has the letter 'V' etched on the bottom.\"",
+    "version": "10.3.0"
+}

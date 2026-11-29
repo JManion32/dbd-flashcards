@@ -1,0 +1,20 @@
+{
+    "name": "Shroud of Union",
+    "id": "shroud-of-union",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Uncommon",
+    "owner": "Shroud",
+    "description": [
+        {
+            "type": "text",
+            "content": "You start the Trial with someone else."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"A knotted piece of fabric.\"",
+    "version": "10.3.0"
+}

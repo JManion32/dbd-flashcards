@@ -1,0 +1,20 @@
+{
+    "name": "Vigo's Shroud",
+    "id": "vigos-shroud",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Uncommon",
+    "owner": "Shroud",
+    "description": [
+        {
+            "type": "text",
+            "content": "You start the Trial as far as possible from the Killer."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"I found marvels through the years in The Fog, but only now do I understand how to bend The Fog's irrefragable rules.\" -Vigo's Journal",
+    "version": "10.3.0"
+}

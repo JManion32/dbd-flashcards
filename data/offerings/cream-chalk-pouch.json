@@ -1,0 +1,24 @@
+{
+    "name": "Cream Chalk Pouch",
+    "id": "cream-chalk-pouch",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Uncommon",
+    "owner": "Luck",
+    "description": [
+        {
+            "type": "text",
+            "content": "Unlocks the ability to attempt to unhook yourself."
+        },
+        {
+            "type": "text",
+            "content": "Increases your Luck by [2%]."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"A small cotton pouch half-filled with a cream coloured chalky powder of unknown origin. Releases a faint herbal aroma. Some believe it brings good fortune.\"",
+    "version": "10.3.0"
+}

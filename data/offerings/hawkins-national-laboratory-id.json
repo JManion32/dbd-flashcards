@@ -1,0 +1,24 @@
+{
+    "name": "Hawkins National Laboratory I.D.",
+    "id": "hawkins-national-laboratory-id",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Rare",
+    "owner": "Realm",
+    "description": [
+        {
+            "type": "text",
+            "content": "Tremendously increases the chance of being sent to Hawkins National Laboratory."
+        },
+        {
+            "type": "text",
+            "content": "Does not stack."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"A soggy, bloodstained identification card with a serial number.\"",
+    "version": "10.3.0"
+}

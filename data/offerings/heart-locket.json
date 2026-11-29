@@ -1,0 +1,24 @@
+{
+    "name": "Heart Locket",
+    "id": "heart-locket",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Rare",
+    "owner": "Realm",
+    "description": [
+        {
+            "type": "text",
+            "content": "Tremendously increases the chance of being sent to Coldwind Farm."
+        },
+        {
+            "type": "text",
+            "content": "Does not stack."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"A silver heart locket necklace. The simple interior is engraved with the following: 'E+M'.\"",
+    "version": "10.3.0"
+}

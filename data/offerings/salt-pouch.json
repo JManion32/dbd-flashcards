@@ -1,0 +1,20 @@
+{
+    "name": "Salt Pouch",
+    "id": "salt-pouch",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Uncommon",
+    "owner": "Luck",
+    "description": [
+        {
+            "type": "text",
+            "content": "Unlocks the ability for all Survivors to attempt to unhook themselves."
+        },
+        {
+            "type": "text",
+            "content": "Increases all Survivors' Luck by [1%]."
+        }
+    ],
+    "quote": "\"A small cotton pouch filled with black salt crystals. Some believe it brings good fortune. Don't spill it.\"",
+    "version": "10.3.0"
+}

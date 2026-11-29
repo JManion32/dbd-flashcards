@@ -1,0 +1,16 @@
+{
+    "name": "Tanager Wreath",
+    "id": "tanager-wreath",
+    "side": "Killer",
+    "type": "Offering",
+    "rarity": "Common",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants you [50%] bonus Bloodpoints in the Brutality category."
+        }
+    ],
+    "quote": "\"Crafted out of bloody sticks and guts, this wreath calls on The Entity's blessing for more blood.\"",
+    "version": "10.3.0"
+}

@@ -1,0 +1,24 @@
+{
+    "name": "Damaged Photo",
+    "id": "damaged-photo",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Rare",
+    "owner": "Realm",
+    "description": [
+        {
+            "type": "text",
+            "content": "Tremendously increases the chance of being sent to Ormond."
+        },
+        {
+            "type": "text",
+            "content": "Does not stack."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"A dormant darkness lies beneath his childlike smile, about to be awakened.\"",
+    "version": "10.3.0"
+}

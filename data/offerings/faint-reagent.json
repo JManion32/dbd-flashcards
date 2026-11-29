@@ -1,0 +1,20 @@
+{
+    "name": "Faint Reagent",
+    "id": "faint-reagent",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Common",
+    "owner": "Fog",
+    "description": [
+        {
+            "type": "text",
+            "content": "Slightly thickens the Dark Mist."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"Paralysed, I stand in the cold as death lingers.\"",
+    "version": "10.3.0"
+}

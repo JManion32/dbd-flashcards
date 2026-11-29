@@ -1,0 +1,24 @@
+{
+    "name": "Mary's Letter",
+    "id": "marys-letter",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Rare",
+    "owner": "Realm",
+    "description": [
+        {
+            "type": "text",
+            "content": "Tremendously increases the chance of being sent to Midwich Elementary School."
+        },
+        {
+            "type": "text",
+            "content": "Does not stack."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"In my restless dreams, I see that town.\"",
+    "version": "10.3.0"
+}

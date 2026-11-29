@@ -28,12 +28,13 @@ const splashText = generateSplashText();
             <a href="#killer-perks">Killer Perks</a>
             <a href="#killer-addons">Killer Add-Ons</a>
             <a href="#survivor-perks">Survivor Perks</a>
-            <!-- Splits the links 3 + 2 on tablets; collapses to nothing on wider screens -->
+            <!-- Splits the links 3 + 3 on tablets; collapses to nothing on wider screens -->
             <span
                 class="home-h-links-break"
                 aria-hidden="true"
             />
             <a href="#survivor-addons">Survivor Add-Ons</a>
+            <a href="#offerings">Offerings</a>
             <a href="#status-effects">Status Effects</a>
         </nav>
     </section>

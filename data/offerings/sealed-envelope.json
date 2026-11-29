@@ -1,0 +1,16 @@
+{
+    "name": "Sealed Envelope",
+    "id": "sealed-envelope",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Uncommon",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants you [25%] bonus Bloodpoints in all categories."
+        }
+    ],
+    "quote": "\"An unaddressed and unopened envelope yellowed by its time. Its message will never be known.\"",
+    "version": "10.3.0"
+}

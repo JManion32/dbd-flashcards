@@ -1,0 +1,16 @@
+{
+    "name": "Ardent Raven Wreath",
+    "id": "ardent-raven-wreath",
+    "side": "Killer",
+    "type": "Offering",
+    "rarity": "Rare",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants you [100%] bonus Bloodpoints in the Deviousness category."
+        }
+    ],
+    "quote": "\"Crafted with a fiery, undying passion out of blackened branches and coals, this wreath calls on The Entity's blessing for more blood.\"",
+    "version": "10.3.0"
+}

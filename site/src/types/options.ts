@@ -5,4 +5,4 @@ export interface Option<T extends string | number = string> {
 
 export type Side = 'Killer' | 'Survivor' | 'All';
 
-export type Type = 'Perk' | 'Add-On';
+export type Type = 'Perk' | 'Add-On' | 'Offering';

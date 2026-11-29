@@ -31,7 +31,8 @@
                 "Item",
                 "Power",
                 "Buff",
-                "Debuff"
+                "Debuff",
+                "Offering"
             ]
         },
         "rarity": {

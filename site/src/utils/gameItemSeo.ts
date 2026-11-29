@@ -5,17 +5,30 @@ import type { DescriptionBlock, GameItem } from '../types/gameItem.ts';
 import type { PageMeta } from '../routeMeta.ts';
 
 // The list page each type lives under; an item's own page is `<base>/<id>`
+const BASE_PATHS: Record<GameItem['type'], string> = {
+    Perk: '/perks',
+    'Add-On': '/add-ons',
+    Item: '/items',
+    Offering: '/offerings',
+};
+
 export function gameItemBasePath(type: GameItem['type']) {
-    return type === 'Perk' ? '/perks' : '/add-ons';
+    return BASE_PATHS[type];
 }
 
 export function gameItemPath(gameItem: Pick<GameItem, 'type' | 'id'>) {
     return `${gameItemBasePath(gameItem.type)}/${gameItem.id}`;
 }
 
-// Killers are "The Trapper" in game; survivors, items, and Universal are used as-is
-export function gameItemOwnerLabel(gameItem: Pick<GameItem, 'side' | 'owner'>) {
-    return gameItem.side === 'Killer' && gameItem.owner !== 'Universal' ? `The ${gameItem.owner}` : gameItem.owner;
+// Killers are "The Trapper" in game; survivors, items, offering categories, and Universal are used as-is
+export function gameItemOwnerLabel(gameItem: Pick<GameItem, 'side' | 'type' | 'owner'>) {
+    const isKiller = gameItem.side === 'Killer' && gameItem.type !== 'Offering' && gameItem.owner !== 'Universal';
+    return isKiller ? `The ${gameItem.owner}` : gameItem.owner;
+}
+
+// "Killer Perk", "Survivor Offering", or "Shared Offering" for offerings both sides can burn
+export function gameItemKind(gameItem: Pick<GameItem, 'side' | 'type'>) {
+    return `${gameItem.side === 'All' ? 'Shared' : gameItem.side} ${gameItem.type}`;
 }
 
 // Description text marks values as [40s] and inputs as <Activate Ability>; search snippets want it bare
@@ -37,8 +50,13 @@ export function truncate(text: string, max = 155) {
 }
 
 export function gameItemMeta(gameItem: GameItem): PageMeta {
-    const kind = `${gameItem.side} ${gameItem.type}`;
-    const owner = gameItem.owner === 'Universal' ? `Universal ${kind}` : `${kind} for ${gameItemOwnerLabel(gameItem)}`;
+    const kind = gameItemKind(gameItem);
+    const owner =
+        gameItem.type === 'Offering'
+            ? `${gameItem.owner} ${kind}`
+            : gameItem.owner === 'Universal'
+              ? `Universal ${kind}`
+              : `${kind} for ${gameItemOwnerLabel(gameItem)}`;
     const rarity = gameItem.rarity ? `${gameItem.rarity} ` : '';
 
     return {
@@ -55,7 +73,7 @@ export function escapeHtml(value: string) {
    Vue replaces it as soon as the app mounts. */
 export function gameItemHtml(gameItem: GameItem) {
     const line = (text: string) => escapeHtml(plainText(text));
-    const details = [gameItemOwnerLabel(gameItem), `${gameItem.side} ${gameItem.type}`, gameItem.rarity]
+    const details = [gameItemOwnerLabel(gameItem), gameItemKind(gameItem), gameItem.rarity]
         .filter(Boolean)
         .map((part) => escapeHtml(part as string))
         .join(' · ');
@@ -68,7 +86,7 @@ export function gameItemHtml(gameItem: GameItem) {
         .join('');
     const quote = gameItem.quote ? `<blockquote>${escapeHtml(gameItem.quote)}</blockquote>` : '';
     const listPath = gameItemBasePath(gameItem.type);
-    const listName = gameItem.type === 'Perk' ? 'perks' : 'add-ons';
+    const listName = listPath.slice(1);
 
     return `<article><h1>${escapeHtml(gameItem.name)}</h1><p>${details}</p>${description}${quote}<p><a href="${listPath}">Browse all Dead by Daylight ${listName}</a></p></article>`;
 }

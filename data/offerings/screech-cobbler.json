@@ -1,0 +1,24 @@
+{
+    "name": "Screech Cobbler",
+    "id": "screech-cobbler",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Event",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants all players [108%] bonus Bloodpoints in all categories."
+        },
+        {
+            "type": "text",
+            "content": "You see the Auras of Invitations within [16m]."
+        },
+        {
+            "type": "text",
+            "content": "Spawns [1] additional Chest."
+        }
+    ],
+    "quote": "\"Happy anniversary! Hope this comfort food isn't too... discomforting.\" -The Dead by Daylight Team",
+    "version": "10.3.0"
+}

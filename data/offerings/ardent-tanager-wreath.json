@@ -1,0 +1,16 @@
+{
+    "name": "Ardent Tanager Wreath",
+    "id": "ardent-tanager-wreath",
+    "side": "Killer",
+    "type": "Offering",
+    "rarity": "Rare",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants you [100%] bonus Bloodpoints in the Brutality category."
+        }
+    ],
+    "quote": "\"Crafted with a fiery, undying passion out of bloody sticks and guts, this wreath calls on The Entity's blessing fore more blood.\"",
+    "version": "10.3.0"
+}

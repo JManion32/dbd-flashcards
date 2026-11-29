@@ -5,6 +5,8 @@ import {
     survivorItems,
     killerPerks,
     killerAddOns as rawKillerAddOns,
+    offerings as rawOfferings,
+    offeringCategories,
     killers,
     survivors,
     items,
@@ -30,9 +32,13 @@ export function useData() {
         return [...rawKillerAddOns].sort((a, b) => a.name.localeCompare(b.name));
     });
 
+    const offerings = computed(() => {
+        return [...rawOfferings].sort((a, b) => a.name.localeCompare(b.name));
+    });
+
     const combinedGameItems = computed(() => {
-        return [...survivorPerks, ...rawSurvivorAddOns, ...killerPerks, ...rawKillerAddOns].sort((a, b) =>
-            a.name.localeCompare(b.name)
+        return [...survivorPerks, ...rawSurvivorAddOns, ...killerPerks, ...rawKillerAddOns, ...rawOfferings].sort(
+            (a, b) => a.name.localeCompare(b.name)
         );
     });
 
@@ -45,6 +51,8 @@ export function useData() {
         survivorItems,
         killerPerks,
         killerAddOns,
+        offerings,
+        offeringCategories,
         killers,
         survivors,
         items,

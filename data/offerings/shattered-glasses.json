@@ -1,0 +1,24 @@
+{
+    "name": "Shattered Glasses",
+    "id": "shattered-glasses",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Rare",
+    "owner": "Realm",
+    "description": [
+        {
+            "type": "text",
+            "content": "Tremendously increases the chance of being sent to Léry's Memorial Institute."
+        },
+        {
+            "type": "text",
+            "content": "Does not stack."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"Bent reading glasses. Speckles of dried blood can be seen on the shattered lenses.\"",
+    "version": "10.3.0"
+}

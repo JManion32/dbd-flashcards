@@ -1,0 +1,20 @@
+{
+    "name": "Coconut Scream Pie",
+    "id": "coconut-scream-pie",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Event",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants all players [109%] bonus Bloodpoints in all categories."
+        },
+        {
+            "type": "text",
+            "content": "You see the Auras of Invitation Pillars within [16m]."
+        }
+    ],
+    "quote": "\"The secret ingredient is love... wait, no, that's blood. Happy Anniversary!\" -The Dead by Daylight Team",
+    "version": "10.3.0"
+}

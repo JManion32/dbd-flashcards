@@ -1,0 +1,24 @@
+{
+    "name": "The Pied Piper",
+    "id": "the-pied-piper",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Rare",
+    "owner": "Realm",
+    "description": [
+        {
+            "type": "text",
+            "content": "Tremendously increases the chance of being sent to Springwood."
+        },
+        {
+            "type": "text",
+            "content": "Does not stack."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"Betrayed by the town, he exacts his revenge by taking all their children.\"",
+    "version": "10.3.0"
+}

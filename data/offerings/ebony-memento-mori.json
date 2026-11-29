@@ -1,0 +1,20 @@
+{
+    "name": "Ebony Memento Mori",
+    "id": "ebony-memento-mori",
+    "side": "Killer",
+    "type": "Offering",
+    "rarity": "Visceral",
+    "owner": "Mori",
+    "description": [
+        {
+            "type": "text",
+            "content": "Lets you kill all Survivors by your hand once they reach the second Hook State."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"I could swear It spoke to the beast. It came to a halt, as if calmly listening to the leaves rustling, and then... grinned.\"",
+    "version": "10.3.0"
+}

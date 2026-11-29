@@ -1,0 +1,20 @@
+{
+    "name": "Shroud of Vanishing",
+    "id": "shroud-of-vanishing",
+    "side": "Killer",
+    "type": "Offering",
+    "rarity": "Uncommon",
+    "owner": "Shroud",
+    "description": [
+        {
+            "type": "text",
+            "content": "Nullifies any Offerings that would change the Survivors' starting locations."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"In an instant, their power was lost.\"",
+    "version": "10.3.0"
+}

@@ -12,6 +12,7 @@ import getRarityColor from '@/utils/getRarityColor';
 import { getGameItemImage } from '@/utils/resolveGameItemImg';
 import { mentionedStatusEffects } from '@/utils/mentionedStatusEffects';
 import { statusEffectPath } from '@/utils/statusEffectSeo';
+import { gameItemOwnerLabel } from '@/utils/gameItemSeo';
 import { statusEffectColor, statusEffectSideLabel } from '@/utils/statusEffectStyle';
 
 import type { GameItem } from '@/types/gameItem';
@@ -27,11 +28,7 @@ const props = defineProps<{
 const gameItem = computed(() => (isStatusEffect(props.gameItem) ? null : props.gameItem));
 const statusEffect = computed(() => (isStatusEffect(props.gameItem) ? props.gameItem : null));
 
-const ownerLabel = computed(() => {
-    if (!gameItem.value) return '';
-    const { side, owner } = gameItem.value;
-    return side === 'Killer' && owner !== 'Universal' ? `The ${owner}` : owner;
-});
+const ownerLabel = computed(() => (gameItem.value ? gameItemOwnerLabel(gameItem.value) : ''));
 
 // The faint Killer/Survivor watermark. Status effects for both sides get none.
 const sideIcon = computed(() => {

@@ -1,4 +1,4 @@
-import { items, killers, survivors } from '@/utils/loadData';
+import { items, killers, offeringCategories, survivors } from '@/utils/loadData';
 import { byName, descriptionText, sideSelect } from '@/utils/listConfigs/shared';
 import type { GameItem } from '@/types/gameItem';
 import type { FilterControl, ListConfig, ListState } from '@/types/listConfig';
@@ -73,4 +73,21 @@ export const addOnListConfig: ListConfig<GameItem> = {
     ],
     order: (a, b) => rarityRank(a) - rarityRank(b) || alpha(a, b),
     match: ownerMatch('items'),
+};
+
+// Shared offerings (side 'All') show under both sides
+export const offeringListConfig: ListConfig<GameItem> = {
+    noun: ['offering', 'offerings'],
+    search,
+    quickSelect: sideSelect<GameItem>((gameItem, value) => gameItem.side === value || gameItem.side === 'All'),
+    filters: [
+        {
+            kind: 'many',
+            key: 'categories',
+            label: 'Categories',
+            items: offeringCategories,
+            match: (gameItem, selected) => selected.includes(gameItem.owner),
+        },
+    ],
+    order: (a, b) => rarityRank(a) - rarityRank(b) || alpha(a, b),
 };

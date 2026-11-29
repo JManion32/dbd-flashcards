@@ -1,0 +1,20 @@
+{
+    "name": "Scratched Coin",
+    "id": "scratched-coin",
+    "side": "Killer",
+    "type": "Offering",
+    "rarity": "Uncommon",
+    "owner": "Chest",
+    "description": [
+        {
+            "type": "text",
+            "content": "Prevents [1] Chest from spawning."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"A defaced coin of unknown origin.\"",
+    "version": "10.3.0"
+}

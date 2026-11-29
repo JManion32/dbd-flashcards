@@ -1,0 +1,16 @@
+{
+    "name": "Fresh Bog Laurel",
+    "id": "fresh-bog-laurel",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Uncommon",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants you [75%] bonus Bloodpoints in the Objective category."
+        }
+    ],
+    "quote": "\"A beautiful purple flower that grows in the midst of the tainted swamp. Releases a mild tea-like aroma.\"",
+    "version": "10.3.0"
+}

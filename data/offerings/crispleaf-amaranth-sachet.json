@@ -1,0 +1,16 @@
+{
+    "name": "Crispleaf Amaranth Sachet",
+    "id": "crispleaf-amaranth-sachet",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Common",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants you [50%] bonus Bloodpoints in the Survival category."
+        }
+    ],
+    "quote": "\"A palm-sized hand-sewn sachet stuffed with bead-like grain. Amaranth is said to be everlasting.\"",
+    "version": "10.3.0"
+}

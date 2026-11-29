@@ -1,0 +1,20 @@
+{
+    "name": "Ivory Memento Mori",
+    "id": "ivory-memento-mori",
+    "side": "Killer",
+    "type": "Offering",
+    "rarity": "Rare",
+    "owner": "Mori",
+    "description": [
+        {
+            "type": "text",
+            "content": "Lets you kill one Survivor by your hand once they reach the second Hook State."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"Grant me the favour of killing one.\"",
+    "version": "10.3.0"
+}

@@ -11,7 +11,8 @@ export function filterStudyPool(gameItems: GameItem[], config: StudyConfig): Gam
     const filteringByOwner = survivorOwners.length > 0 || killerOwners.length > 0;
 
     return gameItems.filter((gameItem) => {
-        if (config.side !== 'All' && gameItem.side !== config.side) {
+        // Shared offerings can be burned by either side
+        if (config.side !== 'All' && gameItem.side !== config.side && gameItem.side !== 'All') {
             return false;
         }
 
@@ -20,7 +21,7 @@ export function filterStudyPool(gameItems: GameItem[], config: StudyConfig): Gam
         }
 
         // Picking only Trapper means only Trapper's cards, so the other side drops out too.
-        if (filteringByOwner) {
+        if (filteringByOwner && gameItem.type !== 'Offering') {
             const owners = gameItem.side === 'Survivor' ? survivorOwners : killerOwners;
             if (!owners.includes(gameItem.owner)) {
                 return false;

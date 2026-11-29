@@ -1,0 +1,16 @@
+{
+    "name": "Sweet William Sachet",
+    "id": "sweet-william-sachet",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Common",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants you [50%] bonus Bloodpoints in the Boldness category."
+        }
+    ],
+    "quote": "\"A palm-sized hand-sewn sachet containing a mix of pale petals and glaucous bluish leaves. Releases a strong spicy, cove-like scent.\"",
+    "version": "10.3.0"
+}

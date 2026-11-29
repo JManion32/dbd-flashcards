@@ -1,0 +1,24 @@
+{
+    "name": "Chalk Pouch",
+    "id": "chalk-pouch",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Common",
+    "owner": "Luck",
+    "description": [
+        {
+            "type": "text",
+            "content": "Unlocks the ability to attempt to unhook yourself."
+        },
+        {
+            "type": "text",
+            "content": "Increases your Luck by [1%]."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"A small cotton pouch filled with white chalky powder of unknown origin. Some believe it brings good fortune.\"",
+    "version": "10.3.0"
+}

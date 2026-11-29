@@ -1,0 +1,16 @@
+{
+    "name": "Fragrant Crispleaf Amaranth",
+    "id": "fragrant-crispleaf-amaranth",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Rare",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants you [100%] bonus Bloodpoints in the Survival category."
+        }
+    ],
+    "quote": "\"The pale green leaves are highlighted with peculiar crimson veins. Releases a strong radish aroma.\"",
+    "version": "10.3.0"
+}

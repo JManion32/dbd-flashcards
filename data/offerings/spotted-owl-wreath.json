@@ -1,0 +1,16 @@
+{
+    "name": "Spotted Owl Wreath",
+    "id": "spotted-owl-wreath",
+    "side": "Killer",
+    "type": "Offering",
+    "rarity": "Common",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants you [50%] bonus Bloodpoints in the Hunting category."
+        }
+    ],
+    "quote": "\"Crafted out of sharp metals, ropes and feathers, this wreath calls on The Entity's blessing for more blood.\"",
+    "version": "10.3.0"
+}

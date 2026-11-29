@@ -1,0 +1,20 @@
+{
+    "name": "Tarnished Coin",
+    "id": "tarnished-coin",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Uncommon",
+    "owner": "Chest",
+    "description": [
+        {
+            "type": "text",
+            "content": "Spawns [1] additional Chest."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"A round piece of metal which has lost all sheen.\"",
+    "version": "10.3.0"
+}

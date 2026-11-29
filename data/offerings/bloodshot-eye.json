@@ -1,0 +1,20 @@
+{
+    "name": "Bloodshot Eye",
+    "id": "bloodshot-eye",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Event",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants you [100%] bonus Bloodpoints on all Blood Moon score events."
+        },
+        {
+            "type": "text",
+            "content": "Only usable in the Blood Moon event."
+        }
+    ],
+    "quote": "\"An eye filled with, and capable of finding, strange blood.\"",
+    "version": "10.3.0"
+}

@@ -113,6 +113,22 @@ const DATASETS = {
         ],
         owners: 'items.json',
     },
+    offerings: {
+        ...GAME_ITEM,
+        required: [
+            ...GAME_ITEM.required,
+            'rarity',
+        ],
+        sides: [
+            'Survivor',
+            'Killer',
+            'All',
+        ],
+        types: [
+            'Offering',
+        ],
+        owners: 'offering-categories.json',
+    },
     'status-effects': {
         required: [],
         forbidden: [

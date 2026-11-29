@@ -1,0 +1,16 @@
+{
+    "name": "Ardent Shrike Wreath",
+    "id": "ardent-shrike-wreath",
+    "side": "Killer",
+    "type": "Offering",
+    "rarity": "Rare",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants you [100%] bonus Bloodpoints in the Sacrifice category."
+        }
+    ],
+    "quote": "\"Crafted with a fiery, undying passion out of sticks, strings and bones, this wreath calls on The Entity's blessing for more blood.\"",
+    "version": "10.3.0"
+}

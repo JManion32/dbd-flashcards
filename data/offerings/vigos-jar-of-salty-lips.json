@@ -1,0 +1,20 @@
+{
+    "name": "Vigo's Jar of Salty Lips",
+    "id": "vigos-jar-of-salty-lips",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Very Rare",
+    "owner": "Luck",
+    "description": [
+        {
+            "type": "text",
+            "content": "Unlocks the ability for all Survivors to attempt to unhook themselves."
+        },
+        {
+            "type": "text",
+            "content": "Increases all Survivors' Luck by [3%]."
+        }
+    ],
+    "quote": "\"A tightly sealed glass jar containing torn human lips floating in a murky brine. Some believe it brings good fortune.\"",
+    "version": "10.3.0"
+}

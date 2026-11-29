@@ -1,0 +1,24 @@
+{
+    "name": "Torn Blueprint",
+    "id": "torn-blueprint",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Common",
+    "owner": "Blueprint",
+    "description": [
+        {
+            "type": "text",
+            "content": "You see the Auras of the Basement Hooks for [20s] at the start of the Trial."
+        },
+        {
+            "type": "text",
+            "content": "Tremendously increases the chance of the Basement spawning in the main building, if the map has one."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"Though brittle and torn, the design is mostly legible.\"",
+    "version": "10.3.0"
+}

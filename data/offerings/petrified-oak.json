@@ -1,0 +1,20 @@
+{
+    "name": "Petrified Oak",
+    "id": "petrified-oak",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Very Rare",
+    "owner": "Hook",
+    "description": [
+        {
+            "type": "text",
+            "content": "Slightly increases the distance between Hooks."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"A deteriorating piece of petrified wood.\"",
+    "version": "10.3.0"
+}

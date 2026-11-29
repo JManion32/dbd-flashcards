@@ -7,7 +7,7 @@ import GameItemModal from '@/components/gameitem/GameItemModal.vue';
 import { useData } from '@/stores/useData';
 import { STATUS_EFFECTS_PATH } from '@/utils/statusEffectSeo';
 
-const { killerPerks, killerAddOns, survivorPerks, survivorAddOns, statusEffects } = useData();
+const { killerPerks, killerAddOns, survivorPerks, survivorAddOns, offerings, statusEffects } = useData();
 </script>
 <template>
     <div class="home-container">
@@ -45,6 +45,15 @@ const { killerPerks, killerAddOns, survivorPerks, survivorAddOns, statusEffects 
             title="Survivor Add-Ons"
             :to="{ path: '/add-ons', query: { side: 'Survivor' } }"
             :items="survivorAddOns"
+        >
+            <GameItemModal :game-item="item" />
+        </HomeSection>
+        <HomeSection
+            id="offerings"
+            v-slot="{ item }"
+            title="Offerings"
+            to="/offerings"
+            :items="offerings"
         >
             <GameItemModal :game-item="item" />
         </HomeSection>

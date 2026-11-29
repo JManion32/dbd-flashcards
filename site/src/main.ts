@@ -20,11 +20,15 @@ import ItemsPage from '@/components/owners/ItemsPage.vue';
 
 import App from '@/App.vue';
 
-const { combinedPerks, combinedAddOns, statusEffects } = useData();
+const { combinedPerks, combinedAddOns, offerings, statusEffects } = useData();
 
 // `/perks/agitation` is the perks page with Agitation's modal open. An id that doesn't exist
 // (renamed, typo) drops back to the list rather than showing an empty page.
-function gameItemRoute(path: '/perks' | '/add-ons', type: 'perk' | 'add-on', gameItems: () => GameItem[]) {
+function gameItemRoute(
+    path: '/perks' | '/add-ons' | '/offerings',
+    type: 'perk' | 'add-on' | 'offering',
+    gameItems: () => GameItem[]
+) {
     return {
         path: `${path}/:id?`,
         component: GameItemPage,
@@ -48,8 +52,13 @@ function findOpenStatusEffect(route: RouteLocationNormalized) {
 function findOpenGameItem(route: RouteLocationNormalized) {
     const id = route.params.id;
     if (typeof id !== 'string') return undefined;
-    if (!route.path.startsWith('/perks') && !route.path.startsWith('/add-ons')) return undefined;
-    const gameItems = route.path.startsWith('/perks') ? combinedPerks.value : combinedAddOns.value;
+    const gameItems = route.path.startsWith('/perks')
+        ? combinedPerks.value
+        : route.path.startsWith('/add-ons')
+          ? combinedAddOns.value
+          : route.path.startsWith('/offerings')
+            ? offerings.value
+            : [];
     return gameItems.find((gameItem) => gameItem.id === id);
 }
 
@@ -83,6 +92,7 @@ const routes = [
     },
     gameItemRoute('/perks', 'perk', () => combinedPerks.value),
     gameItemRoute('/add-ons', 'add-on', () => combinedAddOns.value),
+    gameItemRoute('/offerings', 'offering', () => offerings.value),
     // `/status-effects/haste` is the list scrolled to Haste, highlighted. An unknown id drops back to the list.
     {
         path: `${STATUS_EFFECTS_PATH}/:id?`,
@@ -124,7 +134,7 @@ router.afterEach((to) => {
     if (!to.meta.title) {
         return;
     }
-    // An open perk, add-on, or status effect is its own page as far as search engines are concerned
+    // An open perk, add-on, offering, or status effect is its own page as far as search engines are concerned
     const openGameItem = findOpenGameItem(to);
     const openStatusEffect = findOpenStatusEffect(to);
     const meta = openGameItem

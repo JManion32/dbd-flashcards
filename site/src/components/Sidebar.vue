@@ -15,6 +15,7 @@ const pageTitles: Record<string, string> = {
     '/items': 'Items',
     '/perks': 'Perks',
     '/add-ons': 'Add-Ons',
+    '/offerings': 'Offerings',
     '/status-effects': 'Status Effects',
     '/study': 'Study',
 };
@@ -102,6 +103,13 @@ function close() {
                     @click="close"
                 >
                     Add-Ons
+                </RouterLink>
+                <RouterLink
+                    class="sidebar-link"
+                    to="/offerings"
+                    @click="close"
+                >
+                    Offerings
                 </RouterLink>
                 <RouterLink
                     class="sidebar-link"

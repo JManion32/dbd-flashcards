@@ -1,0 +1,16 @@
+{
+    "name": "Primrose Blossom Sachet",
+    "id": "primrose-blossom-sachet",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Common",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants you [50%] bonus Bloodpoints in the Altruism category."
+        }
+    ],
+    "quote": "\"A palm-sized hand-sewn sachet containing four gold petals. The primrose opens at the very last moment before the sun gives place to the night.\"",
+    "version": "10.3.0"
+}

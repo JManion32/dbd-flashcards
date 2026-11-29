@@ -1,0 +1,24 @@
+{
+    "name": "Ivory Chalk Pouch",
+    "id": "ivory-chalk-pouch",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Rare",
+    "owner": "Luck",
+    "description": [
+        {
+            "type": "text",
+            "content": "Unlocks the ability to attempt to unhook yourself."
+        },
+        {
+            "type": "text",
+            "content": "Increases your Luck by [3%]."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"A small leather pouch displaying a straight white line hand-sewn on one of its sides. The bag is filled with an ivory chalky powder that shines under the moonlight. Some believe it brings good fortune.\"",
+    "version": "10.3.0"
+}

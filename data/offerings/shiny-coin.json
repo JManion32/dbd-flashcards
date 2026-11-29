@@ -1,0 +1,20 @@
+{
+    "name": "Shiny Coin",
+    "id": "shiny-coin",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Very Rare",
+    "owner": "Chest",
+    "description": [
+        {
+            "type": "text",
+            "content": "Spawns [2] additional Chests."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"A clean and polished piece of gold.\"",
+    "version": "10.3.0"
+}

@@ -1,0 +1,20 @@
+{
+    "name": "Putrid Oak",
+    "id": "putrid-oak",
+    "side": "Killer",
+    "type": "Offering",
+    "rarity": "Very Rare",
+    "owner": "Hook",
+    "description": [
+        {
+            "type": "text",
+            "content": "Considerably decreases the distance between Hooks."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"A ruined piece of oak oozing with a black putrescent liquid.\"",
+    "version": "10.3.0"
+}

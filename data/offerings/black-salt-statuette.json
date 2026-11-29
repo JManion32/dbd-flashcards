@@ -1,0 +1,20 @@
+{
+    "name": "Black Salt Statuette",
+    "id": "black-salt-statuette",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Rare",
+    "owner": "Luck",
+    "description": [
+        {
+            "type": "text",
+            "content": "Unlocks the ability for all Survivors to attempt to unhook themselves."
+        },
+        {
+            "type": "text",
+            "content": "Increases all Survivors' Luck by [2%]."
+        }
+    ],
+    "quote": "\"A friable miniature statuette made of black salt representing a woman in a kneeling position offering a gift. Some believe it brings good fortune.\"",
+    "version": "10.3.0"
+}

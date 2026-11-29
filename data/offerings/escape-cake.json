@@ -1,0 +1,16 @@
+{
+    "name": "Escape! Cake",
+    "id": "escape-cake",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Uncommon",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants you [100%] bonus Bloodpoints in all categories."
+        }
+    ],
+    "quote": "\"This picture of a cake sure is real.\"",
+    "version": "10.3.0"
+}

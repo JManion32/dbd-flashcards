@@ -37,6 +37,7 @@ const sideOptions: Option<StudyConfig['side']>[] = [
 const typeOptions: Option<StudyConfig['type']>[] = [
     { value: 'Perk', label: 'Perks' },
     { value: 'Add-On', label: 'Add-Ons' },
+    { value: 'Offering', label: 'Offerings' },
 ];
 
 // `hint` describes what each side of the card shows: front → back
@@ -62,7 +63,7 @@ const sessionSize = computed(() => {
 });
 
 const sessionSummary = computed(() => {
-    const typeLabel = config.value.type === 'Perk' ? 'perks' : 'add-ons';
+    const typeLabel = { Perk: 'perks', 'Add-On': 'add-ons', Offering: 'offerings' }[config.value.type];
     const sideLabel = config.value.side === 'All' ? '' : `${config.value.side.toLowerCase()} `;
 
     return `${sessionSize.value} of ${poolSize.value} ${sideLabel}${typeLabel}`;
@@ -71,7 +72,7 @@ const sessionSummary = computed(() => {
 // Which owner pickers show for the current Side/Type, matching filterStudyPool
 const showSurvivors = computed(() => config.value.type === 'Perk' && config.value.side !== 'Killer');
 const showItems = computed(() => config.value.type === 'Add-On' && config.value.side !== 'Killer');
-const showKillers = computed(() => config.value.side !== 'Survivor');
+const showKillers = computed(() => config.value.type !== 'Offering' && config.value.side !== 'Survivor');
 
 function setConfig<K extends keyof StudyConfig>(key: K, value: StudyConfig[K]) {
     config.value[key] = value;
@@ -140,7 +141,10 @@ function restoreDefaults() {
                     :active-value="config.length"
                     @selected="(newValue) => setConfig('length', newValue)"
                 />
-                <div class="advanced">
+                <div
+                    v-if="config.type !== 'Offering'"
+                    class="advanced"
+                >
                     <button
                         class="advanced-toggle"
                         :aria-expanded="advancedOpen"

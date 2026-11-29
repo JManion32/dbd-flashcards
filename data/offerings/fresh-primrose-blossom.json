@@ -1,0 +1,16 @@
+{
+    "name": "Fresh Primrose Blossom",
+    "id": "fresh-primrose-blossom",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Uncommon",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants you [75%] bonus Bloodpoints in the Altruism category."
+        }
+    ],
+    "quote": "\"Golden flowers harvested at their peak. The primrose opens at the very last moment before the sun gives place to the night.\"",
+    "version": "10.3.0"
+}

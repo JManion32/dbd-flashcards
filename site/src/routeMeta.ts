@@ -49,6 +49,11 @@ export const routeMeta = {
         description:
             'Browse every Killer and Survivor add-on in Dead by Daylight, with rarities and effects. Filter by killer or item and study them as flashcards.',
     },
+    '/offerings': {
+        title: 'All Dead by Daylight Offerings | DBD Flashcards',
+        description:
+            'Browse every Killer, Survivor, and shared offering in Dead by Daylight, from Bloodpoint wreaths to realm offerings and Mori, with rarities and effects.',
+    },
     '/status-effects': {
         title: 'All Dead by Daylight Status Effects | DBD Flashcards',
         description:

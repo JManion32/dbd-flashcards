@@ -1,0 +1,20 @@
+{
+    "name": "Terrormisu",
+    "id": "terrormisu",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Event",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants all players [107%] bonus Bloodpoints in all categories."
+        },
+        {
+            "type": "text",
+            "content": "You see the Aura of an Invitation within [32m]."
+        }
+    ],
+    "quote": "\"Thanks for celebrating our Anniversary! Don't ask why it's so spongy.\" -The Dead by Daylight Team",
+    "version": "10.3.0"
+}

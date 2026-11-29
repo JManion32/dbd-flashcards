@@ -1,0 +1,16 @@
+{
+    "name": "Fresh Sweet William",
+    "id": "fresh-sweet-william",
+    "side": "Survivor",
+    "type": "Offering",
+    "rarity": "Uncommon",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants you [75%] bonus Bloodpoints in the Boldness category."
+        }
+    ],
+    "quote": "\"A bunch of flowers with pink petals and a blood red core. Releases a spicy, clove-like scent.\"",
+    "version": "10.3.0"
+}

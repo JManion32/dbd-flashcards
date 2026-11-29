@@ -1,0 +1,24 @@
+{
+    "name": "The Last Mask",
+    "id": "the-last-mask",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Rare",
+    "owner": "Realm",
+    "description": [
+        {
+            "type": "text",
+            "content": "Tremendously increases the chance of being sent to Red Forest."
+        },
+        {
+            "type": "text",
+            "content": "Does not stack."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"A beautifully crafted tiger mask that would fit snug on a child's face. A faded note in Cyrillic letters can be found scripted on the back.\"",
+    "version": "10.3.0"
+}

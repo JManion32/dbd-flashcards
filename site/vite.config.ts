@@ -31,7 +31,7 @@ function gitDates() {
     return dates;
 }
 
-// Every perk and add-on JSON under data/<side>-<perks|add-ons>/, with its repo-relative path
+// Every perk, add-on, and offering JSON, with its repo-relative path
 function readGameItems() {
     const files: string[] = [];
     const walk = (dir: string) => {
@@ -46,6 +46,7 @@ function readGameItems() {
             walk(join(repoRoot, 'data', `${side}-${kind}`));
         }
     }
+    walk(join(repoRoot, 'data', 'offerings'));
     return files.map((file) => ({
         path: relative(repoRoot, file),
         gameItem: JSON.parse(readFileSync(file, 'utf8')) as GameItem,
@@ -108,8 +109,8 @@ function renderPage(html: string, path: string, meta: PageMeta, body = '') {
     return page;
 }
 
-// Writes a `<route>.html` (served by nginx `try_files $uri $uri.html`) for every route, perk, add-on, and
-// status effect with its own head, so crawlers don't see every page as the home page. Also writes sitemap.xml.
+// Writes a `<route>.html` (served by nginx `try_files $uri $uri.html`) for every route, perk, add-on,
+// offering, and status effect with its own head, so crawlers don't see every page as the home page. Also writes sitemap.xml.
 function routeHtml(): Plugin {
     return {
         name: 'route-html',

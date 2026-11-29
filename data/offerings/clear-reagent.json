@@ -1,0 +1,20 @@
+{
+    "name": "Clear Reagent",
+    "id": "clear-reagent",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Common",
+    "owner": "Fog",
+    "description": [
+        {
+            "type": "text",
+            "content": "Slightly lessens the Dark Mist."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"The Mist rolls in, traps all in its deep madness. There is no running, no escape, no asylum, except for the clear waters of the pond lost in the forest.\" -Unknown, Notebook",
+    "version": "10.3.0"
+}

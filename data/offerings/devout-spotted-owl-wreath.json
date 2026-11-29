@@ -1,0 +1,16 @@
+{
+    "name": "Devout Spotted Owl Wreath",
+    "id": "devout-spotted-owl-wreath",
+    "side": "Killer",
+    "type": "Offering",
+    "rarity": "Uncommon",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants you [75%] bonus Bloodpoints in the Hunting category."
+        }
+    ],
+    "quote": "\"Devoutly crafted out of sharp metals, rope and features, this wreath calls on The Entity's blessing for more blood.\"",
+    "version": "10.3.0"
+}

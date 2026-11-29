@@ -11,8 +11,8 @@ export type DescriptionBlock =
 export interface GameItem {
     name: string;
     id: string;
-    side: 'Killer' | 'Survivor';
-    type: 'Perk' | 'Add-On' | 'Item';
+    side: 'Killer' | 'Survivor' | 'All';
+    type: 'Perk' | 'Add-On' | 'Item' | 'Offering';
     rarity?: string;
     owner: string;
     description: DescriptionBlock[];

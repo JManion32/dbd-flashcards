@@ -1,0 +1,20 @@
+{
+    "name": "Annotated Blueprint",
+    "id": "annotated-blueprint",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Common",
+    "owner": "Blueprint",
+    "description": [
+        {
+            "type": "text",
+            "content": "Tremendously increases the chance of the Hatch spawning in the Killer Shack, if the map has one."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"Essential information is scribbled along the side, but by whom?\"",
+    "version": "10.3.0"
+}

@@ -10,11 +10,11 @@ import { useRoute, useRouter } from 'vue-router';
 import getRarityColor from '@/utils/getRarityColor';
 import { gameItemBasePath, gameItemPath } from '@/utils/gameItemSeo';
 import { useListControls } from '@/composables/useListControls';
-import { addOnListConfig, perkListConfig } from '@/utils/listConfigs/gameItems';
+import { addOnListConfig, offeringListConfig, perkListConfig } from '@/utils/listConfigs/gameItems';
 import type { GameItem } from '@/types/gameItem';
 
 const props = defineProps<{
-    type: 'perk' | 'add-on';
+    type: 'perk' | 'add-on' | 'offering';
     gameItems: GameItem[];
     // From the URL: /perks/agitation opens Agitation over the list
     openId?: string | string[];
@@ -24,7 +24,12 @@ const route = useRoute();
 const router = useRouter();
 
 // One modal shows whatever item the URL names, so shared links open items outside the rendered batch
-const listPath = gameItemBasePath(props.type === 'perk' ? 'Perk' : 'Add-On');
+const TYPES = {
+    perk: { type: 'Perk', listConfig: perkListConfig },
+    'add-on': { type: 'Add-On', listConfig: addOnListConfig },
+    offering: { type: 'Offering', listConfig: offeringListConfig },
+} as const;
+const listPath = gameItemBasePath(TYPES[props.type].type);
 const openGameItem = computed(() => props.gameItems.find((gameItem) => gameItem.id === props.openId));
 
 // Kept after closing so the modal still has content while its leave transition plays
@@ -56,7 +61,7 @@ function closeGameItem() {
 }
 
 // Filters, search, and order all live in the toolbar's config; ?side=Killer preselects a side
-const listConfig = props.type === 'perk' ? perkListConfig : addOnListConfig;
+const listConfig = TYPES[props.type].listConfig;
 const { state: listState, results: filteredAndSortedGameItems } = useListControls(() => props.gameItems, listConfig);
 
 // Render a batch at a time instead of all at once.

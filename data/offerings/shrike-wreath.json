@@ -1,0 +1,16 @@
+{
+    "name": "Shrike Wreath",
+    "id": "shrike-wreath",
+    "side": "Killer",
+    "type": "Offering",
+    "rarity": "Common",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants you [50%] bonus Bloodpoints in the Sacrifice category."
+        }
+    ],
+    "quote": "\"Crafted out of sticks, strings and bones, this wreath calls on The Entity's blessing for more blood.\"",
+    "version": "10.3.0"
+}

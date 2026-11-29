@@ -1,0 +1,20 @@
+{
+    "name": "Hazy Reagent",
+    "id": "hazy-reagent",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Uncommon",
+    "owner": "Fog",
+    "description": [
+        {
+            "type": "text",
+            "content": "Moderately thickens the Dark Mist."
+        },
+        {
+            "type": "text",
+            "content": "Secret."
+        }
+    ],
+    "quote": "\"The Mist is alluring, hypnotising. I love it and fear it at the same time.\" -Donna's Sketchbook",
+    "version": "10.3.0"
+}

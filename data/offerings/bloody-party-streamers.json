@@ -1,0 +1,16 @@
+{
+    "name": "Bloody Party Streamers",
+    "id": "bloody-party-streamers",
+    "side": "All",
+    "type": "Offering",
+    "rarity": "Rare",
+    "owner": "Bloodpoints",
+    "description": [
+        {
+            "type": "text",
+            "content": "Grants all players [100%] bonus Bloodpoints in all categories."
+        }
+    ],
+    "quote": "\"A reminder of a bloody good time when people came together, but left screaming.\"",
+    "version": "10.3.0"
+}
