@@ -1,5 +1,3 @@
-/* Shared button classes used across components. */
-
 /* The glowy gold button */
 .study-btn {
     border: 2px solid var(--standard-gold);

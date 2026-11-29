@@ -1,5 +1,4 @@
-/* Abstracted to standalone CSS file because elements 
-are split between too many files (the modals). */
+/* Shared by the footer and its modals */
 .footer-container {
     display: flex;
     flex-direction: var(--footer-flex-dir);

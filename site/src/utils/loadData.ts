@@ -13,42 +13,36 @@ function withLastUpdated(modules: Record<string, unknown>): GameItem[] {
     }));
 }
 
-// Survivor Perks
 const survivorPerkModules = import.meta.glob('../../../data/survivor-perks/**/*.json', {
     eager: true,
     import: 'default',
 });
 export const survivorPerks = withLastUpdated(survivorPerkModules);
 
-// Survivor Add-Ons
 const survivorAddOnModules = import.meta.glob('../../../data/survivor-add-ons/**/*.json', {
     eager: true,
     import: 'default',
 });
 export const survivorAddOns = withLastUpdated(survivorAddOnModules);
 
-// Survivor Items (each item type's rarity variants, e.g. Sport Flashlight)
 const survivorItemModules = import.meta.glob('../../../data/survivor-items/**/*.json', {
     eager: true,
     import: 'default',
 });
 export const survivorItems = withLastUpdated(survivorItemModules);
 
-// Killer Perks
 const killerPerkModules = import.meta.glob('../../../data/killer-perks/**/*.json', {
     eager: true,
     import: 'default',
 });
 export const killerPerks = withLastUpdated(killerPerkModules);
 
-// Killer Add-Ons
 const killerAddOnModules = import.meta.glob('../../../data/killer-add-ons/**/*.json', {
     eager: true,
     import: 'default',
 });
 export const killerAddOns = withLastUpdated(killerAddOnModules);
 
-// Status Effects
 const statusEffectModules = import.meta.glob('../../../data/status-effects/*.json', {
     eager: true,
     import: 'default',

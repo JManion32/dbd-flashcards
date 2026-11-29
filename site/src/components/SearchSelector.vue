@@ -1,7 +1,7 @@
 <script setup lang="ts">
 /* Multi-select with type-ahead: picked values sit in the box as removable chips, the input filters the rest. */
 import { X } from 'lucide-vue-next';
-import { computed, nextTick, ref, useId } from 'vue';
+import { computed, nextTick, onBeforeUnmount, ref, useId, watch } from 'vue';
 
 const props = defineProps<{
     label: string;
@@ -18,6 +18,7 @@ const focused = ref(false);
 const highlighted = ref(0);
 const input = ref<HTMLInputElement>();
 const list = ref<HTMLUListElement>();
+const box = ref<HTMLDivElement>();
 const listId = useId();
 
 // Unpicked items containing the query, names that start with it first
@@ -34,6 +35,45 @@ const suggestions = computed(() => {
 });
 
 const showSuggestions = computed(() => focused.value && suggestions.value.length > 0);
+
+// The list is teleported to <body> so the modal's scroll area can't clip it. It sits under the box,
+// or above it when there's more room there.
+const GAP = 6;
+const listStyle = ref<Record<string, string>>({});
+
+function place() {
+    if (!box.value) return;
+    const rect = box.value.getBoundingClientRect();
+    const below = innerHeight - rect.bottom - GAP * 2;
+    const above = rect.top - GAP * 2;
+    const up = below < 200 && above > below;
+    listStyle.value = {
+        left: `${rect.left}px`,
+        maxWidth: `${rect.width}px`,
+        maxHeight: `min(var(--suggestions-max-height), ${up ? above : below}px)`,
+        ...(up ? { bottom: `${innerHeight - rect.top + GAP}px` } : { top: `${rect.bottom + GAP}px` }),
+    };
+}
+
+watch(showSuggestions, (open) => {
+    if (open) {
+        place();
+        addEventListener('scroll', place, true);
+        addEventListener('resize', place);
+    } else {
+        removeEventListener('scroll', place, true);
+        removeEventListener('resize', place);
+    }
+});
+// Picking or removing chips can change the box's height
+watch(
+    () => props.activeValues.length,
+    () => nextTick(place)
+);
+onBeforeUnmount(() => {
+    removeEventListener('scroll', place, true);
+    removeEventListener('resize', place);
+});
 
 function add(item: string) {
     emit('selected', [...props.activeValues, item]);
@@ -116,6 +156,7 @@ function onKeydown(event: KeyboardEvent) {
         <div class="search-anchor">
             <!-- Clicking anywhere in the box (not just the input) starts typing -->
             <div
+                ref="box"
                 class="search-box"
                 @click="input?.focus()"
             >
@@ -149,30 +190,33 @@ function onKeydown(event: KeyboardEvent) {
                     @keydown="onKeydown"
                 />
             </div>
-            <Transition name="suggestions">
-                <ul
-                    v-if="showSuggestions"
-                    :id="listId"
-                    ref="list"
-                    class="suggestions"
-                    role="listbox"
-                >
-                    <!-- mousedown.prevent keeps focus in the input, so the list doesn't close before the click lands -->
-                    <li
-                        v-for="(item, i) in suggestions"
-                        :key="item"
-                        class="suggestion"
-                        :class="{ highlighted: i === highlighted }"
-                        role="option"
-                        :aria-selected="i === highlighted"
-                        @mousedown.prevent
-                        @mouseenter="highlighted = i"
-                        @click="add(item)"
+            <Teleport to="body">
+                <Transition name="suggestions">
+                    <ul
+                        v-if="showSuggestions"
+                        :id="listId"
+                        ref="list"
+                        class="suggestions"
+                        :style="listStyle"
+                        role="listbox"
                     >
-                        {{ item }}
-                    </li>
-                </ul>
-            </Transition>
+                        <!-- mousedown.prevent keeps focus in the input, so the list doesn't close before the click lands -->
+                        <li
+                            v-for="(item, i) in suggestions"
+                            :key="item"
+                            class="suggestion"
+                            :class="{ highlighted: i === highlighted }"
+                            role="option"
+                            :aria-selected="i === highlighted"
+                            @mousedown.prevent
+                            @mouseenter="highlighted = i"
+                            @click="add(item)"
+                        >
+                            {{ item }}
+                        </li>
+                    </ul>
+                </Transition>
+            </Teleport>
         </div>
     </div>
 </template>
@@ -212,10 +256,6 @@ function onKeydown(event: KeyboardEvent) {
     &:hover {
         color: var(--standard-white);
     }
-}
-
-.search-anchor {
-    position: relative;
 }
 
 .search-box {
@@ -275,14 +315,12 @@ function onKeydown(event: KeyboardEvent) {
 }
 
 .suggestions {
-    position: absolute;
-    top: calc(100% + 0.35rem);
-    left: 0;
-    right: 0;
-    z-index: 5;
-
     /* Five rows tall (row = line-height + padding), the rest scrolls */
-    max-height: calc(5 * 2.25rem + 0.7rem + 2px);
+    --suggestions-max-height: calc(5 * 2.5rem + 0.7rem + 2px);
+
+    position: fixed;
+    z-index: 1001;
+    width: 16rem;
     overflow-y: auto;
     margin: 0;
     padding: 0.35rem;
@@ -299,8 +337,8 @@ function onKeydown(event: KeyboardEvent) {
     padding: 0.5rem 0.75rem;
     border-radius: 0.6rem;
     color: var(--dim-text);
-    font-size: 1rem;
-    line-height: 1.25rem;
+    font-size: 1.1rem;
+    line-height: 1.5rem;
     font-weight: 700;
     cursor: pointer;
 

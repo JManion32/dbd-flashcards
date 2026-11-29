@@ -16,8 +16,7 @@ import { getGameItemImage } from '@/utils/resolveGameItemImg';
 
 const props = defineProps<{
     gameItem: GameItem | StatusEffect;
-    // When set, the card is a link to the item's own page and the parent shows the modal for that
-    // URL. Without it (e.g. the home carousel) the card opens its own modal in place.
+    // Link to the item's page (the parent shows the modal). Without it, the card opens its own modal.
     to?: RouteLocationRaw;
     // 'card' (default): icon above the name, for carousels and grids. 'row': icon beside the name, compact.
     variant?: 'card' | 'row';
@@ -78,7 +77,6 @@ const rarityColor = computed(() => {
         transition="scale"
         @close="visible = false"
     >
-        <!-- A little prop drilling never hurt anyone right? -->
         <GameItemDisplay :game-item="props.gameItem" />
     </Modal>
 </template>

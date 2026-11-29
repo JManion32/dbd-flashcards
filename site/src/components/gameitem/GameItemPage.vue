@@ -23,10 +23,7 @@ const props = defineProps<{
 const route = useRoute();
 const router = useRouter();
 
-/* --- Item modal -----------------------------------------------------------
-   Each perk and add-on has its own URL so search engines can index it. Clicking a card
-   navigates there and this one modal shows whatever the URL names, which also lets a
-   shared or searched link open straight onto an item that isn't in the rendered batch. */
+// One modal shows whatever item the URL names, so shared links open items outside the rendered batch
 const listPath = gameItemBasePath(props.type === 'perk' ? 'Perk' : 'Add-On');
 const openGameItem = computed(() => props.gameItems.find((gameItem) => gameItem.id === props.openId));
 
@@ -147,7 +144,7 @@ onUnmounted(() => {
 .display-cards-container {
     display: flex;
     flex-flow: row wrap;
-    padding: 1rem 1rem 2.5rem;
+    padding: 1rem 1rem 3rem;
     gap: 0.8rem;
     width: 100%;
     justify-content: center;

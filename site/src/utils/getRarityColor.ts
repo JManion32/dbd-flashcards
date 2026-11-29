@@ -1,5 +1,3 @@
-/* For translating the JSON into a clean GameItem display */
-
 export default function getRarityColor(rarity: string | undefined) {
     if (rarity === 'Common') {
         return 'var(--common-rarity)';

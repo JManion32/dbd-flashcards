@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import '@/styles/footer.css';
 import '@/styles/modal.css';
+import '@/styles/collapse.css';
 import '@/styles/study-btn.css';
 
 import type { StudyConfig } from '@/types/studyConfig';
@@ -153,35 +154,37 @@ function restoreDefaults() {
                         <span class="advanced-label">Advanced</span>
                     </button>
                     <div
-                        v-if="advancedOpen"
-                        class="advanced-options"
+                        class="collapse"
+                        :class="{ open: advancedOpen }"
+                        :inert="!advancedOpen"
                     >
-                        <SearchSelector
-                            v-if="showSurvivors"
-                            label="Survivors"
-                            :items="survivors"
-                            :active-values="config.survivors"
-                            @selected="(newValues) => setConfig('survivors', newValues)"
-                        />
-                        <SearchSelector
-                            v-if="showItems"
-                            label="Items"
-                            :items="items"
-                            :active-values="config.items"
-                            @selected="(newValues) => setConfig('items', newValues)"
-                        />
-                        <SearchSelector
-                            v-if="showKillers"
-                            label="Killers"
-                            :items="killers"
-                            :active-values="config.killers"
-                            @selected="(newValues) => setConfig('killers', newValues)"
-                        />
+                        <div class="collapse-inner advanced-body">
+                            <div class="advanced-options">
+                                <SearchSelector
+                                    v-if="showSurvivors"
+                                    label="Survivors"
+                                    :items="survivors"
+                                    :active-values="config.survivors"
+                                    @selected="(newValues) => setConfig('survivors', newValues)"
+                                />
+                                <SearchSelector
+                                    v-if="showItems"
+                                    label="Items"
+                                    :items="items"
+                                    :active-values="config.items"
+                                    @selected="(newValues) => setConfig('items', newValues)"
+                                />
+                                <SearchSelector
+                                    v-if="showKillers"
+                                    label="Killers"
+                                    :items="killers"
+                                    :active-values="config.killers"
+                                    @selected="(newValues) => setConfig('killers', newValues)"
+                                />
+                            </div>
+                            <div class="advanced-end" />
+                        </div>
                     </div>
-                    <div
-                        v-if="advancedOpen"
-                        class="advanced-end"
-                    />
                 </div>
             </div>
             <div class="study-actions-container">
@@ -230,9 +233,11 @@ function restoreDefaults() {
 }
 
 .advanced {
+    --collapse-gap: 1.25rem;
+
     display: flex;
     flex-direction: column;
-    gap: 1.25rem;
+    gap: var(--collapse-gap);
 }
 
 .advanced-toggle {
@@ -286,6 +291,12 @@ function restoreDefaults() {
     letter-spacing: 0.12em;
     text-transform: uppercase;
     transition: var(--site-transition);
+}
+
+.advanced-body {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
 }
 
 /* Closes the section while it's open, so the options don't run into the Start row */

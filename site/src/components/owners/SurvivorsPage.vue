@@ -38,7 +38,7 @@ const { state, results } = useListControls(survivors, survivorListConfig);
     flex-wrap: wrap;
     justify-content: center;
     gap: 0.8rem;
-    padding: 1rem 1rem 2.5rem;
+    padding: 1rem 1rem 3rem;
 }
 
 .owner-card {

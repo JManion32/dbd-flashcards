@@ -65,6 +65,6 @@ watch(() => props.openId, scrollToOpen, { flush: 'post' });
     width: 100%;
     max-width: 60rem;
     margin: 0 auto;
-    padding: 1rem 1rem 2.5rem;
+    padding: 1rem 1rem 3rem;
 }
 </style>

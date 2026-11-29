@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import '@/styles/collapse.css';
+
 import { computed } from 'vue';
 import { ChevronDown } from 'lucide-vue-next';
 
@@ -17,7 +19,7 @@ const props = defineProps<{
     addOns?: GameItem[];
 }>();
 
-// Rarest first (rarities.json runs Visceral -> Common), then A-Z within a rarity
+// rarities.json order (rarest first, Event last), then A-Z
 function byRarity(gameItems: GameItem[]) {
     const rank = (gameItem: GameItem) => {
         const index = rarityOrder.indexOf(gameItem.rarity ?? '');
@@ -79,11 +81,11 @@ const addOnsOpen = defineModel<boolean>('addOnsOpen', { default: false });
             </button>
             <!-- Always rendered so it can animate; inert while closed so its cards can't be tabbed to -->
             <div
-                class="owner-collapse"
+                class="collapse"
                 :class="{ open: addOnsOpen }"
                 :inert="!addOnsOpen"
             >
-                <div class="owner-collapse-inner">
+                <div class="collapse-inner">
                     <div class="owner-cards">
                         <GameItemModal
                             v-for="gameItem in addOns"
@@ -133,9 +135,11 @@ const addOnsOpen = defineModel<boolean>('addOnsOpen', { default: false });
 }
 
 .owner-section {
+    --collapse-gap: 1rem;
+
     display: flex;
     flex-direction: column;
-    gap: 1rem;
+    gap: var(--collapse-gap);
 }
 
 .owner-section-title {
@@ -148,9 +152,7 @@ const addOnsOpen = defineModel<boolean>('addOnsOpen', { default: false });
     font-weight: 900;
 }
 
-/* Row cards: as many columns as fit, stretched to span the box. A column is wide enough for the
-   longest name on the page (--row-card-name, from ItemsPage; x0.95 for the title's 0.95rem) plus the
-   card's padding, icon, and gap (GameItemModal's row variant), so names never wrap. Never wider than the box, for phones. */
+/* Columns fit the longest name (x0.95 for the 0.95rem title) plus the row card's padding, icon, and gap */
 .owner-cards {
     display: grid;
     grid-template-columns: repeat(
@@ -159,8 +161,6 @@ const addOnsOpen = defineModel<boolean>('addOnsOpen', { default: false });
     );
     gap: 0.6rem;
 }
-
-/* Full-width bar so it's an easy tap target, styled like a section title */
 
 /* Spans the whole row, so anywhere on the header line opens it */
 .owner-section-toggle {
@@ -181,34 +181,6 @@ const addOnsOpen = defineModel<boolean>('addOnsOpen', { default: false });
     &:hover {
         text-shadow: var(--small-text-glow);
     }
-}
-
-/* Opens by animating the row from 0fr to 1fr (its content's real height), so no fixed max-height.
-   The negative margin cancels .owner-section's 1rem gap while closed, so there's no empty space. */
-.owner-collapse {
-    display: grid;
-    grid-template-rows: 0fr;
-    margin-top: -1rem;
-    opacity: 0;
-    transition:
-        grid-template-rows 0.35s ease,
-        margin-top 0.35s ease,
-        opacity 0.25s ease;
-
-    &.open {
-        grid-template-rows: 1fr;
-        margin-top: 0;
-        opacity: 1;
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-        transition: none;
-    }
-}
-
-.owner-collapse-inner {
-    overflow: hidden;
-    min-height: 0;
 }
 
 .owner-section-chevron {

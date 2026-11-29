@@ -108,11 +108,8 @@ function renderPage(html: string, path: string, meta: PageMeta, body = '') {
     return page;
 }
 
-// Writes `<route>.html` next to index.html for every non-root route, every perk and add-on
-// (`perks/<id>.html`, `add-ons/<id>.html`), and every status effect (`status-effects/<id>.html`), with
-// that page's title, description, and canonical baked in. Crawlers read the raw HTML, so without this
-// every route would claim to be the home page. nginx serves them via `try_files $uri $uri.html`. Also writes sitemap.xml listing all of them, so
-// new perks, add-ons, and status effects are picked up by search engines with no extra steps.
+// Writes a `<route>.html` (served by nginx `try_files $uri $uri.html`) for every route, perk, add-on, and
+// status effect with its own head, so crawlers don't see every page as the home page. Also writes sitemap.xml.
 function routeHtml(): Plugin {
     return {
         name: 'route-html',
@@ -178,9 +175,7 @@ export default defineConfig({
         vue(),
         lastUpdated(),
         routeHtml(),
-        // Installable, offline-capable app. There's no backend, so caching the build is the whole
-        // site: the service worker downloads every script, style, font, and image on the first
-        // visit, and after that the app opens with no connection at all.
+        // Installable and fully offline: the service worker caches the whole build on the first visit
         VitePWA({
             // A new version waits until the user taps Reload (see UpdatePrompt.vue), so an update
             // never reloads the page in the middle of a study session

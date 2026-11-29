@@ -1,5 +1,3 @@
-/* Abstracts function implementation to simplify validate.mjs */
-
 import Ajv from 'ajv';
 import fs from 'node:fs';
 import path from 'node:path';

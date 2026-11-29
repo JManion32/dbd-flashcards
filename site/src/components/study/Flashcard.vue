@@ -297,10 +297,7 @@ onUnmounted(() => {
     animation: answer-badge-in 0.18s ease-out both;
 }
 
-/* Lift and tilt toward the correct button (right), then travel that way,
-   staying opaque long enough to read the badge before it fades.
-   The 47% keyframe is the rise/fly-off split: rise takes 47% of
-   --flashcard-exit-time, the fly-off the remaining 53%. */
+/* Lift and tilt toward the correct button (right), then fly off. 47% is the rise/fly-off split. */
 @keyframes flashcard-exit-correct {
     0% {
         transform: translate(0, 0) rotate(0deg) scale(1);

@@ -1,5 +1,3 @@
-/* Validate the perks and add-ons, ensuring all fields are correctly filled in. */
-
 import fs from 'node:fs';
 
 import {
@@ -134,7 +132,6 @@ const DATASETS = {
     },
 };
 
-// Location of data to be validated.
 const dataDir = process.argv[2];
 validateArgContent(2, dataDir, Object.keys(DATASETS));
 const rules = DATASETS[dataDir];
@@ -142,7 +139,6 @@ const rules = DATASETS[dataDir];
 // One schema covers the shape every data file shares; the dataset rules above handle the rest.
 createValidationFunction('schema.json');
 
-// Visceral, Very Rare, Rare, Uncommon, Common
 const allowedRarities = getAllowList('rarities.json');
 
 const allowedOwners = rules.owners && getAllowList(rules.owners);

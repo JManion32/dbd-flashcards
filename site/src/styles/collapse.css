@@ -1,0 +1,33 @@
+/* Animated open/close: grows from 0fr to 1fr (the content's real height). Put the content in .collapse-inner.
+   Set --collapse-gap to the parent's flex gap so the closed section leaves no empty space. */
+.collapse {
+    display: grid;
+    grid-template-rows: 0fr;
+    margin-top: calc(-1 * var(--collapse-gap, 0rem));
+    opacity: 0;
+    transition:
+        grid-template-rows 0.35s ease,
+        margin-top 0.35s ease,
+        opacity 0.25s ease;
+
+    &.open {
+        grid-template-rows: 1fr;
+        margin-top: 0;
+        opacity: 1;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        transition: none;
+    }
+}
+
+.collapse-inner {
+    overflow: hidden;
+    min-height: 0;
+
+    /* Unclip once open, so dropdowns and hover effects can spill out */
+    .collapse.open > & {
+        overflow: visible;
+        transition: overflow 0s 0.35s allow-discrete;
+    }
+}

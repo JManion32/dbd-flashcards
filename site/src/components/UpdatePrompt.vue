@@ -1,8 +1,5 @@
 <script setup lang="ts">
-/* Toasts from the service worker (vite.config.ts → VitePWA):
-   - "Ready to use offline" once the first visit has downloaded the whole site
-   - "New version available" when a deploy lands; the page only reloads when the user taps Reload,
-     so an update never interrupts a study session */
+/* Service worker toasts: "Ready to use offline" and "New version available" (reloads only on tap) */
 import { watch } from 'vue';
 import { useRegisterSW } from 'virtual:pwa-register/vue';
 

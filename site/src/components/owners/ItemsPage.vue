@@ -8,6 +8,7 @@ import OwnerDisplay from '@/components/owners/OwnerDisplay.vue';
 import { useData } from '@/stores/useData';
 import { useListControls } from '@/composables/useListControls';
 import { itemListConfig } from '@/utils/listConfigs/owners';
+import { descriptionText } from '@/utils/listConfigs/shared';
 import itemDescriptions from '@/data/item-descriptions.json';
 
 // items.json is just the item types (Flashlight, Toolbox, ...); there's no Universal entry
@@ -15,14 +16,16 @@ const { items, survivorItems, survivorAddOns } = useData();
 const itemsOf = (owner: string) => survivorItems.filter((item) => item.owner === owner);
 const addOnsOf = (owner: string) => survivorAddOns.value.filter((addOn) => addOn.owner === owner);
 
-// Search matches an item type (Flashlight), its variants (Utility Flashlight), or its add-ons (Odd Bulb),
+// Search matches an item type, or the name or description of any of its variants or add-ons,
 // and shows that item's whole box
 const config = {
     ...itemListConfig,
     search: (owner: string) => [
         owner,
-        ...itemsOf(owner).map((item) => item.name),
-        ...addOnsOf(owner).map((addOn) => addOn.name),
+        ...[...itemsOf(owner), ...addOnsOf(owner)].flatMap((gameItem) => [
+            gameItem.name,
+            ...descriptionText(gameItem.description),
+        ]),
     ],
 };
 const { state, results } = useListControls(items, config);
@@ -39,9 +42,7 @@ function collapseAll() {
 // What each item type is in general; the item rows below give each variant's specifics
 const descriptionOf = (owner: string): string | undefined => (itemDescriptions as Record<string, string>)[owner];
 
-// Every row card is sized to fit the longest name on the page, so no name wraps and every box gets
-// the same columns. Measured in the cards' real font, in em so it follows the site's font size;
-// OwnerDisplay reads it as --row-card-name. Character counts (ch) overestimated by ~25%.
+// Width of the longest name on the page (in em), so every box gets the same columns. OwnerDisplay reads it as --row-card-name.
 const longestName = ref('20ch');
 function measureLongestName() {
     const ctx = document.createElement('canvas').getContext('2d');
@@ -106,7 +107,7 @@ onMounted(() => {
     display: flex;
     flex-direction: column;
     gap: 3rem;
-    padding: 1rem 1rem 2.5rem;
+    padding: 1rem 1rem 3rem;
     align-items: center;
 }
 </style>

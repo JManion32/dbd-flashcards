@@ -18,10 +18,7 @@ const props = defineProps<{
 
 const route = useRoute();
 
-// The whole card is a link. On the status effects page, clicking selects this status effect (its own
-// URL) or, when it's already selected, goes back to the plain list, keeping the query (?side=Killer).
-// It replaces rather than pushes there, so Back leaves the page instead of stepping through every
-// highlight. Compact cards (inside another display) just link to the status effect's page.
+// On the status effects page, clicking toggles the highlight (replace, so Back leaves the page). Compact cards link to it.
 const toggleLink = computed(() =>
     props.compact
         ? { path: statusEffectPath(props.statusEffect) }
