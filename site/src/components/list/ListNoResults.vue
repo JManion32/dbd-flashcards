@@ -3,7 +3,7 @@ const memeImages = Object.values(
     import.meta.glob<string>('@/assets/meme-images/*.{png,jpg,jpeg,webp,gif}', {
         eager: true,
         import: 'default',
-    }),
+    })
 );
 
 const cursedImage = memeImages[Math.floor(Math.random() * memeImages.length)];
