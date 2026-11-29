@@ -168,3 +168,10 @@
         --owner-display-width: 60%;
     }
 }
+
+/* Big Desktops */
+@media (width >= 2560px) {
+    :root {
+        --site-font-size: 17px;
+    }
+}

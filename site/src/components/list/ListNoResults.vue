@@ -1,5 +1,12 @@
 <script setup lang="ts">
-import cursedImage from '@/assets/cursed-image.png';
+const memeImages = Object.values(
+    import.meta.glob<string>('@/assets/meme-images/*.{png,jpg,jpeg,webp,gif}', {
+        eager: true,
+        import: 'default',
+    }),
+);
+
+const cursedImage = memeImages[Math.floor(Math.random() * memeImages.length)];
 </script>
 
 <template>
@@ -23,6 +30,7 @@ import cursedImage from '@/assets/cursed-image.png';
 .no-match-img {
     height: 20rem;
     width: 20rem;
+    object-fit: contain;
 }
 
 .no-matches {
