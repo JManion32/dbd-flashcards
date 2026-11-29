@@ -11,8 +11,5 @@
             "content": "Survivors hit by a [Tail Attack] suffer [Mangled] for [70s]."
         }
     ],
-    "tags": [
-        "Mangled"
-    ],
     "version": "10.3.0"
 }

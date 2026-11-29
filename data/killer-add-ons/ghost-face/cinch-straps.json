@@ -11,8 +11,5 @@
             "content": "[Night Shroud] remains active after a failed basic attack."
         }
     ],
-    "tags": [
-        "Basic Attack"
-    ],
     "version": "10.3.0"
 }

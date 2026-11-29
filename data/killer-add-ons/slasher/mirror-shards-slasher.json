@@ -11,8 +11,5 @@
             "content": "[Impaled] Survivors suffer [Broken] for [40s] after extracting the [Spike]."
         }
     ],
-    "tags": [
-        "Broken"
-    ],
     "version": "10.3.0"
 }

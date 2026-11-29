@@ -11,8 +11,5 @@
             "content": "Survivors swarmed by [Dire Crows] gain [15%] [Hindered] for [1.5s]."
         }
     ],
-    "tags": [
-        "Hinder"
-    ],
     "version": "10.3.0"
 }

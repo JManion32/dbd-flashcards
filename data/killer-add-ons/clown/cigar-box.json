@@ -11,8 +11,5 @@
             "content": "While you or a Survivor are [Invigorated], you see the Auras of all other Survivors and Killers within [6m]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

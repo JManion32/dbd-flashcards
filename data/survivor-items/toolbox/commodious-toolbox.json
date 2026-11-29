@@ -23,10 +23,5 @@
             "content": "Increases sabotage speed by [50%]."
         }
     ],
-    "tags": [
-        "Generator",
-        "Repairing",
-        "Sabotaging"
-    ],
     "version": "10.3.0"
 }

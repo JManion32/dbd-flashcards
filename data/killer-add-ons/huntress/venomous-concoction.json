@@ -11,8 +11,5 @@
             "content": "[Hatchets] inflict [Exhausted] for [5s]."
         }
     ],
-    "tags": [
-        "Exhaustion"
-    ],
     "version": "10.3.0"
 }

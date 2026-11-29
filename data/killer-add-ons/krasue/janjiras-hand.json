@@ -22,8 +22,5 @@
             "content": "When all Generators are completed, [Headlong Flight] is fully charged and its recharge rate is permanently increased by [25%]."
         }
     ],
-    "tags": [
-        "Generator"
-    ],
     "version": "10.3.0"
 }

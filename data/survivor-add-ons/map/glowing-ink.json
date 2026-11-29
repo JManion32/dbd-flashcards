@@ -11,8 +11,5 @@
             "content": "Increases Aura reveal duration by [2s]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

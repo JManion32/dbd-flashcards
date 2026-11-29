@@ -10,9 +10,5 @@
             "content": "While injured, whenever another Survivor within [32m] loses a Health State, you gain [50%] healing progress."
         }
     ],
-    "tags": [
-        "Healing",
-        "Injured State"
-    ],
     "version": "10.3.0"
 }

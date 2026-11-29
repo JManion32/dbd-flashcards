@@ -11,8 +11,5 @@
             "content": "Survivors within the Aura range of a [Hallucination] suffer [Oblivious]."
         }
     ],
-    "tags": [
-        "Oblivious"
-    ],
     "version": "10.3.0"
 }

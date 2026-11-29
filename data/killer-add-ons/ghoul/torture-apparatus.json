@@ -11,8 +11,5 @@
             "content": "Gain [5%] [Haste] for [6s] when [Enraged Mode] ends."
         }
     ],
-    "tags": [
-        "Haste"
-    ],
     "version": "10.3.0"
 }

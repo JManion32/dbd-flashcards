@@ -11,8 +11,5 @@
             "content": "Survivors swarmed by [Dire Crows] suffer [Exhausted]."
         }
     ],
-    "tags": [
-        "Exhaustion"
-    ],
     "version": "10.3.0"
 }

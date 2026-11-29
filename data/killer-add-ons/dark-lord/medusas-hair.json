@@ -11,8 +11,5 @@
             "content": "Survivors within [8m] of your [Teleport] destination suffer [8%] [Hindered] for [4s]."
         }
     ],
-    "tags": [
-        "Hinder"
-    ],
     "version": "10.3.0"
 }

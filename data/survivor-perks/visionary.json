@@ -14,9 +14,5 @@
             "content": "Whenever a Generator is completed, this deactivates for [16s]."
         }
     ],
-    "tags": [
-        "Aura",
-        "Generator"
-    ],
     "version": "10.3.0"
 }

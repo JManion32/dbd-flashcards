@@ -11,8 +11,5 @@
             "content": "Increases the [Nightfall] charge rate by [25%] while any Survivor is injured."
         }
     ],
-    "tags": [
-        "Injured State"
-    ],
     "version": "10.3.0"
 }

@@ -11,8 +11,5 @@
             "content": "Survivors with a [Claw Trap] have [20%] smaller Skill Checks until the [Claw Trap] is removed."
         }
     ],
-    "tags": [
-        "Skill Check"
-    ],
     "version": "10.3.0"
 }

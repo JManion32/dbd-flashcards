@@ -1,4 +1,4 @@
-import { items, killers, survivors, tags } from '@/utils/loadData';
+import { items, killers, survivors } from '@/utils/loadData';
 import { byName, descriptionText, sideSelect } from '@/utils/listConfigs/shared';
 import type { GameItem } from '@/types/gameItem';
 import type { FilterControl, ListConfig, ListState } from '@/types/listConfig';
@@ -12,15 +12,6 @@ const killerFilter: FilterControl<GameItem> = {
     label: 'Killers',
     items: killers,
     visible: showsSide('Killer'),
-};
-
-const tagFilter: FilterControl<GameItem> = {
-    kind: 'many',
-    key: 'tags',
-    label: 'Tags',
-    items: tags,
-    // Items that have every selected tag
-    match: (gameItem, selected) => selected.every((tag) => gameItem.tags.includes(tag)),
 };
 
 // Survivor items only check the survivor-side list and killer items the killer list, so
@@ -61,7 +52,6 @@ export const perkListConfig: ListConfig<GameItem> = {
             visible: showsSide('Survivor'),
         },
         killerFilter,
-        tagFilter,
     ],
     order: alpha,
     match: ownerMatch('survivors'),
@@ -80,7 +70,6 @@ export const addOnListConfig: ListConfig<GameItem> = {
             visible: showsSide('Survivor'),
         },
         killerFilter,
-        tagFilter,
     ],
     order: (a, b) => rarityRank(a) - rarityRank(b) || alpha(a, b),
     match: ownerMatch('items'),

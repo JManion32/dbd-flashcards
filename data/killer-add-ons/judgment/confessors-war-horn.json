@@ -11,8 +11,5 @@
             "content": "Survivors who gain [Heresy] also suffer [Exhausted] for [10s]."
         }
     ],
-    "tags": [
-        "Exhaustion"
-    ],
     "version": "10.3.0"
 }

@@ -11,8 +11,5 @@
             "content": "[Weakened] and injured Survivors suffer [Deep Wound] when they [Dispel] a [Hallucination]."
         }
     ],
-    "tags": [
-        "Injured State"
-    ],
     "version": "10.3.0"
 }

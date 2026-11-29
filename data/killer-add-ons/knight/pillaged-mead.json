@@ -11,9 +11,5 @@
             "content": "[Guards] break Pallets and Breakable Walls and damage Generators [10%] faster."
         }
     ],
-    "tags": [
-        "Generator",
-        "Pallet"
-    ],
     "version": "10.3.0"
 }

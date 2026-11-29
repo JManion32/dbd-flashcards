@@ -11,8 +11,5 @@
             "content": "Survivors detected by a [Guard] suffer [Blindness] for [75s]."
         }
     ],
-    "tags": [
-        "Blindness"
-    ],
     "version": "10.3.0"
 }

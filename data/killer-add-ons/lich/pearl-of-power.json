@@ -11,8 +11,5 @@
             "content": "Landing a Basic Attack decreases the remaining cooldown of your [Spells] by [2s]."
         }
     ],
-    "tags": [
-        "Basic Attack"
-    ],
     "version": "10.3.0"
 }

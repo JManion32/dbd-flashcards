@@ -11,9 +11,5 @@
             "content": "Each time you cast a [Spell], you see the Auras of Survivors within [6m] of a [Treasure Chest] for [4s]."
         }
     ],
-    "tags": [
-        "Aura",
-        "Chest"
-    ],
     "version": "10.3.0"
 }

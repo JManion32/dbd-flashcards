@@ -11,8 +11,5 @@
             "content": "When [Evil Incarnate] ends, the Auras of all Survivors are revealed for [4s]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

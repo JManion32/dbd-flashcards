@@ -26,9 +26,5 @@
             "content": "Has [4] charges, which recharge over [70s]."
         }
     ],
-    "tags": [
-        "Aura",
-        "Scratch Marks"
-    ],
     "version": "10.3.0"
 }

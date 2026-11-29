@@ -11,8 +11,5 @@
             "content": "[Hatchets] inflict [Blindness] for [60s]."
         }
     ],
-    "tags": [
-        "Blindness"
-    ],
     "version": "10.3.0"
 }

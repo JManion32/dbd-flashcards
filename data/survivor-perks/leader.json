@@ -14,13 +14,5 @@
             "content": "This lingers for [20s] after they leave your range."
         }
     ],
-    "tags": [
-        "Chest",
-        "Exit Gate",
-        "Healing",
-        "Sabotaging",
-        "Totem",
-        "Unhooking"
-    ],
     "version": "10.3.0"
 }

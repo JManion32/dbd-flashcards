@@ -15,10 +15,5 @@
             "content": "This lingers for [3s] after they wake up by any means."
         }
     ],
-    "tags": [
-        "Blocked",
-        "End Game",
-        "Exit Gate"
-    ],
     "version": "10.3.0"
 }

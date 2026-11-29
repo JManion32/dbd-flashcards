@@ -11,8 +11,5 @@
             "content": "Survivors with a [Claw Trap] suffer [Blindness] until the [Claw Trap] is removed."
         }
     ],
-    "tags": [
-        "Blindness"
-    ],
     "version": "10.3.0"
 }

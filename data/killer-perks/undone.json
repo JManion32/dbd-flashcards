@@ -22,11 +22,5 @@
         }
     ],
     "quote": "\"Erratic behavior in machinery could be related to [REDACTED], further testing required.\" -OSS Report, 12/02/1943",
-    "tags": [
-        "Blocked",
-        "Generator",
-        "Hooking",
-        "Regression"
-    ],
     "version": "10.3.0"
 }

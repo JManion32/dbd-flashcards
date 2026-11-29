@@ -11,9 +11,5 @@
             "content": "When [Worldbreaker Mode] ends, injured Survivors suffer [Broken] for [20s]."
         }
     ],
-    "tags": [
-        "Broken",
-        "Injured State"
-    ],
     "version": "10.3.0"
 }

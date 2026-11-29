@@ -11,8 +11,5 @@
             "content": "Survivors who enter the radius of [Dispelling Sphere] suffer [Exhausted] for [30s]."
         }
     ],
-    "tags": [
-        "Exhaustion"
-    ],
     "version": "10.3.0"
 }

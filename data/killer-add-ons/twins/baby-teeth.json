@@ -11,8 +11,5 @@
             "content": "Crushing [Victor] while he is latched on inflicts [Blindness] for [30s]."
         }
     ],
-    "tags": [
-        "Blindness"
-    ],
     "version": "10.3.0"
 }

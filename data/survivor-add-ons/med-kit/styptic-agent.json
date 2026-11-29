@@ -11,8 +11,5 @@
             "content": "Increases self-healing speed by [15%]."
         }
     ],
-    "tags": [
-        "Healing"
-    ],
     "version": "10.3.0"
 }

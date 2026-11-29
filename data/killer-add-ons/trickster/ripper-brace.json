@@ -11,11 +11,5 @@
             "content": "For each [Style Rank], you basic-vault Windows, basic-break Pallets and Breakable Walls, and damage Generators [6%] faster."
         }
     ],
-    "tags": [
-        "Generator",
-        "Pallet",
-        "Vaulting",
-        "Window"
-    ],
     "version": "10.3.0"
 }

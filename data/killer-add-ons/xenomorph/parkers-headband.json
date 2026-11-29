@@ -11,8 +11,5 @@
             "content": "Gain [5%] [Haste] for [3s] after exiting the [Tunnels]."
         }
     ],
-    "tags": [
-        "Haste"
-    ],
     "version": "10.3.0"
 }

@@ -14,10 +14,5 @@
             "content": "For that time, whenever a Survivor hits a good basic Skill Check while repairing that Generator, you are alerted."
         }
     ],
-    "tags": [
-        "Generator",
-        "Regression",
-        "Skill Check"
-    ],
     "version": "10.3.0"
 }

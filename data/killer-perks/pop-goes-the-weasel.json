@@ -10,10 +10,5 @@
             "content": "Whenever you hook a Survivor, for the next [45s], when you damage a Generator, it explodes and loses [15%] more progress."
         }
     ],
-    "tags": [
-        "Generator",
-        "Hooking",
-        "Regression"
-    ],
     "version": "10.3.0"
 }

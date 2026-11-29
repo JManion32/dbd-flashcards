@@ -11,9 +11,5 @@
             "content": "For [20s] after a Survivor becomes affected by [Houndsense], you break Pallets and Breakable Walls and damage Generators [30%] faster."
         }
     ],
-    "tags": [
-        "Generator",
-        "Pallet"
-    ],
     "version": "10.3.0"
 }

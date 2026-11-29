@@ -1,7 +1,6 @@
 import type { GameItem } from '@/types/gameItem';
 import type { StatusEffect } from '@/types/statusEffect';
 import lastUpdatedDates from 'virtual:last-updated';
-import tagList from '../../../data/validation/tags.json';
 import killerList from '../../../data/validation/killers.json';
 import survivorList from '../../../data/validation/survivors.json';
 import itemList from '../../../data/validation/items.json';
@@ -66,7 +65,6 @@ const alphabeticalOwners = (list: string[]) => [
     ...alphabetical(list.filter((owner) => owner !== 'Universal')),
 ];
 
-export const tags = alphabetical(tagList);
 export const killers = alphabeticalOwners(killerList);
 export const survivors = alphabeticalOwners(survivorList);
 export const items = alphabetical(itemList);

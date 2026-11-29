@@ -14,11 +14,5 @@
             "content": "When you hook a Survivor, block all Hex Totems for [6s] for each lit Hex Totem."
         }
     ],
-    "tags": [
-        "Blocked",
-        "Hex",
-        "Hooking",
-        "Totem"
-    ],
     "version": "10.3.0"
 }

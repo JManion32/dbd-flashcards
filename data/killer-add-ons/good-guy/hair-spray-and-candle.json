@@ -11,8 +11,5 @@
             "content": "Decreases the time Basic Attacks remove from [Hidey-Ho Mode] by [20%]."
         }
     ],
-    "tags": [
-        "Basic Attack"
-    ],
     "version": "10.3.0"
 }

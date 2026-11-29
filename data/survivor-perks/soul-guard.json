@@ -18,10 +18,5 @@
             "content": "Cooldown: [30s]."
         }
     ],
-    "tags": [
-        "Endurance",
-        "Healing",
-        "Hex"
-    ],
     "version": "10.3.0"
 }

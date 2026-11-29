@@ -11,8 +11,5 @@
             "content": "[Reverse Bear Traps] inflict [Hemorrhage] when the Survivor is injured by any means."
         }
     ],
-    "tags": [
-        "Hemorrhage"
-    ],
     "version": "10.3.0"
 }

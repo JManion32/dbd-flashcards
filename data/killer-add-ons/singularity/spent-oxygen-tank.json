@@ -11,8 +11,5 @@
             "content": "Survivors suffer [Exhausted] for [6s] when they become [Slipstreamed]."
         }
     ],
-    "tags": [
-        "Exhaustion"
-    ],
     "version": "10.3.0"
 }

@@ -11,10 +11,5 @@
             "content": "While in [Enraged Mode], Windows you vault are blocked for [10s]."
         }
     ],
-    "tags": [
-        "Blocked",
-        "Vaulting",
-        "Window"
-    ],
     "version": "10.3.0"
 }

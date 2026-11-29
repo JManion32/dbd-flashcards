@@ -11,8 +11,5 @@
             "content": "Exiting a [Biopod] within [2s] of [Slipstreaming] a Survivor decreases your Terror Radius by [12m] for [12s]."
         }
     ],
-    "tags": [
-        "Terror Radius"
-    ],
     "version": "10.3.0"
 }

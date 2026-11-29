@@ -11,8 +11,5 @@
             "content": "[Intoxication] inflicts [Mangled] on injured Survivors for [70s]."
         }
     ],
-    "tags": [
-        "Mangled"
-    ],
     "version": "10.3.0"
 }

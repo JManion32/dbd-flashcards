@@ -11,8 +11,5 @@
             "content": "Decreases your Terror Radius by [8m] while [Hidey-Ho Mode] is on cooldown."
         }
     ],
-    "tags": [
-        "Terror Radius"
-    ],
     "version": "10.3.0"
 }

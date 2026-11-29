@@ -11,8 +11,5 @@
             "content": "Survivors suffer [Exhausted] for [30s] after deploying a [Turret]."
         }
     ],
-    "tags": [
-        "Exhaustion"
-    ],
     "version": "10.3.0"
 }

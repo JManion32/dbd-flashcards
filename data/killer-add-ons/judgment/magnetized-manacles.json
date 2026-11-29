@@ -15,8 +15,5 @@
             "content": "Each [Token] increases the duration of [Zealous] by [10%]."
         }
     ],
-    "tags": [
-        "Token"
-    ],
     "version": "10.3.0"
 }

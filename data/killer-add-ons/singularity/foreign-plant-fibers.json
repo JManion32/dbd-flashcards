@@ -11,10 +11,5 @@
             "content": "Decreases the duration of [Hindered] after being stunned by a Pallet during [Overclock Mode] by [20%]."
         }
     ],
-    "tags": [
-        "Hinder",
-        "Pallet",
-        "Stun"
-    ],
     "version": "10.3.0"
 }

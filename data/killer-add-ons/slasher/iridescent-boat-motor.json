@@ -15,9 +15,5 @@
             "content": "Performing a [Jump Scare] blocks all marked Windows for [13s]."
         }
     ],
-    "tags": [
-        "Blocked",
-        "Window"
-    ],
     "version": "10.3.0"
 }

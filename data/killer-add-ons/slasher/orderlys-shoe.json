@@ -11,8 +11,5 @@
             "content": "Increases the duration of [Haste] after a [Jump Scare] by [5s]."
         }
     ],
-    "tags": [
-        "Haste"
-    ],
     "version": "10.3.0"
 }

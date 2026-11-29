@@ -18,10 +18,5 @@
             "content": "Whenever you unlock a Chest, you are [50%] more likely to find an item of higher rarity."
         }
     ],
-    "tags": [
-        "Aura",
-        "Chest",
-        "Items"
-    ],
     "version": "10.3.0"
 }

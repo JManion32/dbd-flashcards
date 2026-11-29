@@ -11,9 +11,5 @@
             "content": "Gain [Undetectable] for [20s] when a Generator is completed while you are in [Enraged Mode]."
         }
     ],
-    "tags": [
-        "Generator",
-        "Undetectable"
-    ],
     "version": "10.3.0"
 }

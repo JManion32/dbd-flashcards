@@ -21,11 +21,5 @@
             "content": "This can only apply to one Survivor at a time."
         }
     ],
-    "tags": [
-        "Aura",
-        "Healing",
-        "Oblivious",
-        "Scream"
-    ],
     "version": "10.3.0"
 }

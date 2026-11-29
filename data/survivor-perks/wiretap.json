@@ -14,10 +14,5 @@
             "content": "While the Killer is within [14m] of a trapped Generator, all Survivors see the Killer's Aura."
         }
     ],
-    "tags": [
-        "Aura",
-        "Generator",
-        "Repairing"
-    ],
     "version": "10.3.0"
 }

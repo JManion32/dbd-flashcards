@@ -15,8 +15,5 @@
             "content": "Decreases your Terror Radius by [8m] while the [Dog] is away from you."
         }
     ],
-    "tags": [
-        "Terror Radius"
-    ],
     "version": "10.3.0"
 }

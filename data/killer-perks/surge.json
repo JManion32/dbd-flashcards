@@ -18,11 +18,5 @@
         }
     ],
     "quote": "\"The creature appears to have some unknown influence over electricity and nearby electronics.\" -Hawkins National Laboratory",
-    "tags": [
-        "Basic Attack",
-        "Generator",
-        "Regression",
-        "Scream"
-    ],
     "version": "10.3.0"
 }

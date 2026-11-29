@@ -11,8 +11,5 @@
             "content": "Survivors who use [First Aid Spray] suffer [Oblivious] for [30s]."
         }
     ],
-    "tags": [
-        "Oblivious"
-    ],
     "version": "10.3.0"
 }

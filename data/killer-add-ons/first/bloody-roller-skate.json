@@ -11,8 +11,5 @@
             "content": "Gain [20%] [Haste] for [1.5s] when exiting an [Undergate Attack]."
         }
     ],
-    "tags": [
-        "Haste"
-    ],
     "version": "10.3.0"
 }

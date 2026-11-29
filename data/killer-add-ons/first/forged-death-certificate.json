@@ -11,9 +11,5 @@
             "content": "Placing a [Worldbreaker Token] on a Survivor with [Vine Attack] grants [Undetectable] until the next [Worldbreaker Mode] activation."
         }
     ],
-    "tags": [
-        "Token",
-        "Undetectable"
-    ],
     "version": "10.3.0"
 }

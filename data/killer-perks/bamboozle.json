@@ -18,10 +18,5 @@
             "content": "Only [1] Window can be blocked at a time."
         }
     ],
-    "tags": [
-        "Blocked",
-        "Vaulting",
-        "Window"
-    ],
     "version": "10.3.0"
 }

@@ -24,10 +24,5 @@
             "content": "Once the gates are powered, if [15] or more tokens have been collected, gain [6%] [Haste] when not using [Feral Frenzy]."
         }
     ],
-    "tags": [
-        "End Game",
-        "Haste",
-        "Token"
-    ],
     "version": "10.3.0"
 }

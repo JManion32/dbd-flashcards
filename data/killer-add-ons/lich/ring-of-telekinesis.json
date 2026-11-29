@@ -11,10 +11,5 @@
             "content": "For [10s] after casting [Mage Hand] on an upright Pallet, you vault Windows [10%] faster."
         }
     ],
-    "tags": [
-        "Pallet",
-        "Vaulting",
-        "Window"
-    ],
     "version": "10.3.0"
 }

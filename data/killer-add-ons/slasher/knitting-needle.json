@@ -11,8 +11,5 @@
             "content": "Increases the time it takes injured [Impaled] Survivors to extract the [Spike] from themselves by [20%]."
         }
     ],
-    "tags": [
-        "Injured State"
-    ],
     "version": "10.3.0"
 }

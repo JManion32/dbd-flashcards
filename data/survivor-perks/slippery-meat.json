@@ -14,9 +14,5 @@
             "content": "Whenever you are unhooked, you gain [7%] more [Haste]."
         }
     ],
-    "tags": [
-        "Haste",
-        "Unhooking"
-    ],
     "version": "10.3.0"
 }

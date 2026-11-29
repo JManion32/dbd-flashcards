@@ -14,10 +14,5 @@
             "content": "This ends [45s] after an Exit Gate is opened."
         }
     ],
-    "tags": [
-        "Broken",
-        "End Game",
-        "Exit Gate"
-    ],
     "version": "10.3.0"
 }

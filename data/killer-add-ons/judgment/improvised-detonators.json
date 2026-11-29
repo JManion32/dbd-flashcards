@@ -15,10 +15,5 @@
             "content": "If you then have [4] or more [Tokens], the Generator with the most progress explodes and instantly regresses by [20%] of its total progress."
         }
     ],
-    "tags": [
-        "Generator",
-        "Regression",
-        "Token"
-    ],
     "version": "10.3.0"
 }

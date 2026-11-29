@@ -11,8 +11,5 @@
             "content": "You see a Survivor's Aura for [8s] after they use a [First Aid Spray]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

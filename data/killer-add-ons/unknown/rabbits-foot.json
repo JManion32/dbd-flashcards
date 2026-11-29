@@ -15,8 +15,5 @@
             "content": "Survivors injured by [UVX] suffer [Hemorrhage] for [45s]."
         }
     ],
-    "tags": [
-        "Hemorrhage"
-    ],
     "version": "10.3.0"
 }

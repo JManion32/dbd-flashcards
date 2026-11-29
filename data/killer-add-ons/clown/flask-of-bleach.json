@@ -11,8 +11,5 @@
             "content": "Increases the [Hindered] penalty from [Intoxication] by an additional [2%]."
         }
     ],
-    "tags": [
-        "Hinder"
-    ],
     "version": "10.3.0"
 }

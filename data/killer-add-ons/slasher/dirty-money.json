@@ -15,12 +15,5 @@
             "content": "If you are not holding a [Spike] when vaulting a Window or breaking a Pallet or Breakable Wall, spend [1] [Token] to gain a [Spike]."
         }
     ],
-    "tags": [
-        "Generator",
-        "Pallet",
-        "Token",
-        "Vaulting",
-        "Window"
-    ],
     "version": "10.3.0"
 }

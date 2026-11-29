@@ -14,11 +14,5 @@
             "content": "You bless and cleanse Totems and unlock Chests silently, and [25%] faster."
         }
     ],
-    "tags": [
-        "Chest",
-        "Crow",
-        "Scream",
-        "Totem"
-    ],
     "version": "10.3.0"
 }

@@ -11,8 +11,5 @@
             "content": "Survivors hit by airborne [UVX] suffer [Hindered] for an additional [2s]."
         }
     ],
-    "tags": [
-        "Hinder"
-    ],
     "version": "10.3.0"
 }

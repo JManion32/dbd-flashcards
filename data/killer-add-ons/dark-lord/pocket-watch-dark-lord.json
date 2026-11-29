@@ -11,8 +11,5 @@
             "content": "Breaking a Pallet or Breakable Wall instantly recharges [Teleport]."
         }
     ],
-    "tags": [
-        "Pallet"
-    ],
     "version": "10.3.0"
 }

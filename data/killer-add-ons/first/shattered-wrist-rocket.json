@@ -11,9 +11,5 @@
             "content": "Dropped Pallets and Generators caught in the blast of an [Undergate Attack] break and explode."
         }
     ],
-    "tags": [
-        "Generator",
-        "Pallet"
-    ],
     "version": "10.3.0"
 }

@@ -11,8 +11,5 @@
             "content": "Survivors within the [Axe's] area of effect suffer [Exhausted] for [5s]."
         }
     ],
-    "tags": [
-        "Exhaustion"
-    ],
     "version": "10.3.0"
 }

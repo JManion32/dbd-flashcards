@@ -11,10 +11,5 @@
             "content": "While injured Survivors are [Tortured], they gain [Mangled] and [Hemorrhage]. These effects linger for [40s] after [Torture] is removed."
         }
     ],
-    "tags": [
-        "Hemorrhage",
-        "Injured State",
-        "Mangled"
-    ],
     "version": "10.3.0"
 }

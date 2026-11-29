@@ -11,8 +11,5 @@
             "content": "[Slipstreamed] Survivors hear your Terror Radius as if you were nearby."
         }
     ],
-    "tags": [
-        "Terror Radius"
-    ],
     "version": "10.3.0"
 }

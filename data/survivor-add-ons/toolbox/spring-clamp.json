@@ -11,8 +11,5 @@
             "content": "Your repair noises are reduced by [8m]."
         }
     ],
-    "tags": [
-        "Repairing"
-    ],
     "version": "10.3.0"
 }

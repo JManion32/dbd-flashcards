@@ -11,8 +11,5 @@
             "content": "[Hatchet] hits grant [2%] [Haste] for [5s]."
         }
     ],
-    "tags": [
-        "Haste"
-    ],
     "version": "10.3.0"
 }

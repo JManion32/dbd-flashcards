@@ -11,8 +11,5 @@
             "content": "Survivors with at least [4] stacks of [Condemned] suffer [Blindness]."
         }
     ],
-    "tags": [
-        "Blindness"
-    ],
     "version": "10.3.0"
 }

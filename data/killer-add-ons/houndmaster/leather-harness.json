@@ -15,8 +15,5 @@
             "content": "This bonus becomes permanent once all Generators are completed."
         }
     ],
-    "tags": [
-        "Generator"
-    ],
     "version": "10.3.0"
 }

@@ -11,8 +11,5 @@
             "content": "Performing a [Scamper] reveals the Auras of Survivors within [16m] for [3s]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

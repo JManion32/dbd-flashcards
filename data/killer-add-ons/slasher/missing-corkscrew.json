@@ -15,9 +15,5 @@
             "content": "Gain [Undetectable] while a Survivor is [Impaled] and for [13s] after they extract the [Spike]."
         }
     ],
-    "tags": [
-        "Terror Radius",
-        "Undetectable"
-    ],
     "version": "10.3.0"
 }

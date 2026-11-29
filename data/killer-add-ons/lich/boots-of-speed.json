@@ -11,8 +11,5 @@
             "content": "Casting [Mage Hand] grants [3%] [Haste] for [2s]."
         }
     ],
-    "tags": [
-        "Haste"
-    ],
     "version": "10.3.0"
 }

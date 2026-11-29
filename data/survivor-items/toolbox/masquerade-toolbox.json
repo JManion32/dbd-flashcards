@@ -27,10 +27,5 @@
             "content": "Detonates a firework once depleted."
         }
     ],
-    "tags": [
-        "Generator",
-        "Repairing",
-        "Sabotaging"
-    ],
     "version": "10.3.0"
 }

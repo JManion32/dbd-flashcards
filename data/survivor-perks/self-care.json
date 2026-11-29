@@ -10,8 +10,5 @@
             "content": "You can heal yourself without a Med-Kit at [65%] speed."
         }
     ],
-    "tags": [
-        "Healing"
-    ],
     "version": "10.3.0"
 }

@@ -11,8 +11,5 @@
             "content": "Hitting a Survivor within [30s] of exiting the [Tunnels] causes all Survivors farther than [16m] from you to scream and reveal their location."
         }
     ],
-    "tags": [
-        "Scream"
-    ],
     "version": "10.3.0"
 }

@@ -11,8 +11,5 @@
             "content": "[Blink Attacks] inflict [Mangled] for [70s]."
         }
     ],
-    "tags": [
-        "Mangled"
-    ],
     "version": "10.3.0"
 }

@@ -11,8 +11,5 @@
             "content": "Reveals the auras of Survivors hit by [Hatchets] for [5s]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

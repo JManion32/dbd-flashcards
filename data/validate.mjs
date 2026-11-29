@@ -12,8 +12,6 @@ import {
     assertFieldPresence,
     validateField,
     assertLowerKebabCase,
-    validateList,
-    assertAlphabeticalList,
     assertSemanticVersion,
     assertBalancedBrackets,
     assertImageExists,
@@ -32,7 +30,6 @@ validateArgLength(process.argv.length, 3);
 const GAME_ITEM = {
     required: [
         'owner',
-        'tags',
     ],
     forbidden: [],
 };
@@ -124,7 +121,6 @@ const DATASETS = {
             'owner',
             'rarity',
             'quote',
-            'tags',
         ],
         sides: [
             'Survivor',
@@ -145,9 +141,6 @@ const rules = DATASETS[dataDir];
 
 // One schema covers the shape every data file shares; the dataset rules above handle the rest.
 createValidationFunction('schema.json');
-
-// exhaustion, elusive, exposed, etc
-const allowedTags = getAllowList('tags.json');
 
 // Visceral, Very Rare, Rare, Uncommon, Common
 const allowedRarities = getAllowList('rarities.json');
@@ -202,14 +195,6 @@ for (const [
     }
     if ('rarity' in parsedFile && validateField(file, 'rarity', parsedFile.rarity, allowedRarities)) {
         hasErrors = true;
-    }
-    if ('tags' in parsedFile) {
-        if (validateList(file, 'tag', parsedFile.tags, allowedTags)) {
-            hasErrors = true;
-        }
-        if (assertAlphabeticalList(file, 'Tags', parsedFile.tags)) {
-            hasErrors = true;
-        }
     }
 }
 

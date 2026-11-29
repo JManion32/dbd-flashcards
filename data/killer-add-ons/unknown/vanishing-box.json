@@ -15,8 +15,5 @@
             "content": "Increases the [Hallucination] spawn time by [120%]."
         }
     ],
-    "tags": [
-        "Generator"
-    ],
     "version": "10.3.0"
 }

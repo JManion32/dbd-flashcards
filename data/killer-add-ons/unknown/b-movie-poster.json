@@ -11,8 +11,5 @@
             "content": "Survivors damaged by the [Blast Area] of [UVX] suffer [Broken] for [30s]."
         }
     ],
-    "tags": [
-        "Broken"
-    ],
     "version": "10.3.0"
 }

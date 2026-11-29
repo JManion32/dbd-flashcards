@@ -11,8 +11,5 @@
             "content": "You see the Auras of Survivors narrowly missed by [Flight of the Damned] for [3s]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

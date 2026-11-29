@@ -11,8 +11,5 @@
             "content": "While performing a [Slice & Dice], you see the Auras of Survivors within [6m] for [2.5s]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

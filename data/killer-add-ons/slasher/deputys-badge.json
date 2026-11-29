@@ -15,10 +15,5 @@
             "content": "If Survivors are repairing the Generator, it does not explode, but they get a special Skill Check."
         }
     ],
-    "tags": [
-        "Generator",
-        "Regression",
-        "Skill Check"
-    ],
     "version": "10.3.0"
 }

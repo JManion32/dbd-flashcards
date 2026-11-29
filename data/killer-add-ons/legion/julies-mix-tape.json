@@ -11,8 +11,5 @@
             "content": "If you are stunned during [Feral Frenzy], your Power gauge refills when the stun ends."
         }
     ],
-    "tags": [
-        "Stun"
-    ],
     "version": "10.3.0"
 }

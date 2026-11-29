@@ -11,8 +11,5 @@
             "content": "Decreases the range at which Survivors can see the Aura of your [Hallucinations] by [35%]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

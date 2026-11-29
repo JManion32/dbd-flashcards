@@ -11,8 +11,5 @@
             "content": "Decreases the time it takes to exit a locked Locker by [0.4s]."
         }
     ],
-    "tags": [
-        "Locker"
-    ],
     "version": "10.3.0"
 }

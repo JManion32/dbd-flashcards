@@ -15,10 +15,5 @@
             "content": "Only one Window can be marked at a time."
         }
     ],
-    "tags": [
-        "Blocked",
-        "Vaulting",
-        "Window"
-    ],
     "version": "10.3.0"
 }

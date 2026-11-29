@@ -11,8 +11,5 @@
             "content": "When you miss [Punishment of the Damned], you see the Auras of Survivors within [3m] for [6s]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

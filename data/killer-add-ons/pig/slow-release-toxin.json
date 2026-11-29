@@ -11,8 +11,5 @@
             "content": "[Reverse Bear Traps] inflict [Exhausted] until removed."
         }
     ],
-    "tags": [
-        "Exhaustion"
-    ],
     "version": "10.3.0"
 }

@@ -15,8 +15,5 @@
             "content": "Decreases [Corrupt Purge] duration by [20s]."
         }
     ],
-    "tags": [
-        "Generator"
-    ],
     "version": "10.3.0"
 }

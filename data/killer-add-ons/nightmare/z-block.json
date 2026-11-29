@@ -11,8 +11,5 @@
             "content": "The Auras of Survivors hit by a [Dream Snare] or [Dream Pallet] are revealed to you for [3s]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

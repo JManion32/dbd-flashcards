@@ -11,8 +11,5 @@
             "content": "Reveals the Auras of all Survivors within [8m] for [3s] after a [Slam]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

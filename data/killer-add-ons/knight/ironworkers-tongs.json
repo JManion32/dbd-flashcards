@@ -11,8 +11,5 @@
             "content": "Survivors who escape a [Guard] [Hunt] suffer [Oblivious] for [60s]."
         }
     ],
-    "tags": [
-        "Oblivious"
-    ],
     "version": "10.3.0"
 }

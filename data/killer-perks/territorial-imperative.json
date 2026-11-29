@@ -14,9 +14,5 @@
             "content": "Cooldown: [45s]."
         }
     ],
-    "tags": [
-        "Aura",
-        "Basement"
-    ],
     "version": "10.3.0"
 }

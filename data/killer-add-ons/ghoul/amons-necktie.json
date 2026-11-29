@@ -11,10 +11,5 @@
             "content": "While aiming mid-Leap, you see the Auras of Pallets and Windows within [32m]."
         }
     ],
-    "tags": [
-        "Aura",
-        "Pallet",
-        "Window"
-    ],
     "version": "10.3.0"
 }

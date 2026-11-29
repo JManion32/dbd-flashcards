@@ -11,8 +11,5 @@
             "content": "Survivors swarmed by [Dire Crows] suffer [Blindness] until [15s] after they repel the [Swarm]."
         }
     ],
-    "tags": [
-        "Blindness"
-    ],
     "version": "10.3.0"
 }

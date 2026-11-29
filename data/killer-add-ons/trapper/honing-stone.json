@@ -11,8 +11,5 @@
             "content": "Survivors who free themselves from a [Bear Trap] are put into the dying state instead of the injured state."
         }
     ],
-    "tags": [
-        "Dying State"
-    ],
     "version": "10.3.0"
 }

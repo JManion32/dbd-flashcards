@@ -90,13 +90,6 @@
             "type": "string",
             "minLength": 1
         },
-        "tags": {
-            "type": "array",
-            "items": {
-                "type": "string"
-            },
-            "uniqueItems": true
-        },
         "version": {
             "type": "string",
             "minLength": 1

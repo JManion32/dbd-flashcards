@@ -11,8 +11,5 @@
             "content": "When a Survivor eats a [Glowing Fungus] from further than [40m] away, their Aura is revealed to you for [6s]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

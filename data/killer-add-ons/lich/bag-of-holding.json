@@ -15,9 +15,5 @@
             "content": "Survivors who open a [Treasure Chest] suffer [Oblivious] for [15s]."
         }
     ],
-    "tags": [
-        "Chest",
-        "Oblivious"
-    ],
     "version": "10.3.0"
 }

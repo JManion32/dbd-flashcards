@@ -11,8 +11,5 @@
             "content": "Whenever you [Exile] a Survivor with the fewest Hook States, you see the Auras of all other Survivors with the fewest Hook States farther than [32m] for [5s]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

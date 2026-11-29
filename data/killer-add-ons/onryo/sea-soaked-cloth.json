@@ -11,8 +11,5 @@
             "content": "Survivors within [8m] of a powered [TV] suffer [Blindness] until [7s] after the [TV] is turned off."
         }
     ],
-    "tags": [
-        "Blindness"
-    ],
     "version": "10.3.0"
 }

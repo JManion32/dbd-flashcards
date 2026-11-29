@@ -11,9 +11,5 @@
             "content": "All Totems within range are revealed."
         }
     ],
-    "tags": [
-        "Aura",
-        "Totem"
-    ],
     "version": "10.3.0"
 }

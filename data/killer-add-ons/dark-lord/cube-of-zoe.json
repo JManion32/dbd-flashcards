@@ -11,8 +11,5 @@
             "content": "When a Generator is completed, [Hellfire] pillars spawn around you for [10s]."
         }
     ],
-    "tags": [
-        "Generator"
-    ],
     "version": "10.3.0"
 }

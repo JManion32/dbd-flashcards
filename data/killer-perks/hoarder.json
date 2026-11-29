@@ -14,9 +14,5 @@
             "content": "Whenever a Survivor picks up an item or starts unlocking a Chest within [64m] of you, you are alerted."
         }
     ],
-    "tags": [
-        "Chest",
-        "Items"
-    ],
     "version": "10.3.0"
 }

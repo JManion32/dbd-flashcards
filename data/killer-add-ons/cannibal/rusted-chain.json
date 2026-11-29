@@ -11,8 +11,5 @@
             "content": "[Chainsaw] hits inflict [Broken] for [90s]."
         }
     ],
-    "tags": [
-        "Broken"
-    ],
     "version": "10.3.0"
 }

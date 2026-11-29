@@ -11,8 +11,5 @@
             "content": "When a Survivor is rescued from a [Cage of Atonement], you see their rescuer's Aura for [8s]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

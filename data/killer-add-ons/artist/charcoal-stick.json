@@ -15,8 +15,5 @@
             "content": "The Aura of [Dire Crows] is visible for [0.5s] when summoned."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

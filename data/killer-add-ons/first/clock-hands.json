@@ -11,8 +11,5 @@
             "content": "Survivors suffer [Oblivious] while interacting with [Grandfather Clocks] and for [12s] after."
         }
     ],
-    "tags": [
-        "Oblivious"
-    ],
     "version": "10.3.0"
 }

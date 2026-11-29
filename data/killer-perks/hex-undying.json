@@ -18,10 +18,5 @@
             "content": "You see the Auras of Survivors within [4m] of Dull Totems."
         }
     ],
-    "tags": [
-        "Aura",
-        "Hex",
-        "Totem"
-    ],
     "version": "10.3.0"
 }

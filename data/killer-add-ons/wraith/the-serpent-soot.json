@@ -11,9 +11,5 @@
             "content": "While [Cloaked], you automatically [Uncloak] whenever you break a Pallet or Breakable Wall, or damage a Generator."
         }
     ],
-    "tags": [
-        "Generator",
-        "Pallet"
-    ],
     "version": "10.3.0"
 }

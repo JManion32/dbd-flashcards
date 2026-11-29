@@ -11,8 +11,5 @@
             "content": "Decreases your Terror Radius by [12m] while crouching."
         }
     ],
-    "tags": [
-        "Terror Radius"
-    ],
     "version": "10.3.0"
 }

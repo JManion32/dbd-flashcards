@@ -11,8 +11,5 @@
             "content": "After a [Jump Scare], all Survivors within [Killer Instinct] detection range suffer [Exhausted] for [3s]."
         }
     ],
-    "tags": [
-        "Exhaustion"
-    ],
     "version": "10.3.0"
 }

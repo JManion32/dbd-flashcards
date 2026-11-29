@@ -11,11 +11,5 @@
             "content": "For [20s] after [Teleporting], you break dropped Pallets and Breakable Walls, damage Generators, and vault Windows [30%] faster."
         }
     ],
-    "tags": [
-        "Generator",
-        "Pallet",
-        "Vaulting",
-        "Window"
-    ],
     "version": "10.3.0"
 }

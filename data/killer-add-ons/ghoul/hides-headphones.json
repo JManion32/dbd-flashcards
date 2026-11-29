@@ -11,8 +11,5 @@
             "content": "Survivors affected by [Kagune Mark] suffer [Oblivious]."
         }
     ],
-    "tags": [
-        "Oblivious"
-    ],
     "version": "10.3.0"
 }

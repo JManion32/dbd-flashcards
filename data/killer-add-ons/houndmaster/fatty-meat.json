@@ -11,8 +11,5 @@
             "content": "Survivors affected by [Houndsense] scream every [15s] without revealing their location."
         }
     ],
-    "tags": [
-        "Scream"
-    ],
     "version": "10.3.0"
 }

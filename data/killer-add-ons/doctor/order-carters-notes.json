@@ -26,9 +26,5 @@
             "content": "You can see the Auras of illusionary Pallets."
         }
     ],
-    "tags": [
-        "Aura",
-        "Pallet"
-    ],
     "version": "10.3.0"
 }

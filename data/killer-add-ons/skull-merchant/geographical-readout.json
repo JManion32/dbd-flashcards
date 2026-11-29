@@ -11,11 +11,5 @@
             "content": "For [8s] after deploying a [Drone], you vault Windows, break Pallets and Breakable Walls, and damage Generators [20%] faster."
         }
     ],
-    "tags": [
-        "Generator",
-        "Pallet",
-        "Vaulting",
-        "Window"
-    ],
     "version": "10.3.0"
 }

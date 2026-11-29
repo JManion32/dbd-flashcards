@@ -10,9 +10,5 @@
             "content": "While injured and not [Exhausted], your Grunts of Pain are [100%] quieter."
         }
     ],
-    "tags": [
-        "Exhaustion",
-        "Injured State"
-    ],
     "version": "10.3.0"
 }

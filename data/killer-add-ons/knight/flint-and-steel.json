@@ -11,9 +11,5 @@
             "content": "After summoning [The Carnifex], you see the Auras of Survivors within [24m] of dropped Pallets for [8s]."
         }
     ],
-    "tags": [
-        "Aura",
-        "Pallet"
-    ],
     "version": "10.3.0"
 }

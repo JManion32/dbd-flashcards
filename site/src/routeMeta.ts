@@ -42,7 +42,7 @@ export const routeMeta = {
     '/perks': {
         title: 'All Dead by Daylight Perks | DBD Flashcards',
         description:
-            'Browse every Killer and Survivor perk in Dead by Daylight, with descriptions and tags. Filter by character and study them as flashcards.',
+            'Browse every Killer and Survivor perk in Dead by Daylight, with full descriptions. Filter by character and study them as flashcards.',
     },
     '/add-ons': {
         title: 'All Dead by Daylight Add-Ons | DBD Flashcards',

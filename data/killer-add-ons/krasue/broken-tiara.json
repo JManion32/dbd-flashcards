@@ -11,8 +11,5 @@
             "content": "Survivors under the effect of [Glowing Fungus] suffer [Oblivious]."
         }
     ],
-    "tags": [
-        "Oblivious"
-    ],
     "version": "10.3.0"
 }

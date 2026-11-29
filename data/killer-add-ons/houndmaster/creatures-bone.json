@@ -11,8 +11,5 @@
             "content": "Decreases the [Dog's] stun duration by [50%]."
         }
     ],
-    "tags": [
-        "Stun"
-    ],
     "version": "10.3.0"
 }

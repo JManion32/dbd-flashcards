@@ -7,7 +7,6 @@ const expectedOrder = [
     'owner',
     'description',
     'quote',
-    'tags',
     'version',
 ];
 

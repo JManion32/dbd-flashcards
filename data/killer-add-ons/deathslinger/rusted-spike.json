@@ -11,8 +11,5 @@
             "content": "Hitting a Survivor with [The Redeemer] while they are being reeled in inflicts [Mangled] for [60s]."
         }
     ],
-    "tags": [
-        "Mangled"
-    ],
     "version": "10.3.0"
 }

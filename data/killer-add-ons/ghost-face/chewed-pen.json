@@ -11,8 +11,5 @@
             "content": "Survivors in the Dying State take [3s] to reveal you."
         }
     ],
-    "tags": [
-        "Dying State"
-    ],
     "version": "10.3.0"
 }

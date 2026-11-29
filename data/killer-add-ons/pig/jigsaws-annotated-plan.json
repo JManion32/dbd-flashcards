@@ -19,8 +19,5 @@
             "content": "Whenever a Generator is completed, [10s] is removed from the death timer of all active [Reverse Bear Traps]."
         }
     ],
-    "tags": [
-        "Generator"
-    ],
     "version": "10.3.0"
 }

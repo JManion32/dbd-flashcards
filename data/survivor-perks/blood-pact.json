@@ -25,11 +25,5 @@
             "content": "When the trial starts, you are less likely to be the Obsession."
         }
     ],
-    "tags": [
-        "Aura",
-        "Haste",
-        "Healing",
-        "Obsession"
-    ],
     "version": "10.3.0"
 }

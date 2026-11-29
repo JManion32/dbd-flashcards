@@ -5,7 +5,6 @@ import survivorIcon from '@/assets/survivor-icon.webp';
 import killerIcon from '@/assets/killer-icon.webp';
 
 import GameItemDisplayDesc from '@/components/gameitem/GameItemDisplayDesc.vue';
-import GameItemDisplayTags from '@/components/gameitem/GameItemDisplayTags.vue';
 import StatusEffect from '@/components/status-effect/StatusEffect.vue';
 import { ChevronDown } from 'lucide-vue-next';
 
@@ -20,7 +19,7 @@ import { isStatusEffect, type StatusEffect as StatusEffectData } from '@/types/s
 import { computed, ref, watch } from 'vue';
 
 const props = defineProps<{
-    // A status effect is a game item without an owner, rarity, tags, or quote
+    // A status effect is a game item without an owner, rarity, or quote
     gameItem: GameItem | StatusEffectData;
 }>();
 
@@ -108,11 +107,6 @@ watch(
             />
         </div>
         <GameItemDisplayDesc :desc="props.gameItem.description" />
-        <GameItemDisplayTags
-            v-if="gameItem && gameItem.tags.length > 0"
-            :tags="gameItem.tags"
-            :color="getRarityColor(gameItem.rarity)"
-        />
         <div
             v-if="statusEffects.length > 0"
             class="more-info"

@@ -11,8 +11,5 @@
             "content": "Survivors who walk through an [Illusory Footfall] suffer [Exhausted] for [15s]."
         }
     ],
-    "tags": [
-        "Exhaustion"
-    ],
     "version": "10.3.0"
 }

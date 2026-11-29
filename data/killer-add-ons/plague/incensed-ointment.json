@@ -11,9 +11,5 @@
             "content": "Ingesting corruption at a [Pool of Devotion] causes all Survivors within your Terror Radius to scream and reveal their locations."
         }
     ],
-    "tags": [
-        "Scream",
-        "Terror Radius"
-    ],
     "version": "10.3.0"
 }

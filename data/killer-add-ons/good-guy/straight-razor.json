@@ -11,9 +11,5 @@
             "content": "Survivors hit by [Slice & Dice] suffer [Hemorrhage] and [Mangled] for [80s]."
         }
     ],
-    "tags": [
-        "Hemorrhage",
-        "Mangled"
-    ],
     "version": "10.3.0"
 }

@@ -19,8 +19,5 @@
             "content": "You can no longer teleport to [Phantasm Traps]."
         }
     ],
-    "tags": [
-        "Hinder"
-    ],
     "version": "10.3.0"
 }

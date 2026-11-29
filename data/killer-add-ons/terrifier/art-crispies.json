@@ -11,8 +11,5 @@
             "content": "Whenever you [Torture] a Survivor, you both gain a random amount of [Haste] between [5%] and [15%] for [5s]."
         }
     ],
-    "tags": [
-        "Haste"
-    ],
     "version": "10.3.0"
 }

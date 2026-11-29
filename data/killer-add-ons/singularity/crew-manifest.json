@@ -15,8 +15,5 @@
             "content": "Increases the range at which [Slipstream] spreads between Survivors by [2m]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

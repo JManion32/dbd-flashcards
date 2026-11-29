@@ -11,9 +11,5 @@
             "content": "You see the Auras of Generators being repaired while traversing the [Upside Down]."
         }
     ],
-    "tags": [
-        "Aura",
-        "Generator"
-    ],
     "version": "10.3.0"
 }

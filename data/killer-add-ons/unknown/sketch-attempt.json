@@ -11,8 +11,5 @@
             "content": "Survivors hit by the [Blast Area] of [UVX] suffer [Oblivious] for [20s]."
         }
     ],
-    "tags": [
-        "Oblivious"
-    ],
     "version": "10.3.0"
 }

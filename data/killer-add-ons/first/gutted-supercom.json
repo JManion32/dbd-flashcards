@@ -11,8 +11,5 @@
             "content": "While out of [Worldbreaker Mode], you see the Auras of Survivors hit by [Vine Attack] for [1.5s]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

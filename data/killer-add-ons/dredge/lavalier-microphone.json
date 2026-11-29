@@ -15,10 +15,5 @@
             "content": "When you enter a Locker using [Teleport], other Lockers within [6m] of Survivors open and slam their doors."
         }
     ],
-    "tags": [
-        "Aura",
-        "Locker",
-        "Token"
-    ],
     "version": "10.3.0"
 }

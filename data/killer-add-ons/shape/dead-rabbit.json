@@ -15,8 +15,5 @@
             "content": "Increases your Terror Radius in [Evil Incarnate] mode by [25%]."
         }
     ],
-    "tags": [
-        "Terror Radius"
-    ],
     "version": "10.3.0"
 }

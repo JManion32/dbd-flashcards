@@ -14,10 +14,5 @@
             "content": "Survivors within range gain [3%] [Haste]. This lingers for [4s] after they leave its range."
         }
     ],
-    "tags": [
-        "Boon",
-        "Haste",
-        "Totem"
-    ],
     "version": "10.3.0"
 }

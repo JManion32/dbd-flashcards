@@ -22,13 +22,5 @@
             "content": "Whenever a Survivor misses a basic Skill Check, they lose [6%] more progress."
         }
     ],
-    "tags": [
-        "Hex",
-        "Hooking",
-        "Regression",
-        "Skill Check",
-        "Token",
-        "Totem"
-    ],
     "version": "10.3.0"
 }

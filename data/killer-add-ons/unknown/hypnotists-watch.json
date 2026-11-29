@@ -11,8 +11,5 @@
             "content": "Survivors hit by airborne [UVX] suffer [Exhausted] for [15s]."
         }
     ],
-    "tags": [
-        "Exhaustion"
-    ],
     "version": "10.3.0"
 }

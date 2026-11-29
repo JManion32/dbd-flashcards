@@ -15,8 +15,5 @@
             "content": "Within [5s] of breaking one, healthy Survivors hit with the [Chainsaw] are only damaged by a single Health State, and injured Survivors gain [Deep Wound] instead."
         }
     ],
-    "tags": [
-        "Pallet"
-    ],
     "version": "10.3.0"
 }

@@ -106,28 +106,6 @@ export function validateField(file, field, value, allowList) {
     return false;
 }
 
-export function validateList(file, listType, list, allowList) {
-    let hasError = false;
-    for (const item of list) {
-        if (!allowList.has(item)) {
-            console.error(`\n❌ ${file}: Invalid ${listType}: "${item}"`);
-            hasError = true;
-        }
-    }
-    return hasError;
-}
-
-export function assertAlphabeticalList(file, field, list) {
-    const sortedList = [
-        ...list,
-    ].sort((a, b) => a.localeCompare(b));
-    if (JSON.stringify(list) !== JSON.stringify(sortedList)) {
-        console.error(`❌ ${file}: ${field} must be in alphabetical order`);
-        return true;
-    }
-    return false;
-}
-
 const SEMVER_REGEX =
     /^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)[a-z]?(?:-((?:0|[1-9]\d*|\d*[a-zA-Z-][0-9a-zA-Z-]*)(?:\.(?:0|[1-9]\d*|\d*[a-zA-Z-][0-9a-zA-Z-]*))*))?(?:\+([0-9a-zA-Z-]+(?:\.[0-9a-zA-Z-]+)*))?$/;
 export function assertSemanticVersion(file, field, version) {

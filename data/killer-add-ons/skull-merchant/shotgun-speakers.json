@@ -11,8 +11,5 @@
             "content": "Survivors with a [Claw Trap] receive no Skill Check warning until the [Claw Trap] is removed."
         }
     ],
-    "tags": [
-        "Skill Check"
-    ],
     "version": "10.3.0"
 }

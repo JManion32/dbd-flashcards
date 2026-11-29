@@ -11,8 +11,5 @@
             "content": "Survivors who break free from the spear suffer [Mangled] for [70s]."
         }
     ],
-    "tags": [
-        "Mangled"
-    ],
     "version": "10.3.0"
 }

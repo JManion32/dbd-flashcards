@@ -11,8 +11,5 @@
             "content": "Increases the duration of [Undetectable] gained when [Manifesting] by any means by [2s]."
         }
     ],
-    "tags": [
-        "Undetectable"
-    ],
     "version": "10.3.0"
 }

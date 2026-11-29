@@ -11,8 +11,5 @@
             "content": "Instantly recharges [Yamaoka's Haunting] when you break a Pallet or Breakable Wall."
         }
     ],
-    "tags": [
-        "Pallet"
-    ],
     "version": "10.3.0"
 }

@@ -15,10 +15,5 @@
             "content": "When the Exit Gates are powered, all active locks are instantly broken."
         }
     ],
-    "tags": [
-        "End Game",
-        "Exit Gate",
-        "Locker"
-    ],
     "version": "10.3.0"
 }

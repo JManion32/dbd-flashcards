@@ -11,8 +11,5 @@
             "content": "You see a Survivor's Aura for [12s] after they unlock a [Supply Case]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

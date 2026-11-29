@@ -11,8 +11,5 @@
             "content": "Survivors who enter the Aura range of a [Hallucination] suffer [Exhausted] for [15s]."
         }
     ],
-    "tags": [
-        "Exhaustion"
-    ],
     "version": "10.3.0"
 }

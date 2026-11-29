@@ -11,8 +11,5 @@
             "content": "Sabotaged Hooks take an extra [20s] to respawn."
         }
     ],
-    "tags": [
-        "Sabotaging"
-    ],
     "version": "10.3.0"
 }

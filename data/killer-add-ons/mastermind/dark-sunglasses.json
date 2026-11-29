@@ -11,8 +11,5 @@
             "content": "When a Survivor becomes fully [Infected], you gain [Undetectable] for [20s]."
         }
     ],
-    "tags": [
-        "Undetectable"
-    ],
     "version": "10.3.0"
 }

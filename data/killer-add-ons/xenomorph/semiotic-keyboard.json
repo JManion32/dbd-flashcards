@@ -11,9 +11,5 @@
             "content": "The Aura intensity of Generators within [16m] of a [Turret] shows their repair progress."
         }
     ],
-    "tags": [
-        "Aura",
-        "Generator"
-    ],
     "version": "10.3.0"
 }

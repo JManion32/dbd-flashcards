@@ -10,9 +10,5 @@
             "content": "While not carrying a Survivor, Pallet-stuns are [50%] shorter."
         }
     ],
-    "tags": [
-        "Pallet",
-        "Stun"
-    ],
     "version": "10.3.0"
 }

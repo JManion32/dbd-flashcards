@@ -11,8 +11,5 @@
             "content": "Whenever [Pounce] becomes available, you see the Auras of all Survivors whose [Scent Orbs] you collected for [5s]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

@@ -11,8 +11,5 @@
             "content": "Hooking a [Leeched] Survivor decreases the consumption rate of [Headlong Flight] by [30%] for [15s]."
         }
     ],
-    "tags": [
-        "Hooking"
-    ],
     "version": "10.3.0"
 }

@@ -15,9 +15,5 @@
             "content": "Only one object can be marked at a time."
         }
     ],
-    "tags": [
-        "Generator",
-        "Pallet"
-    ],
     "version": "10.3.0"
 }

@@ -11,8 +11,5 @@
             "content": "Becoming [Contaminated] inflicts [Oblivious] for [60s], or until the Survivor uses a [Vaccine]."
         }
     ],
-    "tags": [
-        "Oblivious"
-    ],
     "version": "10.3.0"
 }

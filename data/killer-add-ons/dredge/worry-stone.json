@@ -11,9 +11,5 @@
             "content": "You see a Survivor's Aura for [6s] after they lock a Locker."
         }
     ],
-    "tags": [
-        "Aura",
-        "Locker"
-    ],
     "version": "10.3.0"
 }

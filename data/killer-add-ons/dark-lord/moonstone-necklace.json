@@ -11,8 +11,5 @@
             "content": "Decreases your Terror Radius in [Vampire Form] and [Wolf Form] by [8m]."
         }
     ],
-    "tags": [
-        "Terror Radius"
-    ],
     "version": "10.3.0"
 }

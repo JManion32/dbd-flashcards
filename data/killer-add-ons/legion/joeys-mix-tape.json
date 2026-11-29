@@ -11,8 +11,5 @@
             "content": "Survivors who self-mend a [Deep Wound] from [Feral Frenzy] suffer [Hemorrhage] until fully healed."
         }
     ],
-    "tags": [
-        "Hemorrhage"
-    ],
     "version": "10.3.0"
 }

@@ -15,9 +15,5 @@
             "content": "You gain [Undetectable] for [10s] when you throw the [Axe]."
         }
     ],
-    "tags": [
-        "Terror Radius",
-        "Undetectable"
-    ],
     "version": "10.3.0"
 }

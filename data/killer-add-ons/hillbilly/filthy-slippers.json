@@ -11,8 +11,5 @@
             "content": "After maintaining a [Chainsaw Sprint] for [2s], gain [Undetectable] until the [Chainsaw Sprint] ends."
         }
     ],
-    "tags": [
-        "Undetectable"
-    ],
     "version": "10.3.0"
 }

@@ -11,8 +11,5 @@
             "content": "Whenever a healthy Survivor disarms a [Bear Trap], they become injured."
         }
     ],
-    "tags": [
-        "Injured State"
-    ],
     "version": "10.3.0"
 }

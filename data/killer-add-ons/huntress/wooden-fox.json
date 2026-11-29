@@ -11,9 +11,5 @@
             "content": "After reloading [Hatchets], gain [Undetectable] for [30s]."
         }
     ],
-    "tags": [
-        "Locker",
-        "Undetectable"
-    ],
     "version": "10.3.0"
 }

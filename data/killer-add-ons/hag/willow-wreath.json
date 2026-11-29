@@ -11,8 +11,5 @@
             "content": "The aura of survivors who trigger a [Phantasm Trap] is revealed to you for [5s]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

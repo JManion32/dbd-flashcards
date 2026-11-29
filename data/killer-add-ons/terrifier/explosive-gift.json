@@ -11,8 +11,5 @@
             "content": "For each [Toy] with maximum [Deadliness], your Terror Radius is reduced by [12%]."
         }
     ],
-    "tags": [
-        "Terror Radius"
-    ],
     "version": "10.3.0"
 }

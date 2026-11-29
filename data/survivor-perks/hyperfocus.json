@@ -26,9 +26,5 @@
             "content": "Whenever you miss a basic Skill Check, hit a good Skill Check, or stop healing or repairing, lose all Tokens."
         }
     ],
-    "tags": [
-        "Skill Check",
-        "Token"
-    ],
     "version": "10.3.0"
 }

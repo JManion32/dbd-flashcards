@@ -18,10 +18,5 @@
             "content": "Whenever you hit or miss a special Skill Check, spend [1] Token."
         }
     ],
-    "tags": [
-        "Skill Check",
-        "Terror Radius",
-        "Token"
-    ],
     "version": "10.3.0"
 }

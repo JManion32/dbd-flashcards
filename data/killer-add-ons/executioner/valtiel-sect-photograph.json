@@ -11,8 +11,5 @@
             "content": "Decreases your Terror Radius by [2m] for each Survivor affected by [Torment]."
         }
     ],
-    "tags": [
-        "Terror Radius"
-    ],
     "version": "10.3.0"
 }

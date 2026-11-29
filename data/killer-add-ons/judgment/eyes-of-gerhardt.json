@@ -11,11 +11,5 @@
             "content": "Whenever a [Heretic] completes a Generator, opens an Exit Gate, or exits a Locker, the Auras of all [Heretics] are revealed for [5s]."
         }
     ],
-    "tags": [
-        "Aura",
-        "Exit Gate",
-        "Generator",
-        "Locker"
-    ],
     "version": "10.3.0"
 }

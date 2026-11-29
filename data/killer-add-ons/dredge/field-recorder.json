@@ -19,9 +19,5 @@
             "content": "Survivors who come into contact with a [Remnant] suffer [Exhausted] for [15s]."
         }
     ],
-    "tags": [
-        "Exhaustion",
-        "Generator"
-    ],
     "version": "10.3.0"
 }

@@ -14,11 +14,5 @@
             "content": "You can sabotage Hooks without a Toolbox. Cooldown: [60s]."
         }
     ],
-    "tags": [
-        "Aura",
-        "Carrying",
-        "Hooking",
-        "Sabotaging"
-    ],
     "version": "10.3.0"
 }

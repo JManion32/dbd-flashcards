@@ -15,8 +15,5 @@
             "content": "Increases the cooldown of [Upside Down] traversal by [5s]."
         }
     ],
-    "tags": [
-        "Exhaustion"
-    ],
     "version": "10.3.0"
 }

@@ -22,11 +22,5 @@
         }
     ],
     "quote": "\"It can use weapons?\" -Jill Valentine",
-    "tags": [
-        "Aura",
-        "Generator",
-        "Regression",
-        "Scream"
-    ],
     "version": "10.3.0"
 }

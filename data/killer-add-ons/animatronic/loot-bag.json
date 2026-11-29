@@ -11,10 +11,5 @@
             "content": "While a Survivor has an [Axe] embedded in them, the Exit Gates are blocked for them and any Survivors within [12m]."
         }
     ],
-    "tags": [
-        "Blocked",
-        "End Game",
-        "Exit Gate"
-    ],
     "version": "10.3.0"
 }

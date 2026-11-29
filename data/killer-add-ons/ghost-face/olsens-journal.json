@@ -11,8 +11,5 @@
             "content": "[Marked] Survivors suffer [Oblivious] until the Mark expires."
         }
     ],
-    "tags": [
-        "Oblivious"
-    ],
     "version": "10.3.0"
 }

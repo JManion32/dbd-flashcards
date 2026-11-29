@@ -14,10 +14,5 @@
             "content": "Injured Survivors see your Aura."
         }
     ],
-    "tags": [
-        "Aura",
-        "Healing",
-        "Injured State"
-    ],
     "version": "10.3.0"
 }

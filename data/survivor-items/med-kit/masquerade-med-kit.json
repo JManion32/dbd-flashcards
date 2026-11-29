@@ -23,8 +23,5 @@
             "content": "Increases confetti by [100%]."
         }
     ],
-    "tags": [
-        "Healing"
-    ],
     "version": "10.3.0"
 }

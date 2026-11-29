@@ -11,8 +11,5 @@
             "content": "Increases sabotage speed by [20%]."
         }
     ],
-    "tags": [
-        "Sabotaging"
-    ],
     "version": "10.3.0"
 }

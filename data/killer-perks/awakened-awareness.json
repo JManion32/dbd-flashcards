@@ -10,9 +10,5 @@
             "content": "While carrying a Survivor, see the Auras of other Survivors within [20m]."
         }
     ],
-    "tags": [
-        "Aura",
-        "Carrying"
-    ],
     "version": "10.3.0"
 }

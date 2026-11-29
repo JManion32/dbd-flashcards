@@ -17,7 +17,6 @@ export interface GameItem {
     owner: string;
     description: DescriptionBlock[];
     quote: string;
-    tags: Array<string>;
     lastUpdated: string;
     version: string;
 }

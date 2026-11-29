@@ -11,9 +11,5 @@
             "content": "Survivors injured while in the [Dog's] [Grab] suffer [Hemorrhage] and [Mangled] for [60s]."
         }
     ],
-    "tags": [
-        "Hemorrhage",
-        "Mangled"
-    ],
     "version": "10.3.0"
 }

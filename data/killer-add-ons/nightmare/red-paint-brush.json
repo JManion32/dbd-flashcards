@@ -15,8 +15,5 @@
             "content": "Increases each Survivor's [Sleep Meter] by [50%]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

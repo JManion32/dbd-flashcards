@@ -11,8 +11,5 @@
             "content": "Survivors under the effect of [Glowing Fungus] suffer [Exhausted]."
         }
     ],
-    "tags": [
-        "Exhaustion"
-    ],
     "version": "10.3.0"
 }

@@ -26,13 +26,5 @@
         }
     ],
     "quote": "\"You... let us in. And now, you are going to have to let us stay.\" -Henry Creel",
-    "tags": [
-        "Aura",
-        "Generator",
-        "Hex",
-        "Hooking",
-        "Regression",
-        "Totem"
-    ],
     "version": "10.3.0"
 }

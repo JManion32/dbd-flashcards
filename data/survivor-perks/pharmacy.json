@@ -22,9 +22,5 @@
             "content": "The range at which the Killer hears you unlocking Chests is [12m] shorter."
         }
     ],
-    "tags": [
-        "Chest",
-        "Items"
-    ],
     "version": "10.3.0"
 }

@@ -11,8 +11,5 @@
             "content": "You gain [Undetectable] while a [Guard] is [Hunting] a Survivor."
         }
     ],
-    "tags": [
-        "Undetectable"
-    ],
     "version": "10.3.0"
 }

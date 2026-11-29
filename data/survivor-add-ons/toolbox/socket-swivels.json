@@ -11,8 +11,5 @@
             "content": "Increases repair speed by [30%]."
         }
     ],
-    "tags": [
-        "Repairing"
-    ],
     "version": "10.3.0"
 }

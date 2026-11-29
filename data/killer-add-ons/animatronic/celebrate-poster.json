@@ -11,9 +11,5 @@
             "content": "While an [Axe] is embedded in a Survivor, all players within [32m] gain [12%] [Haste] and vault [20%] faster."
         }
     ],
-    "tags": [
-        "Haste",
-        "Vaulting"
-    ],
     "version": "10.3.0"
 }

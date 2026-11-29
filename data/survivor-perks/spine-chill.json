@@ -22,10 +22,5 @@
             "content": "Cooldown: [30s]."
         }
     ],
-    "tags": [
-        "Chase",
-        "Scream",
-        "Vaulting"
-    ],
     "version": "10.3.0"
 }

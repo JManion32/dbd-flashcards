@@ -11,8 +11,5 @@
             "content": "Survivors revealed by [Killer Instinct] when entering the [Houndsense] radius also suffer [Oblivious] for [20s]."
         }
     ],
-    "tags": [
-        "Oblivious"
-    ],
     "version": "10.3.0"
 }

@@ -15,8 +15,5 @@
             "content": "Sets the maximum number of carried bottles to [1]."
         }
     ],
-    "tags": [
-        "Exposed"
-    ],
     "version": "10.3.0"
 }

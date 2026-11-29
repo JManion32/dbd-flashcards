@@ -11,9 +11,5 @@
             "content": "Survivors hit by a [Blink Attack] have their Auras revealed to you whenever they are healing or being healed within [28m] for [60s]."
         }
     ],
-    "tags": [
-        "Aura",
-        "Healing"
-    ],
     "version": "10.3.0"
 }

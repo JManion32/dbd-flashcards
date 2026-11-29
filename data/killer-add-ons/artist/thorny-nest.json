@@ -11,9 +11,5 @@
             "content": "Survivors damaged by a [Dire Crow] suffer [Hemorrhage] and [Mangled] for [70s]."
         }
     ],
-    "tags": [
-        "Hemorrhage",
-        "Mangled"
-    ],
     "version": "10.3.0"
 }

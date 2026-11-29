@@ -11,9 +11,5 @@
             "content": "Increases the duration of [Slice & Dice] by [70%] once the Exit Gates are powered."
         }
     ],
-    "tags": [
-        "End Game",
-        "Exit Gate"
-    ],
     "version": "10.3.0"
 }

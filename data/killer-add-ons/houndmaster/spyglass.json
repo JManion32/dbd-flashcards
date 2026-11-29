@@ -11,8 +11,5 @@
             "content": "You see a Survivor's Aura for [3s] when their [Houndsense] ends."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

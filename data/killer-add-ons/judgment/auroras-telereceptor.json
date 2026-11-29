@@ -22,8 +22,5 @@
             "content": "Whenever a [Heretic] sees your Aura for a duration, they see it for [2s] longer."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

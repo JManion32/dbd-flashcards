@@ -11,8 +11,5 @@
             "content": "Survivors suffer [Exhausted] for [15s] after removing [Kagune Mark]."
         }
     ],
-    "tags": [
-        "Exhaustion"
-    ],
     "version": "10.3.0"
 }

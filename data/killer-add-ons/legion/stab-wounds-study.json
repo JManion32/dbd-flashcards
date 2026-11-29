@@ -11,8 +11,5 @@
             "content": "You see the Auras of Survivors who self-mend a [Deep Wound] from [Feral Frenzy] for [4s] afterward."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

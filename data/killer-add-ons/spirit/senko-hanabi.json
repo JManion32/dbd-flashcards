@@ -11,9 +11,5 @@
             "content": "When [Yamaoka's Haunting] ends, your [Husk] explodes, blocking vault locations within [4m] for [5s]."
         }
     ],
-    "tags": [
-        "Blocked",
-        "Vaulting"
-    ],
     "version": "10.3.0"
 }

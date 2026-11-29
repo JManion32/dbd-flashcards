@@ -11,8 +11,5 @@
             "content": "While [Cloaked], the auras of Survivors within [8m] are revealed to you."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

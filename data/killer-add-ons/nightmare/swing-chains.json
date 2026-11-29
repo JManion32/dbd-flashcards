@@ -11,9 +11,5 @@
             "content": "After using [Dream Projection], all Windows within [16m] are blocked for [6s]."
         }
     ],
-    "tags": [
-        "Blocked",
-        "Window"
-    ],
     "version": "10.3.0"
 }

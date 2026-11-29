@@ -11,8 +11,5 @@
             "content": "Increases the time it takes Survivors to use a [First Aid Spray] by [2s]."
         }
     ],
-    "tags": [
-        "Healing"
-    ],
     "version": "10.3.0"
 }

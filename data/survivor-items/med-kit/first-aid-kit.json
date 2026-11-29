@@ -19,8 +19,5 @@
             "content": "Unlocks self-healing, but decreases self-healing speed and efficiency by [33%]."
         }
     ],
-    "tags": [
-        "Healing"
-    ],
     "version": "10.3.0"
 }

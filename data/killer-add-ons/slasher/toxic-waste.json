@@ -11,8 +11,5 @@
             "content": "After a [Jump Scare], Survivors within [10m] of a Hook or [Scrap Pile] suffer [Oblivious] for [13s]."
         }
     ],
-    "tags": [
-        "Oblivious"
-    ],
     "version": "10.3.0"
 }

@@ -11,8 +11,5 @@
             "content": "Decreases the stun duration when Survivors break free by [0.25s]."
         }
     ],
-    "tags": [
-        "Stun"
-    ],
     "version": "10.3.0"
 }

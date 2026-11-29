@@ -18,9 +18,5 @@
             "content": "You rummage Chests [80%] faster."
         }
     ],
-    "tags": [
-        "Chest",
-        "Token"
-    ],
     "version": "10.3.0"
 }

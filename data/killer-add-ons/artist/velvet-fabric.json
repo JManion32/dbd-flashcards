@@ -11,8 +11,5 @@
             "content": "You see the Aura of a [Swarm] for an additional [1.5s] after a Survivor starts repelling it."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

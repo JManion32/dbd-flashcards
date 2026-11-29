@@ -11,8 +11,5 @@
             "content": "Survivors who self-mend a [Deep Wound] from [Feral Frenzy] suffer [Broken] for [60s]."
         }
     ],
-    "tags": [
-        "Broken"
-    ],
     "version": "10.3.0"
 }

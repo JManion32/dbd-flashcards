@@ -23,8 +23,5 @@
             "content": "Explodes with confetti when you fully heal a Survivor."
         }
     ],
-    "tags": [
-        "Healing"
-    ],
     "version": "10.3.0"
 }

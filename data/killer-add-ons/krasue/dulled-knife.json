@@ -15,9 +15,5 @@
             "content": "[Glowing Fungus] grants Survivors [10%] [Haste] for [5s] while preventing Scratch Marks, Pools of Blood, grunts of pain, and Aura reveals."
         }
     ],
-    "tags": [
-        "Haste",
-        "Scratch Marks"
-    ],
     "version": "10.3.0"
 }

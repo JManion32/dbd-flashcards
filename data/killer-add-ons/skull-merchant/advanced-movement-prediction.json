@@ -11,8 +11,5 @@
             "content": "When a Survivor receives a [Claw Trap], you see their Aura for [6s]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

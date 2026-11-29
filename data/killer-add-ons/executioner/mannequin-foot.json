@@ -11,8 +11,5 @@
             "content": "[Rites of Judgment] trails inflict [Exhausted] for [10s]."
         }
     ],
-    "tags": [
-        "Exhaustion"
-    ],
     "version": "10.3.0"
 }

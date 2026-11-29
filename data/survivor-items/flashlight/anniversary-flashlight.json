@@ -15,8 +15,5 @@
             "content": "Explodes with confetti when you blind the Killer."
         }
     ],
-    "tags": [
-        "Blind"
-    ],
     "version": "10.3.0"
 }

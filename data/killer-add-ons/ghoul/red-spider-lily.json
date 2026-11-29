@@ -11,9 +11,5 @@
             "content": "While in [Enraged Mode], Basic Attacks inflict [Hemorrhage] for [60s]."
         }
     ],
-    "tags": [
-        "Basic Attack",
-        "Hemorrhage"
-    ],
     "version": "10.3.0"
 }

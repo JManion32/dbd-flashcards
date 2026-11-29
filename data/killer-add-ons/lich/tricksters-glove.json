@@ -11,8 +11,5 @@
             "content": "Increases the time [Mage Hand] holds a Pallet up by [0.3s]."
         }
     ],
-    "tags": [
-        "Pallet"
-    ],
     "version": "10.3.0"
 }

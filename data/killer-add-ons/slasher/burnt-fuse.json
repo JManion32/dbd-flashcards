@@ -11,10 +11,5 @@
             "content": "While a Survivor is [Impaled] and for [5s] after they extract the [Spike], the Exit Gates are blocked for them and any Survivors within [13m]."
         }
     ],
-    "tags": [
-        "Blocked",
-        "End Game",
-        "Exit Gate"
-    ],
     "version": "10.3.0"
 }

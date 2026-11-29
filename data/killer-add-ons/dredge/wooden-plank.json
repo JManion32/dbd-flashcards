@@ -11,8 +11,5 @@
             "content": "Increases the [Nightfall] charge gained when a Survivor is hooked by [25%]."
         }
     ],
-    "tags": [
-        "Hooking"
-    ],
     "version": "10.3.0"
 }

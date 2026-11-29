@@ -11,8 +11,5 @@
             "content": "Survivors on a hook take [3s] to reveal you."
         }
     ],
-    "tags": [
-        "Hooking"
-    ],
     "version": "10.3.0"
 }

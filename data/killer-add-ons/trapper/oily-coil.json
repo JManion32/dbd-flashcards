@@ -11,8 +11,5 @@
             "content": "Resetting a [Bear Trap] reveals the Aura of the last Survivor to disarm it for [5s]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

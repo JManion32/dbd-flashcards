@@ -15,8 +15,5 @@
             "content": "Adds an orange tint and a little ghost to the beam."
         }
     ],
-    "tags": [
-        "Blind"
-    ],
     "version": "10.3.0"
 }

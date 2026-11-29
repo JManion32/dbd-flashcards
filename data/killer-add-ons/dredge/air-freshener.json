@@ -11,8 +11,5 @@
             "content": "Adds [1] additional [Power Token] for [Teleporting]."
         }
     ],
-    "tags": [
-        "Token"
-    ],
     "version": "10.3.0"
 }

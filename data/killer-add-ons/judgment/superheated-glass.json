@@ -19,9 +19,5 @@
             "content": "Survivors within [12m] of an object broken this way gain [Heresy] and scream."
         }
     ],
-    "tags": [
-        "Pallet",
-        "Scream"
-    ],
     "version": "10.3.0"
 }

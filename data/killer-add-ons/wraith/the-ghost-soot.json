@@ -11,8 +11,5 @@
             "content": "After [Uncloaking], your Terror Radius and Red Stain remain suppressed for [6s]."
         }
     ],
-    "tags": [
-        "Terror Radius"
-    ],
     "version": "10.3.0"
 }

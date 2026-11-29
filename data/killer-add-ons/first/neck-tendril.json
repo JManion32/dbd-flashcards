@@ -11,9 +11,5 @@
             "content": "While in [Worldbreaker Mode], Survivors hit by [Vine Attack] suffer [Hemorrhage] and [Mangled] for [70s]."
         }
     ],
-    "tags": [
-        "Hemorrhage",
-        "Mangled"
-    ],
     "version": "10.3.0"
 }

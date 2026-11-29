@@ -11,8 +11,5 @@
             "content": "Increases the [Stalk Meter] fill rate on the Obsession by [40%]."
         }
     ],
-    "tags": [
-        "Obsession"
-    ],
     "version": "10.3.0"
 }

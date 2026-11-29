@@ -15,8 +15,5 @@
             "content": "Gain [13%] [Haste] for [3s] after injuring a Survivor with a [Spike] if they do not collide with the environment."
         }
     ],
-    "tags": [
-        "Haste"
-    ],
     "version": "10.3.0"
 }

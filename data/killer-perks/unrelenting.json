@@ -14,8 +14,5 @@
             "content": "Your successful basic-attack cooldown is [10%] shorter."
         }
     ],
-    "tags": [
-        "Basic Attack"
-    ],
     "version": "10.3.0"
 }

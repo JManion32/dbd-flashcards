@@ -11,8 +11,5 @@
             "content": "You see the Auras of Survivors hit by a [Possessed Chain] for [6s]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

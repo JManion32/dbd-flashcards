@@ -11,8 +11,5 @@
             "content": "You see the Auras of Survivors mending within [24m]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

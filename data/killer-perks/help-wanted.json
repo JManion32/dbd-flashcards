@@ -27,10 +27,5 @@
         }
     ],
     "quote": "\"You only think you are in control...\" -Springtrap",
-    "tags": [
-        "Basic Attack",
-        "Generator",
-        "Regression"
-    ],
     "version": "10.3.0"
 }

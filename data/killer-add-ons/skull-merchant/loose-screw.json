@@ -11,8 +11,5 @@
             "content": "Survivors with a [Claw Trap] suffer [Exhausted] for [6s]."
         }
     ],
-    "tags": [
-        "Exhaustion"
-    ],
     "version": "10.3.0"
 }

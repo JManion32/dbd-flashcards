@@ -31,11 +31,5 @@
             "content": "Failed Skill Checks detonate fireworks."
         }
     ],
-    "tags": [
-        "Generator",
-        "Repairing",
-        "Sabotaging",
-        "Skill Check"
-    ],
     "version": "10.3.0"
 }

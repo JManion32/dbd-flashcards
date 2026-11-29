@@ -15,8 +15,5 @@
             "content": "This does not affect the Auras of [Jigsaw Boxes]."
         }
     ],
-    "tags": [
-        "Blindness"
-    ],
     "version": "10.3.0"
 }

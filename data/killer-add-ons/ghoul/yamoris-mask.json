@@ -11,9 +11,5 @@
             "content": "Hooking a Survivor while in [Enraged Mode] causes all Survivors farther than [40m] to scream and reveal their location for [3s]."
         }
     ],
-    "tags": [
-        "Hooking",
-        "Scream"
-    ],
     "version": "10.3.0"
 }

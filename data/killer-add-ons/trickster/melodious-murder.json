@@ -11,8 +11,5 @@
             "content": "Increases [Blades] reload speed at Lockers by [25%]."
         }
     ],
-    "tags": [
-        "Locker"
-    ],
     "version": "10.3.0"
 }

@@ -15,9 +15,5 @@
             "content": "Healthy Survivors who fail a [Jigsaw Box] Skill Check become injured."
         }
     ],
-    "tags": [
-        "Injured State",
-        "Skill Check"
-    ],
     "version": "10.3.0"
 }

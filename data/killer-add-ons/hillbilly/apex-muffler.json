@@ -11,8 +11,5 @@
             "content": "The [Chainsaw] is silent for Survivors outside your Terror Radius."
         }
     ],
-    "tags": [
-        "Terror Radius"
-    ],
     "version": "10.3.0"
 }

@@ -11,9 +11,5 @@
             "content": "You see the Auras of locked Lockers while charging [The Gloaming] and [Teleporting]."
         }
     ],
-    "tags": [
-        "Aura",
-        "Locker"
-    ],
     "version": "10.3.0"
 }

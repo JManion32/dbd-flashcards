@@ -15,10 +15,5 @@
             "content": "Whenever a Survivor with a [Reverse Bear Trap] is repairing a Generator, that Generator's Aura is revealed to you."
         }
     ],
-    "tags": [
-        "Aura",
-        "Generator",
-        "Repairing"
-    ],
     "version": "10.3.0"
 }

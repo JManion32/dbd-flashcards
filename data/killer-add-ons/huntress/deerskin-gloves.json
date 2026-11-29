@@ -11,8 +11,5 @@
             "content": "Decreases the time required to reload [Hatchets] at a Locker by [20%]."
         }
     ],
-    "tags": [
-        "Locker"
-    ],
     "version": "10.3.0"
 }

@@ -11,8 +11,5 @@
             "content": "Survivors hit by the [Chainsaw] drop their Item."
         }
     ],
-    "tags": [
-        "Items"
-    ],
     "version": "10.3.0"
 }

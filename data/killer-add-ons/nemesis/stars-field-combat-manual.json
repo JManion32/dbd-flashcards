@@ -11,8 +11,5 @@
             "content": "[Zombies]' Auras turn yellow for [6s] after they hit a Survivor."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

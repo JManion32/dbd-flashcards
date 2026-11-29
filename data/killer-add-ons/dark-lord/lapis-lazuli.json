@@ -11,9 +11,5 @@
             "content": "After [Teleporting] to a Window, it is blocked [8s]."
         }
     ],
-    "tags": [
-        "Blocked",
-        "Window"
-    ],
     "version": "10.3.0"
 }

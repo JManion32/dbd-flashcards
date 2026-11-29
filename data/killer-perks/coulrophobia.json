@@ -17,10 +17,5 @@
             ]
         }
     ],
-    "tags": [
-        "Healing",
-        "Skill Check",
-        "Terror Radius"
-    ],
     "version": "10.3.0"
 }

@@ -11,9 +11,5 @@
             "content": "When the [Dog] is stunned, you see the responsible Survivor's Aura for [8s]."
         }
     ],
-    "tags": [
-        "Aura",
-        "Stun"
-    ],
     "version": "10.3.0"
 }

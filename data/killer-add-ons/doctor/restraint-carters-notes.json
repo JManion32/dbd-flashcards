@@ -25,8 +25,5 @@
             "content": "You can see the Auras of hallucinations at any level of [Madness]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

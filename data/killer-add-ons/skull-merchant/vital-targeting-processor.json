@@ -11,8 +11,5 @@
             "content": "Increases the [Hindered] gained by Survivors with a [Claw Trap] when detected by a [Drone] by [2%]."
         }
     ],
-    "tags": [
-        "Hinder"
-    ],
     "version": "10.3.0"
 }

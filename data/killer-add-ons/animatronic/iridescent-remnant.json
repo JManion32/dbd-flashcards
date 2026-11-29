@@ -11,9 +11,5 @@
             "content": "When you start moving to a [Security Door], upright Pallets within [32m] of the destination [Security Door] are blocked for [12s]."
         }
     ],
-    "tags": [
-        "Blocked",
-        "Pallet"
-    ],
     "version": "10.3.0"
 }

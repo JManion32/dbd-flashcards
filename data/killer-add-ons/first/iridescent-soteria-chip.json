@@ -22,10 +22,5 @@
             "content": "These effects last until you perform a [Vine Attack], enter the [Upside Down], or [Worldbreaker] ends."
         }
     ],
-    "tags": [
-        "Aura",
-        "Token",
-        "Undetectable"
-    ],
     "version": "10.3.0"
 }

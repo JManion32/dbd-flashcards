@@ -11,8 +11,5 @@
             "content": "Survivors who self-mend a [Deep Wound] from [Feral Frenzy] suffer [Blindness] for [60s]."
         }
     ],
-    "tags": [
-        "Blindness"
-    ],
     "version": "10.3.0"
 }

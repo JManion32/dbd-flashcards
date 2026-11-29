@@ -14,10 +14,5 @@
             "content": "Cooldown: [35s]."
         }
     ],
-    "tags": [
-        "Generator",
-        "Regression",
-        "Skill Check"
-    ],
     "version": "10.3.0"
 }

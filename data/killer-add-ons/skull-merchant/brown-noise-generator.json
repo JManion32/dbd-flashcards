@@ -11,8 +11,5 @@
             "content": "Survivors with a [Claw Trap] suffer [Oblivious] until the [Claw Trap] is removed."
         }
     ],
-    "tags": [
-        "Oblivious"
-    ],
     "version": "10.3.0"
 }

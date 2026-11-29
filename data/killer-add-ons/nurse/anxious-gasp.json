@@ -15,8 +15,5 @@
             "content": "Gain [200] Bloodpoints for each Survivor spooked this way."
         }
     ],
-    "tags": [
-        "Scream"
-    ],
     "version": "10.3.0"
 }

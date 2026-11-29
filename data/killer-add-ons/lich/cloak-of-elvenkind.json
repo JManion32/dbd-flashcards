@@ -11,8 +11,5 @@
             "content": "Decreases your Terror Radius by [22m] while [Fly] is active."
         }
     ],
-    "tags": [
-        "Terror Radius"
-    ],
     "version": "10.3.0"
 }

@@ -11,9 +11,5 @@
             "content": "[Slipstreamed] Survivors hit by a Basic Attack suffer [Hemorrhage] for [60s]."
         }
     ],
-    "tags": [
-        "Basic Attack",
-        "Hemorrhage"
-    ],
     "version": "10.3.0"
 }

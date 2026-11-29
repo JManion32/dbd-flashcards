@@ -10,10 +10,5 @@
             "content": "After repairing Generators for [30s], while repairing a Generator alone, use <Activate Ability> to block it for [15s]."
         }
     ],
-    "tags": [
-        "Blocked",
-        "Generator",
-        "Repairing"
-    ],
     "version": "10.3.0"
 }

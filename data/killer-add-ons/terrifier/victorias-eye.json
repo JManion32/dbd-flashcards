@@ -11,8 +11,5 @@
             "content": "Directly hitting a Survivor with [Fire] or [Acid] reveals their Aura for [5s]."
         }
     ],
-    "tags": [
-        "Aura"
-    ],
     "version": "10.3.0"
 }

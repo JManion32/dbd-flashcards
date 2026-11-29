@@ -11,8 +11,5 @@
             "content": "Gain [2%] [Haste] for [5s] after performing a [Scamper]."
         }
     ],
-    "tags": [
-        "Haste"
-    ],
     "version": "10.3.0"
 }

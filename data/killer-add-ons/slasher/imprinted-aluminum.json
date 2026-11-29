@@ -11,9 +11,5 @@
             "content": "Injuring a healthy Survivor with a [Spike] inflicts [Hemorrhage] and [Mangled] for [70s]."
         }
     ],
-    "tags": [
-        "Hemorrhage",
-        "Mangled"
-    ],
     "version": "10.3.0"
 }

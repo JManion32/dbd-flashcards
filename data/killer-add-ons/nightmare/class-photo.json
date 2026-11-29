@@ -15,9 +15,5 @@
             "content": "You can use [Dream Projection] to teleport to Exit Gates."
         }
     ],
-    "tags": [
-        "End Game",
-        "Exit Gate"
-    ],
     "version": "10.3.0"
 }

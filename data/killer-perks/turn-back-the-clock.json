@@ -11,10 +11,5 @@
         }
     ],
     "quote": "\"Nothing will happen to you... Nothing that you don't deserve!\" -Henry Creel",
-    "tags": [
-        "Generator",
-        "Hooking",
-        "Regression"
-    ],
     "version": "10.3.0"
 }

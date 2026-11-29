@@ -15,8 +15,5 @@
             "content": "Increases the charge time of [Slice & Dice] by [50%]."
         }
     ],
-    "tags": [
-        "Terror Radius"
-    ],
     "version": "10.3.0"
 }

@@ -11,8 +11,5 @@
             "content": "Survivors hit by a [Feral Slash] suffer [Oblivious] for [60s]."
         }
     ],
-    "tags": [
-        "Oblivious"
-    ],
     "version": "10.3.0"
 }

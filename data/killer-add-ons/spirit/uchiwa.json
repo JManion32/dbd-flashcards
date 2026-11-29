@@ -11,9 +11,5 @@
             "content": "Instantly recharges [Yamaoka's Haunting] when you are stunned by a Pallet."
         }
     ],
-    "tags": [
-        "Pallet",
-        "Stun"
-    ],
     "version": "10.3.0"
 }

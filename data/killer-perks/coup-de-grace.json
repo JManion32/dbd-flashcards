@@ -14,10 +14,5 @@
             "content": "Whenever you lunge-attack, spend [1] Token to make it [80%] longer."
         }
     ],
-    "tags": [
-        "Basic Attack",
-        "Generator",
-        "Token"
-    ],
     "version": "10.3.0"
 }

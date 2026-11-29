@@ -11,8 +11,5 @@
             "content": "Increases the duration of [Hindered] from [Dream Snares] by [11%]."
         }
     ],
-    "tags": [
-        "Hinder"
-    ],
     "version": "10.3.0"
 }

@@ -10,8 +10,5 @@
             "content": "Once per Hook State, while within [6m] of a hooked Survivor, use <Activate Ability> to stop the sacrifice progress for [30s]."
         }
     ],
-    "tags": [
-        "Hooking"
-    ],
     "version": "10.3.0"
 }

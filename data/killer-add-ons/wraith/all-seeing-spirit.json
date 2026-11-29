@@ -11,9 +11,5 @@
             "content": "While [Cloaked], Generator Auras show their current repair progress through their intensity."
         }
     ],
-    "tags": [
-        "Aura",
-        "Generator"
-    ],
     "version": "10.3.0"
 }
