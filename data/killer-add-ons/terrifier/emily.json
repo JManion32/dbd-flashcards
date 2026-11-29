@@ -13,11 +13,11 @@
         {
             "type": "list",
             "items": [
-                "[Bike Horn]",
-                "[Handgun]",
-                "[Flamethrower]",
-                "[Flail]",
-                "[Acid Bottle]"
+                "1. [Bike Horn]",
+                "2. [Handgun]",
+                "3. [Flamethrower]",
+                "4. [Flail]",
+                "5. [Acid Bottle]"
             ]
         }
     ],

@@ -20,11 +20,11 @@
         },
         {
             "type": "text",
-            "content": "The same effect cannot happen twice in a row."
+            "content": "Cooldown: [40s]."
         },
         {
             "type": "text",
-            "content": "Cooldown: [40s]."
+            "content": "The same effect cannot happen twice in a row."
         }
     ],
     "quote": "\"Glass, insects, and razor blades—there's no telling what you might find.\" -Clown Cafe Announcer",

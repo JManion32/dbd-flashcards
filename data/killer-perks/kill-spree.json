@@ -7,7 +7,7 @@
     "description": [
         {
             "type": "text",
-            "content": "When all Survivors have reached the second Hook Stage and all Generators are completed, you can kill Survivors."
+            "content": "When all Survivors have [2] Hook States and all Generators are completed, you can kill Survivors."
         },
         {
             "type": "text",

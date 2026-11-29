@@ -8,7 +8,7 @@
     "description": [
         {
             "type": "text",
-            "content": "Directly hitting a Survivor with [Fire] or [Acid] lets you see their Aura for [5s]."
+            "content": "Directly hitting a Survivor with [Fire] or [Acid] reveals their Aura for [5s]."
         }
     ],
     "tags": [
