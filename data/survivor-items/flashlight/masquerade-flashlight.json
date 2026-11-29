@@ -1,0 +1,22 @@
+{
+    "name": "Masquerade Flashlight",
+    "id": "masquerade-flashlight",
+    "side": "Survivor",
+    "type": "Item",
+    "rarity": "Event",
+    "owner": "Flashlight",
+    "description": [
+        {
+            "type": "text",
+            "content": "Has [8s] of use."
+        },
+        {
+            "type": "text",
+            "content": "Increases confetti by [100%]."
+        }
+    ],
+    "tags": [
+        "Blind"
+    ],
+    "version": "10.3.0"
+}

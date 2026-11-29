@@ -2,6 +2,7 @@ import { items, killers, survivors, tags } from '@/utils/loadData';
 import { byName, descriptionText, sideSelect } from '@/utils/listConfigs/shared';
 import type { GameItem } from '@/types/gameItem';
 import type { FilterControl, ListConfig, ListState } from '@/types/listConfig';
+import RARITY_ORDER from '../../../../data/validation/rarities.json';
 
 const showsSide = (side: string) => (state: ListState) => state.quick === 'All' || state.quick === side;
 
@@ -34,8 +35,7 @@ function ownerMatch(survivorKey: string) {
     };
 }
 
-// Rarest first, then A–Z
-const RARITY_ORDER = ['Visceral', 'Very Rare', 'Rare', 'Uncommon', 'Common'];
+// Rarest first (rarities.json order, Event last), then A–Z
 const rarityRank = (gameItem: GameItem) => RARITY_ORDER.indexOf(gameItem.rarity ?? '');
 
 const search = (gameItem: GameItem) => [

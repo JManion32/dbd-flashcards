@@ -1,0 +1,22 @@
+{
+    "name": "Broken Bulb",
+    "id": "broken-bulb",
+    "side": "Survivor",
+    "type": "Add-On",
+    "rarity": "Event",
+    "owner": "Flashlight",
+    "description": [
+        {
+            "type": "list",
+            "items": [
+                "Causes the Flashlight to flicker.",
+                "Increases the brightness of the Flashlight beam by [15%].",
+                "Increases Blindness duration by [30%]."
+            ]
+        }
+    ],
+    "tags": [
+        "Blind"
+    ],
+    "version": "10.3.0"
+}

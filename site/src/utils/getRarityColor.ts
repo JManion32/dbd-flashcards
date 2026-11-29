@@ -16,5 +16,8 @@ export default function getRarityColor(rarity: string | undefined) {
     if (rarity === 'Visceral') {
         return 'var(--visceral-rarity)';
     }
+    if (rarity === 'Event') {
+        return 'var(--event-rarity)';
+    }
     return 'var(--very-rare-rarity)';
 }

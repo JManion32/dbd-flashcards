@@ -1,0 +1,36 @@
+{
+    "name": "Anniversary Toolbox",
+    "id": "anniversary-toolbox",
+    "side": "Survivor",
+    "type": "Item",
+    "rarity": "Event",
+    "owner": "Toolbox",
+    "description": [
+        {
+            "type": "text",
+            "content": "Has [32] charges. Repairing a Generator requires [90] charges."
+        },
+        {
+            "type": "text",
+            "content": "Increases repair speed by [50%]."
+        },
+        {
+            "type": "text",
+            "content": "Unlocks the sabotage action. Sabotaging a Hook requires [6] charges."
+        },
+        {
+            "type": "text",
+            "content": "Increases sabotage speed by [50%]."
+        },
+        {
+            "type": "text",
+            "content": "Detonates a firework once depleted."
+        }
+    ],
+    "tags": [
+        "Generator",
+        "Repairing",
+        "Sabotaging"
+    ],
+    "version": "10.3.0"
+}

@@ -128,7 +128,7 @@ const addOnsOpen = defineModel<boolean>('addOnsOpen', { default: false });
     margin: 0;
     max-width: 60rem;
     color: var(--dim-text);
-    font-size: 0.95rem;
+    font-size: 1rem;
     font-weight: 600;
 }
 

@@ -1,0 +1,22 @@
+{
+    "name": "Anniversary Flashlight",
+    "id": "anniversary-flashlight",
+    "side": "Survivor",
+    "type": "Item",
+    "rarity": "Event",
+    "owner": "Flashlight",
+    "description": [
+        {
+            "type": "text",
+            "content": "Has [8s] of use."
+        },
+        {
+            "type": "text",
+            "content": "Explodes with confetti when you blind the Killer."
+        }
+    ],
+    "tags": [
+        "Blind"
+    ],
+    "version": "10.3.0"
+}

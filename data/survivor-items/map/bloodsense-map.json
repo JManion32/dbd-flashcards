@@ -1,0 +1,34 @@
+{
+    "name": "Bloodsense Map",
+    "id": "bloodsense-map",
+    "side": "Survivor",
+    "type": "Item",
+    "rarity": "Event",
+    "owner": "Map",
+    "description": [
+        {
+            "type": "text",
+            "content": "Press <Use Item> to see the Auras of all Pallets, vaults, and injured Survivors within [48m] for [14s]."
+        },
+        {
+            "type": "text",
+            "content": "Use the secondary action to create a beam of light at your location. You see the Auras of Generators within [32m] of the beam."
+        },
+        {
+            "type": "text",
+            "content": "Pools of Blood spawn beneath you while in use."
+        },
+        {
+            "type": "text",
+            "content": "Has [8] charges."
+        }
+    ],
+    "tags": [
+        "Aura",
+        "Generator",
+        "Injured State",
+        "Pallet",
+        "Window"
+    ],
+    "version": "10.3.0"
+}

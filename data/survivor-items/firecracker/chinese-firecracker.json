@@ -1,0 +1,26 @@
+{
+    "name": "Chinese Firecracker",
+    "id": "chinese-firecracker",
+    "side": "Survivor",
+    "type": "Item",
+    "rarity": "Event",
+    "owner": "Firecracker",
+    "description": [
+        {
+            "type": "text",
+            "content": "Press <Use Item> to detonate the Firecracker, which explodes into loud bangs and intense light flashes."
+        },
+        {
+            "type": "text",
+            "content": "Temporarily blinds and deafens nearby players."
+        },
+        {
+            "type": "text",
+            "content": "Consumed on use."
+        }
+    ],
+    "tags": [
+        "Blind"
+    ],
+    "version": "10.3.0"
+}

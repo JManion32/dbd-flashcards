@@ -1,0 +1,23 @@
+{
+    "name": "Refined Serum",
+    "id": "refined-serum",
+    "side": "Survivor",
+    "type": "Add-On",
+    "rarity": "Event",
+    "owner": "Med-Kit",
+    "description": [
+        {
+            "type": "list",
+            "items": [
+                "Use <Secondary Action> while healing with the Med-Kit to use.",
+                "The affected Survivor gains [5%] [Haste] for [20s].",
+                "Consumes the Med-Kit upon use."
+            ]
+        }
+    ],
+    "tags": [
+        "Haste",
+        "Healing"
+    ],
+    "version": "10.3.0"
+}

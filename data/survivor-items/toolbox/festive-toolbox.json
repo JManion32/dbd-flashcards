@@ -1,0 +1,41 @@
+{
+    "name": "Festive Toolbox",
+    "id": "festive-toolbox",
+    "side": "Survivor",
+    "type": "Item",
+    "rarity": "Event",
+    "owner": "Toolbox",
+    "description": [
+        {
+            "type": "text",
+            "content": "Has [32] charges. Repairing a Generator requires [90] charges."
+        },
+        {
+            "type": "text",
+            "content": "Increases repair speed by [50%]."
+        },
+        {
+            "type": "text",
+            "content": "Unlocks the sabotage action. Sabotaging a Hook requires [6] charges."
+        },
+        {
+            "type": "text",
+            "content": "Increases sabotage speed by [50%]."
+        },
+        {
+            "type": "text",
+            "content": "Great Skill Checks detonate a small cluster of firecrackers."
+        },
+        {
+            "type": "text",
+            "content": "Failed Skill Checks detonate fireworks."
+        }
+    ],
+    "tags": [
+        "Generator",
+        "Repairing",
+        "Sabotaging",
+        "Skill Check"
+    ],
+    "version": "10.3.0"
+}
