@@ -19,6 +19,8 @@ const props = defineProps<{
     // When set, the card is a link to the item's own page and the parent shows the modal for that
     // URL. Without it (e.g. the home carousel) the card opens its own modal in place.
     to?: RouteLocationRaw;
+    // 'card' (default): icon above the name, for carousels and grids. 'row': icon beside the name, compact.
+    variant?: 'card' | 'row';
 }>();
 
 const visible = ref(false);
@@ -46,6 +48,7 @@ const rarityColor = computed(() => {
         :is="props.to ? RouterLink : 'div'"
         v-bind="props.to ? { to: props.to } : {}"
         class="display-card"
+        :class="{ 'display-card-row': props.variant === 'row' }"
         :style="getTintStyle(rarityColor)"
         @click="open"
     >
@@ -116,6 +119,30 @@ const rarityColor = computed(() => {
 
 .display-card-title-long {
     font-size: 0.85rem;
+}
+
+/* Row variant: icon beside the name, full width of its grid cell */
+.display-card.display-card-row {
+    flex-direction: row;
+    gap: 0.7rem;
+    width: 100%;
+    height: auto;
+    padding: 0.5rem 0.85rem 0.5rem 0.5rem;
+    border-radius: 0.75rem;
+
+    & .display-card-img {
+        flex-shrink: 0;
+        width: 2.75rem;
+        height: 2.75rem;
+    }
+
+    & .display-card-title {
+        overflow: hidden;
+        text-align: left;
+        font-size: 0.95rem;
+        white-space: nowrap;
+        text-overflow: ellipsis; /* only if the grid can't give it room, e.g. a very narrow phone */
+    }
 }
 
 .card-modal-content {

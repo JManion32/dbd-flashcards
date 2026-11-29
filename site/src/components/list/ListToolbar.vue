@@ -24,6 +24,13 @@ function setQuick(quick: string) {
 <template>
     <div class="list-toolbar">
         <div class="filter-container">
+            <!-- Page-specific buttons in the same track, e.g. Expand All / Collapse All on /items -->
+            <div
+                v-if="$slots.start && !props.config.quickSelect"
+                class="quick-select-container"
+            >
+                <slot name="start" />
+            </div>
             <div
                 v-if="props.config.quickSelect"
                 class="quick-select-container"
@@ -120,6 +127,24 @@ function setQuick(quick: string) {
     border: 1px solid var(--dark-4);
     border-radius: 0.85rem;
     padding: 0.35rem;
+}
+
+/* Buttons passed in through the start slot look like quick-select buttons */
+:slotted(.quick-select-btn) {
+    color: var(--dim-text);
+    background: transparent;
+    transition: var(--site-transition);
+    padding: 0.5rem 1.5rem;
+    font-size: 16px;
+    border-radius: 0.6rem;
+    border: 1px solid transparent;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+:slotted(.quick-select-btn:hover) {
+    color: var(--standard-white);
+    background: var(--dark-3);
 }
 
 .right-filter-container {
