@@ -85,6 +85,7 @@ function setQuick(quick: string) {
     margin-top: 3rem;
     padding: 0 2rem;
 }
+
 .list-divider {
     display: flex;
     flex-direction: row;
@@ -92,12 +93,14 @@ function setQuick(quick: string) {
     gap: 1rem;
     margin: var(--filter-divider-top) 0 1.5rem;
     width: 100%;
+
+    & hr {
+        border: none;
+        border-bottom: solid 1px var(--dark-5);
+        width: 100%;
+    }
 }
-.list-divider hr {
-    border: none;
-    border-bottom: solid 1px var(--dark-5);
-    width: 100%;
-}
+
 .filter-container {
     display: flex;
     flex-direction: var(--filter-container-dir);
@@ -105,6 +108,7 @@ function setQuick(quick: string) {
     align-items: center;
     justify-content: space-between;
 }
+
 .quick-select-container {
     display: flex;
     flex-direction: row;
@@ -117,6 +121,7 @@ function setQuick(quick: string) {
     border-radius: 0.85rem;
     padding: 0.35rem;
 }
+
 .right-filter-container {
     display: flex;
     flex-direction: var(--right-container-dir);
@@ -124,11 +129,13 @@ function setQuick(quick: string) {
     margin-left: auto;
     margin-right: var(--right-filter-right-margin);
 }
+
 .search-field {
     position: relative;
     display: flex;
     align-items: center;
 }
+
 .filter-search {
     border-radius: 0.5rem;
     border: none;
@@ -147,25 +154,25 @@ function setQuick(quick: string) {
         outline: none;
     }
 }
+
 .search-icon {
     position: absolute;
     left: 0.75rem;
     color: var(--dim-text);
     pointer-events: none;
 }
+
 .search-clear-btn {
     position: absolute;
     top: 50%;
     right: 0.75rem;
     transform: translateY(-50%);
-
     display: flex;
     align-items: center;
     justify-content: center;
     padding: 0;
     border: none;
     background: none;
-
     color: var(--dim-text);
     font-size: 16px;
     font-weight: 900;
@@ -177,6 +184,7 @@ function setQuick(quick: string) {
         color: var(--standard-white);
     }
 }
+
 .quick-select-btn {
     color: var(--dim-text);
     background: transparent;
@@ -201,6 +209,7 @@ function setQuick(quick: string) {
         border-color: color-mix(in srgb, var(--standard-gold) 60%, transparent);
     }
 }
+
 .list-count {
     color: var(--inactive-text);
     font-weight: 700;

@@ -27,17 +27,20 @@ const props = defineProps<{
     padding-bottom: 1.5rem;
     margin-top: 2rem;
 }
+
 .update-block-header {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
 }
+
 .update-header-title {
     color: var(--standard-white);
     font-size: 1.25rem;
     margin: 0;
 }
+
 .update-header-date {
     margin: 0;
     color: var(--inactive-text);

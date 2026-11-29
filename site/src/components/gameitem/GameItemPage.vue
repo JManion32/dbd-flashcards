@@ -143,15 +143,16 @@ onUnmounted(() => {
     display: flex;
     flex-direction: column;
 }
+
 .display-cards-container {
     display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    padding: 1rem 1rem 2.5rem 1rem;
+    flex-flow: row wrap;
+    padding: 1rem 1rem 2.5rem;
     gap: 0.8rem;
     width: 100%;
     justify-content: center;
 }
+
 .render-sentinel {
     height: 1px;
 }

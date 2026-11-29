@@ -29,30 +29,30 @@ const { studyConfig } = useStudy();
     height: 4rem;
     flex-shrink: 0;
 }
+
 .header-container {
     position: fixed;
     top: 0;
     left: 0;
     z-index: 10;
-
     background: var(--header-bg);
     width: 100%;
     height: 4rem;
     padding: 0.5rem 1rem;
-
     display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-
     border-bottom: 1px solid var(--dark-4);
     border-left: 1px solid var(--dark-4);
     border-right: 1px solid var(--dark-4);
 }
+
 .header-header {
     color: var(--standard-white);
     margin: 0;
 }
+
 .study-info {
     color: var(--standard-white);
     margin: 0;

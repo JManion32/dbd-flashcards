@@ -107,9 +107,11 @@ const resultMsg = computed(() => {
     color: var(--standard-gold);
     font-weight: 800;
 }
+
 .highlight-metric {
     font-weight: 800;
 }
+
 .end-study-btn-container {
     margin-top: 2rem;
     display: flex;
@@ -123,16 +125,15 @@ const resultMsg = computed(() => {
         margin-left: 0.5rem;
     }
 }
+
 .home-btn,
 .retry-study-btn {
     box-sizing: border-box;
     appearance: none;
     font: inherit;
-
     border-radius: 0.5rem;
     border: none;
     color: var(--standard-white);
-    font-weight: 700;
     background: var(--dark-4);
     transition: var(--site-transition);
     display: flex;
@@ -147,17 +148,21 @@ const resultMsg = computed(() => {
         background: var(--dark-5);
     }
 }
+
 .home-btn {
     font-size: 1.25rem;
 }
+
 .retry-study-btn {
     font-size: 1.05rem;
 }
+
 .still-learning-header-container {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
 }
+
 .still-learning-container {
     margin-top: 1rem;
     height: 20rem;
@@ -171,6 +176,7 @@ const resultMsg = computed(() => {
         flex-shrink: 0;
     }
 }
+
 .nothing-left {
     font-style: italic;
     color: var(--dim-text);

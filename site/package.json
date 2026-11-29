@@ -7,8 +7,8 @@
         "dev": "vite --host 0.0.0.0",
         "build": "vue-tsc -b && vite build",
         "preview": "vite preview",
-        "lint-check": "eslint . && prettier --check . && stylelint \"**/*.{css,scss}\"",
-        "lint-fix": "eslint . --fix && prettier --write . && stylelint \"**/*.{css,scss}\" --fix"
+        "lint-check": "eslint . && prettier --check . && stylelint \"**/*.{css,scss,vue}\"",
+        "lint-fix": "eslint . --fix && stylelint \"**/*.{css,scss,vue}\" --fix && prettier --write ."
     },
     "dependencies": {
         "@fontsource-variable/inter": "^5.3.0",
@@ -23,9 +23,11 @@
         "eslint": "^9.39.5",
         "eslint-plugin-vue": "^10.10.0",
         "globals": "^16.5.0",
+        "postcss-html": "^1.8.1",
         "prettier": "^3.5.3",
         "stylelint": "^16.20.0",
         "stylelint-config-standard": "^38.0.0",
+        "stylelint-use-nesting": "^6.0.2",
         "typescript": "~6.0.2",
         "typescript-eslint": "^8.46.4",
         "vite": "^8.2.2",

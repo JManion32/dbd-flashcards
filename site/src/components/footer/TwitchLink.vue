@@ -15,4 +15,3 @@ import twitchLogo from '@/assets/twitch-logo.webp';
         <span> The_JMan32 </span>
     </a>
 </template>
-<style scoped></style>

@@ -397,6 +397,7 @@ function onCardClickCapture(event: MouseEvent, offset: number) {
     align-items: center;
     width: 100%;
 }
+
 .carousel-viewport {
     position: relative;
     width: 100%;
@@ -415,6 +416,7 @@ function onCardClickCapture(event: MouseEvent, offset: number) {
         border-radius: 1rem;
     }
 }
+
 .carousel-card {
     position: absolute;
 
@@ -460,6 +462,7 @@ function onCardClickCapture(event: MouseEvent, offset: number) {
     }
 
     /* Depth-scaled shadow, handed down as a custom property by cardStyle(). */
+
     /* The shadow is painted once, at full strength, and never changes — only its
        opacity does. Animating box-shadow itself re-rasterises the card's layer on
        every frame of the transition, and at a crossing every card transitions at
@@ -505,9 +508,11 @@ function onCardClickCapture(event: MouseEvent, offset: number) {
         color: var(--standard-white);
     }
 }
+
 .carousel-btn-left {
     left: 0;
 }
+
 .carousel-btn-right {
     right: 0;
 }

@@ -64,6 +64,7 @@ onUnmounted(() => {
     gap: 3rem;
     width: var(--flashcard-width);
 }
+
 .correct-btn,
 .incorrect-btn {
     font-size: 1.75rem;
@@ -79,7 +80,7 @@ onUnmounted(() => {
         width: 1.75rem;
         height: 1.75rem;
         fill: none;
-        stroke: currentColor;
+        stroke: currentcolor;
         stroke-width: 2.5;
         stroke-linecap: round;
         stroke-linejoin: round;
@@ -91,9 +92,11 @@ onUnmounted(() => {
         scale: 1.02;
     }
 }
+
 .correct-btn {
     color: var(--standard-gold);
 }
+
 .incorrect-btn {
     color: var(--dim-text);
 }

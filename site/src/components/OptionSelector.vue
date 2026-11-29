@@ -35,6 +35,7 @@ const emit = defineEmits<{
     flex-direction: column;
     gap: 0.45rem;
 }
+
 .option-label {
     color: var(--inactive-text);
     font-size: 0.95rem;
@@ -42,6 +43,7 @@ const emit = defineEmits<{
     letter-spacing: 0.12em;
     text-transform: uppercase;
 }
+
 .segmented {
     display: flex;
     gap: 0.35rem;
@@ -57,12 +59,10 @@ const emit = defineEmits<{
         align-items: center;
         justify-content: center;
         gap: 0.15rem;
-
         padding: 0.45rem 1rem;
         border: 1px solid transparent;
         border-radius: 0.6rem;
         background: none;
-
         color: var(--dim-text);
         font-family: inherit;
         font-size: 1.2rem;

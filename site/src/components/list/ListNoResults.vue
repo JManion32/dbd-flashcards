@@ -19,10 +19,12 @@ import cursedImage from '@/assets/cursed-image.png';
     flex-direction: column;
     align-items: center;
 }
+
 .no-match-img {
     height: 20rem;
     width: 20rem;
 }
+
 .no-matches {
     color: var(--dim-text);
     font-style: italic;

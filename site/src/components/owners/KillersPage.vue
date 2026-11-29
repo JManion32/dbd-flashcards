@@ -40,6 +40,7 @@ const { state, results } = useListControls(killers, killerListConfig);
     gap: 0.8rem;
     padding: 1rem 1rem 2.5rem;
 }
+
 .owner-card {
     padding: 1rem 1.5rem;
     color: var(--standard-white);

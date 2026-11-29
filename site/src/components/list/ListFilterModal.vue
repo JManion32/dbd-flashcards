@@ -111,18 +111,19 @@ function setFilter(key: string, value: string | string[]) {
         cursor: pointer;
     }
 }
+
 .open-filter-btn {
     position: relative;
     display: flex;
     align-items: center;
     gap: 0.5rem;
 }
+
 .filter-count {
     position: absolute;
     top: 0;
     right: 0;
     transform: translate(40%, -40%);
-
     display: flex;
     align-items: center;
     justify-content: center;
@@ -130,7 +131,6 @@ function setFilter(key: string, value: string | string[]) {
     height: 1.25rem;
     padding: 0 0.3rem;
     border-radius: 999px;
-
     color: var(--standard-white);
     background: color-mix(in srgb, var(--standard-gold) 10%, var(--dark-2));
     border: 1px solid color-mix(in srgb, var(--standard-gold) 60%, transparent);
@@ -138,12 +138,14 @@ function setFilter(key: string, value: string | string[]) {
     font-weight: 800;
     line-height: 1;
 }
+
 .filter-choices-container {
     display: flex;
     flex-direction: column;
     margin: 2rem 0;
     gap: 3rem;
 }
+
 .filter-actions-container {
     display: flex;
     flex-direction: row;
@@ -154,6 +156,7 @@ function setFilter(key: string, value: string | string[]) {
     margin-top: auto;
     padding: 1.5rem 0 0;
 }
+
 .clear-selection-btn {
     padding: 0;
     background: none;

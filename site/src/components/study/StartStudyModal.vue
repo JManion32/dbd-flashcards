@@ -216,21 +216,25 @@ function restoreDefaults() {
         scale: 1.03;
     }
 }
+
 .modal-content .start-study-subtitle {
     margin: 0.25rem 0 0;
     color: var(--dim-text);
 }
+
 .option-groups {
     display: flex;
     flex-direction: column;
     gap: 2rem;
     margin: 1.75rem 0;
 }
+
 .advanced {
     display: flex;
     flex-direction: column;
     gap: 1.25rem;
 }
+
 .advanced-toggle {
     display: flex;
     align-items: center;
@@ -264,6 +268,7 @@ function restoreDefaults() {
         color: var(--standard-white);
     }
 }
+
 .chevron {
     color: var(--inactive-text);
     font-size: 1rem;
@@ -273,6 +278,7 @@ function restoreDefaults() {
         rotate: 90deg;
     }
 }
+
 .advanced-label {
     color: var(--inactive-text);
     font-size: 0.95rem;
@@ -281,16 +287,19 @@ function restoreDefaults() {
     text-transform: uppercase;
     transition: var(--site-transition);
 }
+
 /* Closes the section while it's open, so the options don't run into the Start row */
 .advanced-end {
     height: 1px;
     background: var(--dark-4);
 }
+
 .advanced-options {
     display: flex;
     flex-direction: column;
     gap: 1.25rem;
 }
+
 .study-actions-container {
     display: flex;
     flex-direction: row;
@@ -306,12 +315,14 @@ function restoreDefaults() {
         pointer-events: none;
     }
 }
+
 .session-summary {
     color: var(--inactive-text);
     font-size: 1rem;
     font-weight: 700;
     font-style: italic;
 }
+
 .clear-selection-btn {
     padding: 0;
     background: none;

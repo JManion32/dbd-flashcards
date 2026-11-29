@@ -32,14 +32,14 @@ const isVisible = useRevealOnScroll(sectionRef);
         </div>
 
         <div class="home-about-cards">
-            <div class="home-about-card">
+            <div class="home-about-card hac-dbdfc">
                 <h3>What is DBD Flashcards?</h3>
                 <p>
-                    An unofficial Dead by Daylight study tool. Quiz yourself on more than 1,200 up-to-date perks and
-                    add-ons across killer and survivor.
+                    A Dead by Daylight study tool and wiki. Quiz yourself with up-to-date perks, add-ons, and more
+                    across killer and survivor.
                 </p>
             </div>
-            <div class="home-about-card">
+            <div class="home-about-card hac-gh">
                 <h3>Contributing</h3>
                 <p>This project is open source, which allows anyone to view, modify, and distribute it.</p>
                 <a
@@ -51,7 +51,7 @@ const isVisible = useRevealOnScroll(sectionRef);
                     View on GitHub ➞
                 </a>
             </div>
-            <div class="home-about-card">
+            <div class="home-about-card hac-ttv">
                 <h3>Connect</h3>
                 <p>Have ideas or feedback? Enjoy Dead by Daylight? Consider checking out my Twitch!</p>
                 <a
@@ -111,8 +111,6 @@ const isVisible = useRevealOnScroll(sectionRef);
     flex-direction: column;
     padding: 1.5rem;
     border-radius: 1rem;
-    background: var(--dark-2);
-    border: 1px solid var(--dark-4);
 
     & h3 {
         margin: 0;
@@ -137,6 +135,41 @@ const isVisible = useRevealOnScroll(sectionRef);
     }
 }
 
+/* Brand-tinted cards, same treatment as TestKnowledge's gold box */
+.hac-dbdfc,
+.hac-gh,
+.hac-ttv {
+    background:
+        radial-gradient(
+            circle at 100% 100%,
+            color-mix(in srgb, var(--card-accent) 12%, transparent) 0%,
+            transparent 60%
+        ),
+        color-mix(in srgb, var(--card-accent) 4%, var(--dark-1));
+    border: 1px solid color-mix(in srgb, var(--card-accent) 25%, transparent);
+
+    & .home-about-link {
+        color: var(--card-accent);
+
+        &:hover {
+            color: color-mix(in srgb, var(--card-accent) 55%, var(--standard-white));
+            text-shadow: 0 0 0.75rem var(--card-accent);
+        }
+    }
+}
+
+.hac-dbdfc {
+    --card-accent: var(--dark-4);
+}
+
+.hac-gh {
+    --card-accent: var(--github-color);
+}
+
+.hac-ttv {
+    --card-accent: var(--twitch-color);
+}
+
 .home-about-link {
     background: none;
     border: none;
@@ -157,7 +190,7 @@ const isVisible = useRevealOnScroll(sectionRef);
 }
 
 .home-about-disclaimer {
-    margin: 2.5rem 0 0 0;
+    margin: 2.5rem 0 0;
     text-align: center;
     font-size: 0.85rem;
     font-style: italic;

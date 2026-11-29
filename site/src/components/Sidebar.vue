@@ -141,17 +141,20 @@ function close() {
         background: var(--dark-2);
     }
 }
+
 .page-title {
     font-size: 1.3rem;
     font-weight: 900;
     text-shadow: var(--small-text-glow);
 }
+
 .sidebar-backdrop {
     position: fixed;
     inset: 0;
     z-index: 20;
     background: rgb(0 0 0 / 60%);
 }
+
 .sidebar {
     position: fixed;
     top: 0;
@@ -167,43 +170,52 @@ function close() {
     border-radius: 0 2rem 2rem 0;
     display: flex;
     flex-direction: column;
+    overflow-y: auto;
 }
+
 .sidebar-header-container {
     display: flex;
     flex-direction: row;
     margin-bottom: 2rem;
     align-items: center;
+
+    & span {
+        font-size: 1rem;
+        font-weight: 800;
+        color: var(--inactive-text);
+        margin-left: 0.5rem;
+    }
+
+    & img {
+        height: 1.5rem;
+    }
+
+    & hr {
+        border: none;
+        border-bottom: 0.75px solid var(--outline-gray);
+        width: 4rem;
+    }
 }
-.sidebar-header-container span {
-    font-size: 1rem;
-    font-weight: 800;
-    color: var(--inactive-text);
-    margin-left: 0.5rem;
-}
-.sidebar-header-container img {
-    height: 1.5rem;
-}
-.sidebar-header-container hr {
-    border: none;
-    border-bottom: 0.75px solid var(--inactive-text);
-    width: 4rem;
-}
+
 .sidebar-content-container {
     display: flex;
     flex-direction: column;
     height: 100%;
 }
+
 /* Pushed to the bottom of the sidebar by the auto top margin */
 .sidebar-study {
     margin-top: auto;
     display: flex;
     justify-content: center;
 }
+
 .sidebar-nav {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
 }
+
 .sidebar-link {
     text-decoration: none;
     font-size: 1.75rem;
@@ -231,14 +243,17 @@ function close() {
 .sidebar-fade-leave-active {
     transition: opacity 0.3s ease;
 }
+
 .sidebar-fade-enter-from,
 .sidebar-fade-leave-to {
     opacity: 0;
 }
+
 .sidebar-slide-enter-active,
 .sidebar-slide-leave-active {
     transition: transform 0.3s ease;
 }
+
 .sidebar-slide-enter-from,
 .sidebar-slide-leave-to {
     transform: translateX(-100%);

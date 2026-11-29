@@ -43,6 +43,7 @@ const isVisible = useRevealOnScroll(sectionRef);
     height: 20rem;
     width: var(--home-section-width);
 }
+
 .section-header-container {
     display: flex;
     flex-direction: row;
@@ -50,6 +51,7 @@ const isVisible = useRevealOnScroll(sectionRef);
     align-items: center;
     width: 100%;
 }
+
 .section-header {
     margin: 0;
     color: var(--standard-white);
@@ -59,6 +61,7 @@ const isVisible = useRevealOnScroll(sectionRef);
     text-shadow: var(--large-text-glow);
     margin-right: 2rem;
 }
+
 .full-page-link {
     text-decoration: none;
     font-weight: 700;

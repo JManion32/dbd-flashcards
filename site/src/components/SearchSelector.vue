@@ -183,6 +183,7 @@ function onKeydown(event: KeyboardEvent) {
     flex-direction: column;
     gap: 0.6rem;
 }
+
 .search-selector-label {
     color: var(--inactive-text);
     font-size: 0.95rem;
@@ -190,11 +191,13 @@ function onKeydown(event: KeyboardEvent) {
     letter-spacing: 0.12em;
     text-transform: uppercase;
 }
+
 .search-selector-header {
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
+
 .clear-btn {
     padding: 0;
     border: none;
@@ -210,9 +213,11 @@ function onKeydown(event: KeyboardEvent) {
         color: var(--standard-white);
     }
 }
+
 .search-anchor {
     position: relative;
 }
+
 .search-box {
     display: flex;
     flex-wrap: wrap;
@@ -225,6 +230,7 @@ function onKeydown(event: KeyboardEvent) {
     cursor: text;
     transition: var(--site-transition);
 }
+
 .selected-chip {
     display: inline-flex;
     align-items: center;
@@ -237,6 +243,7 @@ function onKeydown(event: KeyboardEvent) {
     font-size: 1rem;
     font-weight: 700;
 }
+
 .chip-remove {
     display: flex;
     padding: 0.1rem;
@@ -252,6 +259,7 @@ function onKeydown(event: KeyboardEvent) {
         background: var(--dark-3);
     }
 }
+
 .search-input {
     flex: 1;
     min-width: 8rem;
@@ -265,12 +273,14 @@ function onKeydown(event: KeyboardEvent) {
     font-size: 16px;
     height: 2rem;
 }
+
 .suggestions {
     position: absolute;
     top: calc(100% + 0.35rem);
     left: 0;
     right: 0;
     z-index: 5;
+
     /* Five rows tall (row = line-height + padding), the rest scrolls */
     max-height: calc(5 * 2.25rem + 0.7rem + 2px);
     overflow-y: auto;
@@ -283,6 +293,7 @@ function onKeydown(event: KeyboardEvent) {
     box-shadow: 0 0.5rem 1.5rem rgb(0 0 0 / 50%);
     transition: var(--site-transition);
 }
+
 .suggestion {
     transition: var(--site-transition);
     padding: 0.5rem 0.75rem;
@@ -298,10 +309,12 @@ function onKeydown(event: KeyboardEvent) {
         background: var(--dark-4);
     }
 }
+
 .suggestions-enter-active,
 .suggestions-leave-active {
     transition: var(--site-transition);
 }
+
 .suggestions-enter-from,
 .suggestions-leave-to {
     opacity: 0;

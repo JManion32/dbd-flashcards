@@ -36,28 +36,22 @@ const splashText = generateSplashText();
 <style scoped>
 .home-banner {
     position: relative;
-
     width: 100%;
     height: var(--banner-img-height);
     padding: 1rem;
     border-bottom: 1px solid var(--dark-4);
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     overflow: hidden;
 
     &::after {
         content: '';
-
         position: absolute;
         inset: 0;
-
         background:
             linear-gradient(to bottom, color-mix(in srgb, var(--dark-0) 10%, transparent), rgba(17, 17, 17, 0.65)),
             radial-gradient(circle at center, transparent 30%, rgba(0, 0, 0, 0.6) 100%);
-
         pointer-events: none;
     }
 }
@@ -65,10 +59,8 @@ const splashText = generateSplashText();
 .banner-bg {
     position: absolute;
     inset: 0;
-
     width: 100%;
     height: 100%;
-
     object-fit: cover;
     object-position: center;
 }
@@ -76,11 +68,9 @@ const splashText = generateSplashText();
 .banner-content {
     position: relative;
     z-index: 1;
-
     display: flex;
     flex-direction: column;
     align-items: center;
-
     text-align: center;
     margin-bottom: 3rem;
 }
@@ -107,12 +97,9 @@ const splashText = generateSplashText();
     bottom: 2rem;
     left: 50%;
     z-index: 1;
-
     display: var(--home-links-visibility);
     gap: 3rem;
-
     font-size: 1.1rem;
-
     transform: translateX(-50%);
     white-space: nowrap;
 

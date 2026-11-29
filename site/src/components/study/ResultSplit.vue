@@ -26,7 +26,6 @@ const props = defineProps<{
 <style scoped>
 .result-split-container {
     width: var(--flashcard-width);
-
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     align-items: center;
@@ -47,12 +46,14 @@ const props = defineProps<{
     font-weight: 800;
     font-size: 1.4rem;
 }
+
 .result-container {
     display: flex;
     flex-direction: row;
     align-items: center;
     gap: 1rem;
 }
+
 .incorrect-score-btn,
 .correct-score-btn {
     border-radius: 1rem;
@@ -64,24 +65,29 @@ const props = defineProps<{
     justify-content: center;
     color: var(--standard-white);
 }
+
 .correct-score-btn {
     background: color-mix(in srgb, var(--standard-gold) 10%, transparent);
     border: 1px solid var(--standard-gold);
     color: var(--standard-gold);
 }
+
 .incorrect-score-btn {
     background: color-mix(in srgb, var(--dim-text) 10%, transparent);
     border: 1px solid var(--dim-text);
     color: var(--dim-text);
 }
+
 .incorrect-score-txt,
 .correct-score-txt {
     font-size: 1.1rem;
     font-weight: 700;
 }
+
 .correct-score-txt {
     color: var(--standard-gold);
 }
+
 .incorrect-score-txt {
     color: var(--dim-text);
 }

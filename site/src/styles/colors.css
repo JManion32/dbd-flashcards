@@ -22,6 +22,10 @@
     --filter-count: #a70000;
     --filter-selected-btn: color-mix(in srgb, var(--standard-gold) 25%, var(--dark-2));
 
+    /* Brands (GitHub's #181717 is invisible on our dark bg, so use its dark-mode text gray) */
+    --github-color: #c9d1d9;
+    --twitch-color: #9146ff;
+
     /* Rarities */
     --common-rarity: #ab713c;
     --uncommon-rarity: #199b1e;

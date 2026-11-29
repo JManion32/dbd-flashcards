@@ -60,7 +60,7 @@ function open() {
                 :img="ghWhite"
                 title="JManion32/dbd-flashcards"
                 desc="An unofficial Dead by Daylight study tool!"
-                color="#24292E"
+                color="var(--github-color)"
             />
             <hr />
             <h3>Connect</h3>
@@ -70,7 +70,7 @@ function open() {
                 :img="me2023"
                 title="The_JMan32"
                 desc="Consistently mid, occasionally great. Thanks for watching :)"
-                color="#9146FF"
+                color="var(--twitch-color)"
             />
             <hr />
             <p>
@@ -85,4 +85,3 @@ function open() {
         </div>
     </Modal>
 </template>
-<style scoped></style>

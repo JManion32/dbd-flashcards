@@ -58,28 +58,31 @@ const accent = computed(() =>
     align-items: flex-start;
     gap: 1.5rem;
     padding: 1.25rem 1.5rem;
+
     /* Background and border come from getTintStyle, the same rarity tint as the item popup */
     border-radius: 1rem;
 }
+
 .owner-main-item-icon {
     flex-shrink: 0;
     height: 5rem;
     width: 5rem;
 }
+
 .owner-main-item-body {
     display: flex;
     flex-direction: column;
     gap: 0.5rem;
     min-width: 0;
 }
+
 .owner-main-item-header {
     display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
+    flex-flow: row wrap;
     align-items: baseline;
-    column-gap: 1rem;
-    row-gap: 0.25rem;
+    gap: 0.25rem 1rem;
 }
+
 .owner-main-item-name {
     margin: 0;
     color: var(--standard-white);
@@ -87,6 +90,7 @@ const accent = computed(() =>
     font-size: var(--game-item-h3-size);
     text-shadow: var(--large-text-glow);
 }
+
 .owner-main-item-meta {
     display: flex;
     gap: 0.5rem;
@@ -95,9 +99,11 @@ const accent = computed(() =>
     font-weight: 700;
     font-size: 0.95rem;
 }
+
 .owner-main-item-rarity {
     color: var(--accent);
 }
+
 .owner-main-item-quote {
     margin: 0;
     color: var(--dim-text);

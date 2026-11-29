@@ -56,7 +56,6 @@ function close() {
     left: 50%;
     z-index: 3000;
     translate: -50% 0;
-
     display: flex;
     align-items: center;
     gap: 0.75rem;
@@ -67,10 +66,12 @@ function close() {
     box-shadow: 0 0.5rem 1.5rem rgb(0 0 0 / 50%);
     white-space: nowrap;
 }
+
 .update-toast-text {
     color: var(--standard-white);
     font-weight: 700;
 }
+
 .update-toast-btn {
     padding: 0.35rem 0.6rem;
     border: none;
@@ -93,10 +94,12 @@ function close() {
         background: var(--dark-4);
     }
 }
+
 .toast-enter-active,
 .toast-leave-active {
     transition: var(--site-transition);
 }
+
 .toast-enter-from,
 .toast-leave-to {
     opacity: 0;

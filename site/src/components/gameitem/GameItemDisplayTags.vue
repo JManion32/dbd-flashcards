@@ -23,10 +23,10 @@ const props = defineProps<{
 <style scoped>
 .game-item-tags {
     display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
+    flex-flow: row wrap;
     gap: 1rem;
 }
+
 .game-item-tag {
     background: var(--standard-black);
     border-radius: 1rem;

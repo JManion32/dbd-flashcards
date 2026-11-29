@@ -50,9 +50,11 @@ const { killerPerks, killerAddOns, survivorPerks, survivorAddOns } = useData();
     width: 100%;
     gap: var(--home-container-gap);
 }
+
 .home-bottom-divider {
     border: none;
     border-bottom: 1px solid var(--dark-4);
+
     /* Match the content above/below instead of spanning the page */
     width: var(--home-section-width);
     margin: 0;

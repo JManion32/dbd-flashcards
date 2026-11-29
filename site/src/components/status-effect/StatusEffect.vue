@@ -105,14 +105,17 @@ const sideLabel = props.statusEffect.side === 'All' ? 'Killers & Survivors' : `$
         background: color-mix(in srgb, var(--accent) 10%, transparent);
     }
 }
+
 .status-effect-debuff {
     --accent: var(--status-effect-debuff);
 }
+
 .status-effect-icon {
     flex-shrink: 0;
     height: 5rem;
     width: 5rem;
 }
+
 .status-effect-body {
     display: flex;
     flex-direction: column;
@@ -122,14 +125,14 @@ const sideLabel = props.statusEffect.side === 'All' ? 'Killers & Survivors' : `$
         margin: 0.5rem 0 0;
     }
 }
+
 .status-effect-header {
     display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
+    flex-flow: row wrap;
     align-items: baseline;
-    column-gap: 1rem;
-    row-gap: 0.25rem;
+    gap: 0.25rem 1rem;
 }
+
 .status-effect-name {
     margin: 0;
     color: var(--standard-white);
@@ -137,6 +140,7 @@ const sideLabel = props.statusEffect.side === 'All' ? 'Killers & Survivors' : `$
     font-size: var(--game-item-h3-size);
     text-shadow: var(--large-text-glow);
 }
+
 .status-effect-meta {
     display: flex;
     gap: 0.5rem;
@@ -145,6 +149,7 @@ const sideLabel = props.statusEffect.side === 'All' ? 'Killers & Survivors' : `$
     font-weight: 700;
     font-size: 0.95rem;
 }
+
 .status-effect-type {
     color: var(--accent);
 }

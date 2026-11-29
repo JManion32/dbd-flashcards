@@ -95,20 +95,24 @@ const rarityColor = computed(() =>
         opacity: 100%;
     }
 }
+
 .display-card-img {
     width: 5.5rem;
     height: 5.5rem;
     object-fit: contain;
 }
+
 .display-card-title {
     color: var(--standard-white);
     font-weight: 800;
     text-align: center;
     font-size: 1rem;
 }
+
 .display-card-title-long {
     font-size: 0.85rem;
 }
+
 .card-modal-content {
     display: flex;
     flex-direction: column;
@@ -134,21 +138,25 @@ const rarityColor = computed(() =>
         text-shadow: var(--small-text-glow);
     }
 }
+
 .metadata-container {
     display: flex;
     flex-direction: row;
     gap: 1rem;
 }
+
 .rarity-container {
     display: flex;
     flex-direction: row;
     gap: 1rem;
 }
+
 .metadata-text {
     font-style: italic;
     color: var(--dim-text);
     font-weight: 700;
 }
+
 .card-rarity {
     font-style: italic;
     font-weight: 700;

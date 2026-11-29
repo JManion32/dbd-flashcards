@@ -143,16 +143,19 @@ watch(
         margin-top: 2rem;
     }
 }
+
 .game-item-header-container {
     display: flex;
     flex-direction: row;
     width: 100%;
     gap: 2rem;
 }
+
 .game-item-title-meta {
     display: flex;
     flex-direction: column;
 }
+
 .game-item-header {
     color: var(--standard-white);
     font-weight: 900;
@@ -160,40 +163,46 @@ watch(
     margin: 0 1rem 0.75rem 0;
     text-shadow: var(--large-text-glow);
 }
+
 .game-item-icon {
     margin-left: auto;
     height: 5rem;
     width: 5rem;
     border: none;
 }
+
 .metadata-container {
     display: flex;
-    flex-direction: row;
+    flex-flow: row wrap;
     gap: 0.75rem;
-    flex-wrap: wrap;
 }
+
 .rarity-container {
     display: flex;
     flex-direction: row;
     gap: 1rem;
 }
+
 .metadata-text {
     font-style: italic;
     color: var(--dim-text);
     font-weight: 700;
     font-size: 1rem;
 }
+
 .card-rarity {
     font-style: italic;
     font-weight: 700;
     font-size: 1rem;
 }
+
 .more-info {
     display: flex;
     flex-direction: column;
     gap: 0.75rem;
     margin: 0;
 }
+
 .more-info-btn {
     display: flex;
     align-items: center;
@@ -202,7 +211,6 @@ watch(
     padding: 0;
     border: none;
     background: none;
-
     color: var(--dim-text);
     font-size: 1rem;
     font-style: italic;
@@ -215,6 +223,7 @@ watch(
         text-shadow: var(--small-text-glow);
     }
 }
+
 .more-info-chevron {
     transition: var(--site-transition);
 
@@ -222,16 +231,19 @@ watch(
         rotate: 180deg;
     }
 }
+
 .more-info-list {
     display: flex;
     flex-direction: column;
     gap: 0.75rem;
 }
+
 .game-item-display-quote {
-    margin: 0.5rem 0 0 0;
+    margin: 0.5rem 0 0;
     color: var(--dim-text);
     font-style: italic;
 }
+
 .game-item-footer {
     display: flex;
     flex-direction: row;
@@ -239,11 +251,11 @@ watch(
     margin-top: auto;
     padding-top: 1.5rem;
     align-self: center;
-
     color: var(--dim-text);
     font-weight: 700;
     font-size: 0.85rem;
 }
+
 .gid-side-icon {
     height: 20rem;
     width: 20rem;

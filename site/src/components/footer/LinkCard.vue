@@ -1,15 +1,11 @@
 <script setup lang="ts">
-import { computed } from 'vue';
-
-const props = defineProps<{
+defineProps<{
     href: string;
     img: string;
     title: string;
     desc: string;
     color: string;
 }>();
-
-const backgroundColor = computed(() => `${props.color}12`);
 </script>
 
 <template>
@@ -20,7 +16,6 @@ const backgroundColor = computed(() => `${props.color}12`);
         class="link-card"
         :style="{
             '--link-color': color,
-            '--link-bg-color': backgroundColor,
         }"
     >
         <img
@@ -42,18 +37,17 @@ const backgroundColor = computed(() => `${props.color}12`);
     flex-shrink: 0;
     align-items: center;
     justify-content: center;
-
     width: var(--link-card-width);
     height: var(--link-card-height);
     padding: 1rem;
     gap: 2rem;
     margin: 2rem auto 0;
-
     text-decoration: none;
     border: 2px solid var(--link-color);
-    background: var(--link-bg-color);
-    border-radius: 1rem;
 
+    /* color-mix so `color` can be a CSS var, not just a hex */
+    background: color-mix(in srgb, var(--link-color) 7%, transparent);
+    border-radius: 1rem;
     transition: var(--site-transition);
 
     &:hover {

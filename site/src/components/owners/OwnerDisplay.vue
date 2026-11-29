@@ -91,11 +91,13 @@ const addOns = computed(() => byRarity(props.addOns ?? []));
     border: 1px solid var(--dark-4);
     width: var(--owner-display-width);
 }
+
 .owner-header {
     display: flex;
     flex-direction: column;
     gap: 0.75rem;
 }
+
 .owner-title {
     margin: 0;
     color: var(--standard-white);
@@ -103,6 +105,7 @@ const addOns = computed(() => byRarity(props.addOns ?? []));
     font-weight: 900;
     text-shadow: var(--large-text-glow);
 }
+
 .owner-desc {
     margin: 0;
     max-width: 60rem;
@@ -110,11 +113,13 @@ const addOns = computed(() => byRarity(props.addOns ?? []));
     font-size: 0.95rem;
     font-weight: 600;
 }
+
 .owner-section {
     display: flex;
     flex-direction: column;
     gap: 1rem;
 }
+
 .owner-section-title {
     display: flex;
     align-items: baseline;
@@ -124,16 +129,19 @@ const addOns = computed(() => byRarity(props.addOns ?? []));
     font-size: var(--game-item-h3-size);
     font-weight: 900;
 }
+
 .owner-section-count {
     color: var(--dim-text);
     font-size: 1rem;
     font-weight: 700;
 }
+
 .owner-main-items {
     display: flex;
     flex-direction: column;
     gap: 0.8rem;
 }
+
 /* As many columns as fit at the card's usual 12rem, then stretched so the rows span the box exactly */
 .owner-cards {
     display: grid;

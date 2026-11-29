@@ -52,4 +52,3 @@ const visible = ref(false);
         </div>
     </Modal>
 </template>
-<style scoped></style>

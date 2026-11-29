@@ -23,13 +23,11 @@ const isVisible = useRevealOnScroll(elRef);
     height: 5rem;
     width: var(--test-knowledge-width);
     font-family: var(--site-font);
-
     display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
     padding: 1rem 2rem;
-
     background:
         radial-gradient(
             circle at 100% 50%,
@@ -42,6 +40,7 @@ const isVisible = useRevealOnScroll(elRef);
         inset 0 1px 0 color-mix(in srgb, var(--standard-gold) 8%, transparent),
         0 0 2rem color-mix(in srgb, var(--standard-gold) 5%, transparent);
 }
+
 .ready-header {
     font-size: var(--test-knowledge-title);
     font-weight: 900;

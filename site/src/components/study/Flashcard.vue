@@ -219,6 +219,7 @@ onUnmounted(() => {
 
 .flashcard-layer-exit {
     z-index: 2;
+
     /* Clicks fall through to the new card underneath */
     pointer-events: none;
     animation: flashcard-exit-correct var(--flashcard-exit-time) cubic-bezier(0.3, 0, 0.5, 1) forwards;
@@ -255,10 +256,8 @@ onUnmounted(() => {
     position: absolute;
     inset: 0;
     padding: var(--flashcard-side-padding);
-
     border-radius: 2rem;
     background: var(--dark-3);
-
     backface-visibility: hidden;
 }
 
@@ -285,19 +284,16 @@ onUnmounted(() => {
     left: 50%;
     z-index: 1;
     transform: translate(-50%, -50%);
-
     padding: 0.75rem 2.25rem;
     border: 0.2rem solid var(--answer-color);
     border-radius: 1rem;
     background: var(--dark-0);
-
     color: var(--answer-color);
     font-size: 2rem;
     font-weight: 900;
     white-space: nowrap;
     text-shadow: 0 0 12px color-mix(in srgb, var(--answer-color) 45%, transparent);
     box-shadow: 0 0 20px color-mix(in srgb, var(--answer-color) 25%, transparent);
-
     animation: answer-badge-in 0.18s ease-out both;
 }
 
@@ -310,13 +306,16 @@ onUnmounted(() => {
         transform: translate(0, 0) rotate(0deg) scale(1);
         opacity: 1;
     }
+
     47% {
         transform: translate(0, -4%) rotate(3deg) scale(1.02);
         opacity: 1;
     }
+
     70% {
         opacity: 1;
     }
+
     100% {
         transform: translate(17%, -22%) rotate(11deg) scale(0.9);
         opacity: 0;
@@ -329,13 +328,16 @@ onUnmounted(() => {
         transform: translate(0, 0) rotate(0deg) scale(1);
         opacity: 1;
     }
+
     47% {
         transform: translate(0, -4%) rotate(-3deg) scale(1.02);
         opacity: 1;
     }
+
     70% {
         opacity: 1;
     }
+
     100% {
         transform: translate(-17%, -22%) rotate(-11deg) scale(0.9);
         opacity: 0;
@@ -346,6 +348,7 @@ onUnmounted(() => {
     from {
         opacity: 1;
     }
+
     to {
         opacity: 0.05;
     }
@@ -356,6 +359,7 @@ onUnmounted(() => {
         opacity: 0;
         transform: translate(-50%, -50%) scale(0.85);
     }
+
     to {
         opacity: 1;
         transform: translate(-50%, -50%) scale(1);

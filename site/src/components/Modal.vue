@@ -86,6 +86,7 @@ onUnmounted(() => {
     background: rgb(0 0 0 / 88%);
     z-index: 1000;
 }
+
 .modal-container {
     width: var(--modal-width);
     background: var(--dark-1);
@@ -97,12 +98,14 @@ onUnmounted(() => {
     min-height: 30rem;
     max-height: 50rem;
 }
+
 .modal-close-container {
     display: flex;
     flex-direction: row;
     width: 100%;
     height: 1.5rem;
 }
+
 .modal-close-btn {
     margin-left: auto;
     height: 1.5rem;
@@ -112,7 +115,7 @@ onUnmounted(() => {
     transition: var(--site-transition);
     background: none;
     border: none;
-    padding: none;
+    padding: 0;
     font-size: 1.75rem;
 
     &:hover {
