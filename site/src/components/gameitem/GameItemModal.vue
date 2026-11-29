@@ -6,14 +6,16 @@ import { RouterLink, type RouteLocationRaw } from 'vue-router';
 import Modal from '@/components/Modal.vue';
 import GameItemDisplay from '@/components/gameitem/GameItemDisplay.vue';
 import getRarityColor from '@/utils/getRarityColor';
+import { statusEffectColor } from '@/utils/statusEffectStyle';
 import { getTintStyle } from '@/utils/tintStyle';
 
 import type { GameItem } from '@/types/gameItem';
+import { isStatusEffect, type StatusEffect } from '@/types/statusEffect';
 
 import { getGameItemImage } from '@/utils/resolveGameItemImg';
 
 const props = defineProps<{
-    gameItem: GameItem;
+    gameItem: GameItem | StatusEffect;
     // When set, the card is a link to the item's own page and the parent shows the modal for that
     // URL. Without it (e.g. the home carousel) the card opens its own modal in place.
     to?: RouteLocationRaw;
@@ -31,10 +33,13 @@ function open() {
         visible.value = true;
     });
 }
-// Perks have no rarity, so they keep the default card and modal colors
-const rarityColor = computed(() =>
-    props.gameItem.rarity ? getRarityColor(props.gameItem.rarity) : 'var(--very-rare-rarity)'
-);
+// Status effects are colored buff/debuff. Perks have no rarity, so they keep the default card and modal colors
+const rarityColor = computed(() => {
+    if (isStatusEffect(props.gameItem)) {
+        return statusEffectColor(props.gameItem);
+    }
+    return props.gameItem.rarity ? getRarityColor(props.gameItem.rarity) : 'var(--very-rare-rarity)';
+});
 </script>
 <template>
     <component

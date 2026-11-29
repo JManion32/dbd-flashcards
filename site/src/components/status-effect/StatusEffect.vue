@@ -5,6 +5,7 @@ import { computed } from 'vue';
 import { useRoute } from 'vue-router';
 import { getGameItemImage } from '@/utils/resolveGameItemImg';
 import { STATUS_EFFECTS_PATH, statusEffectPath } from '@/utils/statusEffectSeo';
+import { statusEffectSideLabel } from '@/utils/statusEffectStyle';
 import type { StatusEffect } from '@/types/statusEffect';
 
 const props = defineProps<{
@@ -27,7 +28,7 @@ const toggleLink = computed(() =>
         : { path: props.open ? STATUS_EFFECTS_PATH : statusEffectPath(props.statusEffect), query: route.query }
 );
 
-const sideLabel = props.statusEffect.side === 'All' ? 'Killers & Survivors' : `${props.statusEffect.side}s`;
+const sideLabel = statusEffectSideLabel(props.statusEffect);
 </script>
 
 <template>
@@ -59,6 +60,14 @@ const sideLabel = props.statusEffect.side === 'All' ? 'Killers & Survivors' : `$
             </div>
             <GameItemDisplayDesc :desc="props.statusEffect.description" />
         </div>
+        <!-- Compact cards leave the current page, so say where they go -->
+        <span
+            v-if="props.compact"
+            class="status-effect-goto"
+            aria-hidden="true"
+        >
+            Status Effects ➞
+        </span>
     </RouterLink>
 </template>
 
@@ -86,6 +95,7 @@ const sideLabel = props.statusEffect.side === 'All' ? 'Killers & Survivors' : `$
     &.compact {
         --gd-desc-size: 0.9rem;
 
+        position: relative;
         gap: 1rem;
         padding: 0.75rem 1rem;
         border-radius: 0.75rem;
@@ -152,5 +162,24 @@ const sideLabel = props.statusEffect.side === 'All' ? 'Killers & Survivors' : `$
 
 .status-effect-type {
     color: var(--accent);
+}
+
+.status-effect-goto {
+    position: absolute;
+    top: 0.75rem;
+    right: 1rem;
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 0.85rem;
+    opacity: 0;
+    transform: translateX(-0.25rem);
+    transition: var(--site-transition);
+    pointer-events: none;
+
+    .status-effect:hover &,
+    .status-effect:focus-visible & {
+        opacity: 1;
+        transform: translateX(0);
+    }
 }
 </style>

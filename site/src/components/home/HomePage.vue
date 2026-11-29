@@ -3,41 +3,60 @@ import HomeBanner from '@/components/home/HomeBanner.vue';
 import HomeAbout from '@/components/home/HomeAbout.vue';
 import HomeSection from '@/components/home/HomeSection.vue';
 import TestKnowledge from '@/components/home/TestKnowledge.vue';
+import GameItemModal from '@/components/gameitem/GameItemModal.vue';
 import { useData } from '@/stores/useData';
+import { STATUS_EFFECTS_PATH } from '@/utils/statusEffectSeo';
 
-const { killerPerks, killerAddOns, survivorPerks, survivorAddOns } = useData();
+const { killerPerks, killerAddOns, survivorPerks, survivorAddOns, statusEffects } = useData();
 </script>
 <template>
     <div class="home-container">
         <HomeBanner />
         <HomeSection
             id="killer-perks"
+            v-slot="{ item }"
             title="Killer Perks"
-            side="Killer"
-            type="perk"
-            :game-items="killerPerks"
-        />
+            :to="{ path: '/perks', query: { side: 'Killer' } }"
+            :items="killerPerks"
+        >
+            <GameItemModal :game-item="item" />
+        </HomeSection>
         <HomeSection
             id="killer-addons"
+            v-slot="{ item }"
             title="Killer Add-Ons"
-            side="Killer"
-            type="add-on"
-            :game-items="killerAddOns"
-        />
+            :to="{ path: '/add-ons', query: { side: 'Killer' } }"
+            :items="killerAddOns"
+        >
+            <GameItemModal :game-item="item" />
+        </HomeSection>
         <HomeSection
             id="survivor-perks"
+            v-slot="{ item }"
             title="Survivor Perks"
-            side="Survivor"
-            type="perk"
-            :game-items="survivorPerks"
-        />
+            :to="{ path: '/perks', query: { side: 'Survivor' } }"
+            :items="survivorPerks"
+        >
+            <GameItemModal :game-item="item" />
+        </HomeSection>
         <HomeSection
             id="survivor-addons"
+            v-slot="{ item }"
             title="Survivor Add-Ons"
-            side="Survivor"
-            type="add-on"
-            :game-items="survivorAddOns"
-        />
+            :to="{ path: '/add-ons', query: { side: 'Survivor' } }"
+            :items="survivorAddOns"
+        >
+            <GameItemModal :game-item="item" />
+        </HomeSection>
+        <HomeSection
+            id="status-effects"
+            v-slot="{ item }"
+            title="Status Effects"
+            :to="STATUS_EFFECTS_PATH"
+            :items="statusEffects"
+        >
+            <GameItemModal :game-item="item" />
+        </HomeSection>
         <TestKnowledge />
         <HomeAbout id="home-about" />
     </div>

@@ -1,15 +1,20 @@
-<script setup lang="ts">
+<script setup lang="ts" generic="T extends { id: string }">
 import { ref } from 'vue';
+import type { RouteLocationRaw } from 'vue-router';
 import { useRevealOnScroll } from '@/composables/useRevealOnScroll';
-import type { GameItem } from '@/types/gameItem.ts';
 import GameItemCarousel from '../gameitem/GameItemCarousel.vue';
 
 const props = defineProps<{
     title: string;
     id: string;
-    side?: string;
-    type: 'perk' | 'add-on';
-    gameItems: GameItem[];
+    // Where "See All" goes
+    to: RouteLocationRaw;
+    items: T[];
+}>();
+
+// Each carousel card, e.g. <GameItemModal :game-item="item" />
+defineSlots<{
+    default(props: { item: T }): unknown;
 }>();
 
 const sectionRef = ref<HTMLElement | null>(null);
@@ -19,21 +24,30 @@ const isVisible = useRevealOnScroll(sectionRef);
     <section
         :id="props.id"
         ref="sectionRef"
-        class="home-section-container reveal"
-        :class="{ visible: isVisible }"
+        class="home-section-container"
     >
-        <div class="section-header-container">
-            <h2 class="section-header">
-                {{ props.title }}
-            </h2>
-            <RouterLink
-                class="full-page-link"
-                :to="{ path: `/${props.type}s`, query: props.side ? { side: props.side } : {} }"
+        <div
+            class="home-section-content reveal"
+            :class="{ visible: isVisible }"
+        >
+            <div class="section-header-container">
+                <h2 class="section-header">
+                    {{ props.title }}
+                </h2>
+                <RouterLink
+                    class="full-page-link"
+                    :to="props.to"
+                >
+                    See All ➞
+                </RouterLink>
+            </div>
+            <GameItemCarousel
+                v-slot="{ item }"
+                :items="props.items"
             >
-                See All ➞
-            </RouterLink>
+                <slot :item="item" />
+            </GameItemCarousel>
         </div>
-        <GameItemCarousel :game-items="props.gameItems" />
     </section>
 </template>
 <style scoped>

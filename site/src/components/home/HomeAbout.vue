@@ -15,59 +15,63 @@ const isVisible = useRevealOnScroll(sectionRef);
     <section
         :id="props.id"
         ref="sectionRef"
-        class="home-about-container reveal"
-        :class="{ visible: isVisible }"
+        class="home-about-container"
     >
-        <div class="home-about-header">
-            <h2>About</h2>
-            <AboutModal v-slot="{ open }">
-                <button
-                    type="button"
-                    class="home-about-link"
-                    @click="open"
-                >
-                    Learn more ➞
-                </button>
-            </AboutModal>
-        </div>
+        <div
+            class="home-about-content reveal"
+            :class="{ visible: isVisible }"
+        >
+            <div class="home-about-header">
+                <h2>About</h2>
+                <AboutModal v-slot="{ open }">
+                    <button
+                        type="button"
+                        class="home-about-link"
+                        @click="open"
+                    >
+                        Learn more ➞
+                    </button>
+                </AboutModal>
+            </div>
 
-        <div class="home-about-cards">
-            <div class="home-about-card hac-dbdfc">
-                <h3>What is DBD Flashcards?</h3>
-                <p>
-                    A Dead by Daylight study tool and wiki. Quiz yourself with up-to-date perks, add-ons, and more
-                    across killer and survivor.
-                </p>
+            <div class="home-about-cards">
+                <div class="home-about-card hac-dbdfc">
+                    <h3>What is DBD Flashcards?</h3>
+                    <p>
+                        A Dead by Daylight study tool and wiki. Quiz yourself with up-to-date perks, add-ons, and more
+                        across killer and survivor.
+                    </p>
+                </div>
+                <div class="home-about-card hac-gh">
+                    <h3>Contributing</h3>
+                    <p>This project is open source, which allows anyone to view, modify, and distribute it.</p>
+                    <a
+                        class="home-about-link"
+                        href="https://github.com/JManion32/dbd-flashcards"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        View on GitHub ➞
+                    </a>
+                </div>
+                <div class="home-about-card hac-ttv">
+                    <h3>Connect</h3>
+                    <p>Have ideas or feedback? Enjoy Dead by Daylight? Consider checking out my Twitch!</p>
+                    <a
+                        class="home-about-link"
+                        href="https://www.twitch.tv/the_jman32"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        twitch.tv/the_jman32 ➞
+                    </a>
+                </div>
             </div>
-            <div class="home-about-card hac-gh">
-                <h3>Contributing</h3>
-                <p>This project is open source, which allows anyone to view, modify, and distribute it.</p>
-                <a
-                    class="home-about-link"
-                    href="https://github.com/JManion32/dbd-flashcards"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    View on GitHub ➞
-                </a>
-            </div>
-            <div class="home-about-card hac-ttv">
-                <h3>Connect</h3>
-                <p>Have ideas or feedback? Enjoy Dead by Daylight? Consider checking out my Twitch!</p>
-                <a
-                    class="home-about-link"
-                    href="https://www.twitch.tv/the_jman32"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    twitch.tv/the_jman32 ➞
-                </a>
-            </div>
-        </div>
 
-        <p class="home-about-disclaimer">
-            DBD Flashcards is an unofficial fan project. Dead by Daylight assets © Behaviour Interactive.
-        </p>
+            <p class="home-about-disclaimer">
+                DBD Flashcards is an unofficial fan project. Dead by Daylight assets © Behaviour Interactive.
+            </p>
+        </div>
     </section>
 </template>
 <style scoped>
@@ -75,9 +79,12 @@ const isVisible = useRevealOnScroll(sectionRef);
     scroll-margin-top: 6rem;
     margin-top: 3rem;
     width: var(--home-section-width);
+    margin-bottom: 6rem;
+}
+
+.home-about-content {
     display: flex;
     flex-direction: column;
-    margin-bottom: 6rem;
 }
 
 .home-about-header {

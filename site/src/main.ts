@@ -110,10 +110,12 @@ export const router = createRouter({
         if (to.matched[0] && to.matched[0] === from.matched[0] && to.params.id !== from.params.id) {
             return false;
         }
+        // 'instant' rather than the default: base.css sets `scroll-behavior: smooth` on html (for the
+        // home page's #section links), which would otherwise animate every page change too
         if (savedPosition) {
-            return savedPosition;
+            return { ...savedPosition, behavior: 'instant' };
         }
-        return { top: 0, behavior: 'smooth' };
+        return { top: 0, behavior: 'instant' };
     },
 });
 

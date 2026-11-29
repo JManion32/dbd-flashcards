@@ -12,21 +12,37 @@ import { ChevronDown } from 'lucide-vue-next';
 import getRarityColor from '@/utils/getRarityColor';
 import { getGameItemImage } from '@/utils/resolveGameItemImg';
 import { mentionedStatusEffects } from '@/utils/mentionedStatusEffects';
+import { statusEffectPath } from '@/utils/statusEffectSeo';
+import { statusEffectColor, statusEffectSideLabel } from '@/utils/statusEffectStyle';
 
 import type { GameItem } from '@/types/gameItem';
+import { isStatusEffect, type StatusEffect as StatusEffectData } from '@/types/statusEffect';
 import { computed, ref, watch } from 'vue';
 
 const props = defineProps<{
-    gameItem: GameItem;
+    // A status effect is a game item without an owner, rarity, tags, or quote
+    gameItem: GameItem | StatusEffectData;
 }>();
 
+// Exactly one of these is set, so the template can use each one's own fields
+const gameItem = computed(() => (isStatusEffect(props.gameItem) ? null : props.gameItem));
+const statusEffect = computed(() => (isStatusEffect(props.gameItem) ? props.gameItem : null));
+
 const ownerLabel = computed(() => {
-    const { side, owner } = props.gameItem;
+    if (!gameItem.value) return '';
+    const { side, owner } = gameItem.value;
     return side === 'Killer' && owner !== 'Universal' ? `The ${owner}` : owner;
 });
 
+// The faint Killer/Survivor watermark. Status effects for both sides get none.
+const sideIcon = computed(() => {
+    if (props.gameItem.side === 'Killer') return killerIcon;
+    if (props.gameItem.side === 'Survivor') return survivorIcon;
+    return null;
+});
+
 // More Info: the status effects this item mentions, collapsed until asked for
-const statusEffects = computed(() => mentionedStatusEffects(props.gameItem));
+const statusEffects = computed(() => (gameItem.value ? mentionedStatusEffects(gameItem.value) : []));
 const moreInfoOpen = ref(false);
 // The perks page reuses one display for every item it opens, so start each one collapsed
 watch(
@@ -43,27 +59,45 @@ watch(
                 <h2 class="game-item-header">
                     {{ props.gameItem.name }}
                 </h2>
-                <div class="metadata-container">
+                <div
+                    v-if="statusEffect"
+                    class="metadata-container"
+                >
                     <span
-                        v-if="props.gameItem.owner"
+                        class="card-rarity"
+                        :style="{ color: statusEffectColor(statusEffect) }"
+                    >
+                        {{ statusEffect.type }}
+                    </span>
+                    <span class="metadata-text"> • </span>
+                    <span class="metadata-text">
+                        {{ statusEffectSideLabel(statusEffect) }}
+                    </span>
+                </div>
+                <div
+                    v-if="gameItem"
+                    class="metadata-container"
+                >
+                    <span
+                        v-if="gameItem.owner"
                         class="metadata-text"
                     >
                         {{ ownerLabel }}
                     </span>
                     <span class="metadata-text"> • </span>
                     <span class="metadata-text">
-                        {{ props.gameItem.type }}
+                        {{ gameItem.type }}
                     </span>
                     <div
-                        v-if="props.gameItem.rarity"
+                        v-if="gameItem.rarity"
                         class="rarity-container"
                     >
                         <span class="metadata-text"> • </span>
                         <span
                             class="card-rarity"
-                            :style="{ color: getRarityColor(props.gameItem.rarity) }"
+                            :style="{ color: getRarityColor(gameItem.rarity) }"
                         >
-                            {{ props.gameItem.rarity }}
+                            {{ gameItem.rarity }}
                         </span>
                     </div>
                 </div>
@@ -75,9 +109,9 @@ watch(
         </div>
         <GameItemDisplayDesc :desc="props.gameItem.description" />
         <GameItemDisplayTags
-            v-if="props.gameItem.tags.length > 0"
-            :tags="props.gameItem.tags"
-            :color="getRarityColor(props.gameItem.rarity)"
+            v-if="gameItem && gameItem.tags.length > 0"
+            :tags="gameItem.tags"
+            :color="getRarityColor(gameItem.rarity)"
         />
         <div
             v-if="statusEffects.length > 0"
@@ -100,27 +134,38 @@ watch(
                 class="more-info-list"
             >
                 <StatusEffect
-                    v-for="statusEffect in statusEffects"
-                    :key="statusEffect.id"
-                    :status-effect="statusEffect"
+                    v-for="mentioned in statusEffects"
+                    :key="mentioned.id"
+                    :status-effect="mentioned"
                     compact
                 />
             </div>
         </div>
         <p
-            v-if="props.gameItem.quote"
+            v-if="gameItem?.quote"
             class="game-item-display-quote"
         >
-            {{ props.gameItem.quote }}
+            {{ gameItem.quote }}
         </p>
         <div class="game-item-footer">
-            <span v-if="props.gameItem.lastUpdated"> Last Updated: {{ props.gameItem.lastUpdated }} </span>
-            <span>•</span>
+            <RouterLink
+                v-if="statusEffect"
+                class="game-item-footer-link"
+                :to="statusEffectPath(statusEffect)"
+            >
+                View on Status Effects page ➞
+            </RouterLink>
+            <template v-if="gameItem?.lastUpdated">
+                <span> Last Updated: {{ gameItem.lastUpdated }} </span>
+                <span>•</span>
+            </template>
+            <span v-else-if="statusEffect">•</span>
             <span> v{{ props.gameItem.version }} </span>
         </div>
         <img
+            v-if="sideIcon"
             class="gid-side-icon"
-            :src="props.gameItem.side === 'Killer' ? killerIcon : survivorIcon"
+            :src="sideIcon"
         />
     </div>
 </template>
@@ -254,6 +299,17 @@ watch(
     color: var(--dim-text);
     font-weight: 700;
     font-size: 0.85rem;
+}
+
+.game-item-footer-link {
+    color: inherit;
+    text-decoration: none;
+    transition: var(--site-transition);
+
+    &:hover {
+        color: var(--standard-white);
+        text-shadow: var(--small-text-glow);
+    }
 }
 
 .gid-side-icon {

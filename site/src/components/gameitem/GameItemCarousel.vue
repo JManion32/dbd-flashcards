@@ -1,11 +1,14 @@
-<script setup lang="ts">
+<script setup lang="ts" generic="T extends { id: string }">
 import { computed, onMounted, onUnmounted, ref, watch } from 'vue';
+import { ChevronLeft, ChevronRight } from 'lucide-vue-next';
 
-import GameItemModal from '@/components/gameitem/GameItemModal.vue';
-import type { GameItem } from '@/types/gameItem';
-
+// Works for any list with ids; the parent renders each card through the default slot
 const props = defineProps<{
-    gameItems: GameItem[];
+    items: T[];
+}>();
+
+defineSlots<{
+    default(props: { item: T }): unknown;
 }>();
 
 /* --- Drum geometry -------------------------------------------------------
@@ -60,7 +63,7 @@ const position = ref(0);
 const dragging = ref(false);
 const engaged = ref(false); // pointer over, or keyboard focus inside
 
-const count = computed(() => props.gameItems.length);
+const count = computed(() => props.items.length);
 
 watch(count, (n) => {
     if (n > 0) position.value = ((position.value % n) + n) % n;
@@ -77,8 +80,8 @@ function wrapOffset(raw: number, n: number) {
 const visible = computed(() => {
     const n = count.value;
     const centre = position.value;
-    const cards = props.gameItems
-        .map((gameItem, index) => ({ gameItem, index, offset: wrapOffset(index - centre, n), layer: 0 }))
+    const cards = props.items
+        .map((item, index) => ({ item, index, offset: wrapOffset(index - centre, n), layer: 0 }))
         .filter((card) => Math.abs(card.offset) <= WINDOW);
 
     /* Stack by depth *rank*, not by a quantised distance. Rounding distance to
@@ -327,7 +330,7 @@ onUnmounted(() => {
 });
 
 /* A click on an off-centre card rotates the drum to it instead of opening its
-   modal, so intercept in the capture phase before GameItemModal sees it. The
+   modal, so intercept in the capture phase before the card sees it. The
    centre card falls through untouched and opens as normal. */
 function onCardClickCapture(event: MouseEvent, offset: number) {
     const wasDrag = suppressClick;
@@ -354,7 +357,11 @@ function onCardClickCapture(event: MouseEvent, offset: number) {
             aria-label="Previous item"
             @click="go(-1)"
         >
-            ‹
+            <ChevronLeft
+                class="carousel-btn-icon"
+                :size="20"
+                :stroke-width="2.5"
+            />
         </button>
 
         <div
@@ -369,14 +376,14 @@ function onCardClickCapture(event: MouseEvent, offset: number) {
         >
             <div
                 v-for="card in visible"
-                :key="card.gameItem.id"
+                :key="card.item.id"
                 class="carousel-card"
                 :class="{ 'is-active': Math.round(card.offset) === 0 }"
                 :style="cardStyle(card.offset, card.layer)"
                 :aria-hidden="Math.round(card.offset) !== 0 ? 'true' : undefined"
                 @click.capture="onCardClickCapture($event, card.offset)"
             >
-                <GameItemModal :game-item="card.gameItem" />
+                <slot :item="card.item" />
             </div>
         </div>
 
@@ -385,7 +392,11 @@ function onCardClickCapture(event: MouseEvent, offset: number) {
             aria-label="Next item"
             @click="go(1)"
         >
-            ›
+            <ChevronRight
+                class="carousel-btn-icon"
+                :size="20"
+                :stroke-width="2.5"
+            />
         </button>
     </div>
 </template>
@@ -491,29 +502,55 @@ function onCardClickCapture(event: MouseEvent, offset: number) {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 2.5rem;
-    height: 2.5rem;
+    width: 2.75rem;
+    height: 2.75rem;
     padding: 0;
-    border: none;
+    border: 1px solid var(--dark-5);
     border-radius: 50%;
-    background: var(--dark-4);
+    background: color-mix(in srgb, var(--dark-2) 80%, transparent);
+    backdrop-filter: blur(6px);
     color: var(--dim-text);
-    font-size: 2rem;
-    line-height: 1;
+    box-shadow: 0 0.25rem 0.5rem rgb(0 0 0 / 50%);
     transition: var(--site-transition);
     cursor: pointer;
 
     &:hover {
-        background: var(--dark-5);
+        border-color: var(--outline-gray);
+        background: var(--dark-4);
         color: var(--standard-white);
+        box-shadow:
+            0 0.25rem 1rem rgb(0 0 0 / 50%),
+            0 0 0.75rem rgb(255 255 255 / 8%);
     }
+
+    &:active {
+        transform: translateY(-50%) scale(0.92);
+    }
+
+    &:focus-visible {
+        outline: 2px solid var(--outline-gray);
+        outline-offset: 2px;
+    }
+}
+
+/* The chevron nudges toward the direction it scrolls */
+.carousel-btn-icon {
+    transition: transform 0.2s ease;
 }
 
 .carousel-btn-left {
     left: 0;
+
+    &:hover .carousel-btn-icon {
+        transform: translateX(-2px);
+    }
 }
 
 .carousel-btn-right {
     right: 0;
+
+    &:hover .carousel-btn-icon {
+        transform: translateX(2px);
+    }
 }
 </style>

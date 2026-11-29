@@ -28,7 +28,13 @@ const splashText = generateSplashText();
             <a href="#killer-perks">Killer Perks</a>
             <a href="#killer-addons">Killer Add-Ons</a>
             <a href="#survivor-perks">Survivor Perks</a>
+            <!-- Splits the links 3 + 2 on tablets; collapses to nothing on wider screens -->
+            <span
+                class="home-h-links-break"
+                aria-hidden="true"
+            />
             <a href="#survivor-addons">Survivor Add-Ons</a>
+            <a href="#status-effects">Status Effects</a>
         </nav>
     </section>
 </template>
@@ -98,10 +104,24 @@ const splashText = generateSplashText();
     left: 50%;
     z-index: 1;
     display: var(--home-links-visibility);
-    gap: 3rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 4rem;
+    width: max-content;
     font-size: 1.1rem;
     transform: translateX(-50%);
     white-space: nowrap;
+
+    /* Phones hide the links entirely (--home-links-visibility); tablets get two rows */
+    & .home-h-links-break {
+        display: none;
+
+        @media (width < 1024px) {
+            display: block;
+            flex-basis: 100%;
+            height: 0.5rem;
+        }
+    }
 
     & a {
         color: var(--inactive-text);

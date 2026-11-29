@@ -32,8 +32,9 @@ jobs:
             - name: Install dependencies
               run: npm ci
 
+            # Same command as `npm run lint-check`, so CI and local can't drift (this used to skip .vue files)
             - name: Run Stylelint
-              run: npx stylelint **/*.{css,scss}
+              run: npm run lint:stylelint
 
 
     site-prettier:
@@ -59,7 +60,7 @@ jobs:
               run: npm ci
 
             - name: Run Prettier
-              run: npx prettier --check .
+              run: npm run lint:prettier
 
 
     eslint:
@@ -85,7 +86,7 @@ jobs:
               run: npm ci
 
             - name: Run ESLint
-              run: npx eslint .
+              run: npm run lint:eslint
 
 
     data-prettier:
