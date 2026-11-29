@@ -166,7 +166,7 @@ const isVisible = useRevealOnScroll(sectionRef);
 }
 
 .hac-dbdfc {
-    --card-accent: var(--dark-4);
+    --card-accent: #666;
 }
 
 .hac-gh {
