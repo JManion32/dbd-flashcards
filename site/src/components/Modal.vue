@@ -95,8 +95,7 @@ onUnmounted(() => {
     display: flex;
     flex-direction: column;
     gap: 1rem;
-    min-height: 30rem;
-    max-height: 50rem;
+    max-height: min(50rem, 90dvh);
 }
 
 .modal-close-container {

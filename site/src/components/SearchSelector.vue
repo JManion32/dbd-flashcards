@@ -44,8 +44,13 @@ const listStyle = ref<Record<string, string>>({});
 function place() {
     if (!box.value) return;
     const rect = box.value.getBoundingClientRect();
-    const below = innerHeight - rect.bottom - GAP * 2;
-    const above = rect.top - GAP * 2;
+    // On phones the keyboard covers the bottom of the page without shrinking innerHeight, so measure
+    // against the visual viewport (the part actually on screen) instead
+    const viewport = visualViewport;
+    const visibleTop = viewport?.offsetTop ?? 0;
+    const visibleBottom = viewport ? viewport.offsetTop + viewport.height : innerHeight;
+    const below = visibleBottom - rect.bottom - GAP * 2;
+    const above = rect.top - visibleTop - GAP * 2;
     const up = below < 200 && above > below;
     listStyle.value = {
         left: `${rect.left}px`,
@@ -55,14 +60,27 @@ function place() {
     };
 }
 
+// The keyboard opening or closing resizes the visual viewport, not the window
+function listen() {
+    addEventListener('scroll', place, true);
+    addEventListener('resize', place);
+    visualViewport?.addEventListener('resize', place);
+    visualViewport?.addEventListener('scroll', place);
+}
+
+function unlisten() {
+    removeEventListener('scroll', place, true);
+    removeEventListener('resize', place);
+    visualViewport?.removeEventListener('resize', place);
+    visualViewport?.removeEventListener('scroll', place);
+}
+
 watch(showSuggestions, (open) => {
     if (open) {
         place();
-        addEventListener('scroll', place, true);
-        addEventListener('resize', place);
+        listen();
     } else {
-        removeEventListener('scroll', place, true);
-        removeEventListener('resize', place);
+        unlisten();
     }
 });
 // Picking or removing chips can change the box's height
@@ -70,10 +88,7 @@ watch(
     () => props.activeValues.length,
     () => nextTick(place)
 );
-onBeforeUnmount(() => {
-    removeEventListener('scroll', place, true);
-    removeEventListener('resize', place);
-});
+onBeforeUnmount(unlisten);
 
 function add(item: string) {
     emit('selected', [...props.activeValues, item]);

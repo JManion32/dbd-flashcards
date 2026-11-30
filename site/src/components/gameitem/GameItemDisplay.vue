@@ -3,6 +3,7 @@ import '@/styles/modal.css';
 
 import survivorIcon from '@/assets/survivor-icon.webp';
 import killerIcon from '@/assets/killer-icon.webp';
+import bothIcon from '@/assets/both-icon.webp';
 
 import GameItemDisplayDesc from '@/components/gameitem/GameItemDisplayDesc.vue';
 import StatusEffect from '@/components/status-effect/StatusEffect.vue';
@@ -30,11 +31,11 @@ const statusEffect = computed(() => (isStatusEffect(props.gameItem) ? props.game
 
 const ownerLabel = computed(() => (gameItem.value ? gameItemOwnerLabel(gameItem.value) : ''));
 
-// The faint Killer/Survivor watermark. Status effects for both sides get none.
+// The faint Killer/Survivor watermark; items for both sides get the half-and-half badge
 const sideIcon = computed(() => {
     if (props.gameItem.side === 'Killer') return killerIcon;
     if (props.gameItem.side === 'Survivor') return survivorIcon;
-    return null;
+    return bothIcon;
 });
 
 // More Info: the status effects this item mentions, collapsed until asked for
@@ -154,9 +155,9 @@ watch(
             <span> v{{ props.gameItem.version }} </span>
         </div>
         <img
-            v-if="sideIcon"
             class="gid-side-icon"
             :src="sideIcon"
+            alt=""
         />
     </div>
 </template>
@@ -304,8 +305,10 @@ watch(
 }
 
 .gid-side-icon {
-    height: 20rem;
-    width: 20rem;
+    /* Scales with the modal, so a short card doesn't need extra height to fit it */
+    height: min(20rem, 85%);
+    aspect-ratio: 1;
+    object-fit: contain;
     position: absolute;
     bottom: 0;
     right: 0;
