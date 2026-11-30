@@ -16,10 +16,6 @@ import SearchSelector from '@/components/SearchSelector.vue';
 import { filterStudyPool } from '@/utils/filterStudyPool';
 import { useData } from '@/stores/useData';
 
-const props = defineProps<{
-    sidebar?: boolean;
-}>();
-
 const visible = ref(false);
 // Owner pickers live in a collapsed section so the main options don't shift as Side/Type change
 const advancedOpen = ref(false);
@@ -104,7 +100,6 @@ function restoreDefaults() {
 <template>
     <button
         class="study-btn"
-        :class="{ 'study-btn-sidebar': props.sidebar }"
         @click="visible = true"
     >
         Study
@@ -213,17 +208,6 @@ function restoreDefaults() {
     </Modal>
 </template>
 <style scoped>
-.study-btn-sidebar {
-    width: 80%;
-    font-size: 1.5rem;
-    padding: 0.85rem;
-    border-radius: 1rem;
-
-    &:hover {
-        scale: 1.03;
-    }
-}
-
 .modal-content .start-study-subtitle {
     margin: 0.25rem 0 0;
     color: var(--dim-text);
