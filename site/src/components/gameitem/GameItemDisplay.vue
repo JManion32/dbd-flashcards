@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import '@/styles/modal.css';
+import '@/styles/collapse.css';
 
 import survivorIcon from '@/assets/survivor-icon.webp';
 import killerIcon from '@/assets/killer-icon.webp';
@@ -121,16 +122,23 @@ watch(
                     :size="18"
                 />
             </button>
+            <!-- Always rendered so it (and the modal around it) can grow and shrink smoothly;
+                 inert while closed so its contents can't be tabbed to -->
             <div
-                v-show="moreInfoOpen"
-                class="more-info-list"
+                class="collapse"
+                :class="{ open: moreInfoOpen }"
+                :inert="!moreInfoOpen"
             >
-                <StatusEffect
-                    v-for="mentioned in statusEffects"
-                    :key="mentioned.id"
-                    :status-effect="mentioned"
-                    compact
-                />
+                <div class="collapse-inner">
+                    <div class="more-info-list">
+                        <StatusEffect
+                            v-for="mentioned in statusEffects"
+                            :key="mentioned.id"
+                            :status-effect="mentioned"
+                            compact
+                        />
+                    </div>
+                </div>
             </div>
         </div>
         <p
@@ -234,9 +242,11 @@ watch(
 }
 
 .more-info {
+    --collapse-gap: 0.75rem;
+
     display: flex;
     flex-direction: column;
-    gap: 0.75rem;
+    gap: var(--collapse-gap);
     margin: 0;
 }
 
