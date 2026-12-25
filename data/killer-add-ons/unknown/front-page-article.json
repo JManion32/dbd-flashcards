@@ -11,5 +11,5 @@
             "content": "Breaking a Pallet or Breakable Wall decreases the time until the next [Hallucination] spawns by [50%]."
         }
     ],
-    "version": "10.3.0"
+    "version": "7.6.0"
 }

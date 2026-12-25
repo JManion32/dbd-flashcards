@@ -11,5 +11,5 @@
             "content": "Destroying a [Turret] causes all Survivors within [16m] to suffer [Blindness] for [25s]."
         }
     ],
-    "version": "10.3.0"
+    "version": "7.2.0"
 }

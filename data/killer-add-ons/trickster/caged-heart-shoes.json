@@ -11,5 +11,5 @@
             "content": "When you basic-break a Pallet or Breakable Wall or damage a Generator, the next time you enter the [Throw State], your movement speed in it is increased by [5%] for [10s]."
         }
     ],
-    "version": "10.3.0"
+    "version": "9.5.0"
 }
