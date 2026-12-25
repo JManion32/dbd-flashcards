@@ -52,11 +52,15 @@ function place() {
     const below = visibleBottom - rect.bottom - GAP * 2;
     const above = rect.top - visibleTop - GAP * 2;
     const up = below < 200 && above > below;
+    // Always placed by its top edge, from the same rect: a `bottom` offset would need the layout viewport's
+    // height, which innerHeight doesn't give on phones while the keyboard is open (it put the list far
+    // above the box). Opening upward, `translate` lifts the list by its own height.
     listStyle.value = {
         left: `${rect.left}px`,
         maxWidth: `${rect.width}px`,
         maxHeight: `min(var(--suggestions-max-height), ${up ? above : below}px)`,
-        ...(up ? { bottom: `${innerHeight - rect.top + GAP}px` } : { top: `${rect.bottom + GAP}px` }),
+        top: `${up ? rect.top - GAP : rect.bottom + GAP}px`,
+        translate: up ? '0 -100%' : 'none',
     };
 }
 
@@ -344,7 +348,12 @@ function onKeydown(event: KeyboardEvent) {
     background: var(--dark-2);
     border: 1px solid var(--dark-4);
     box-shadow: 0 0.5rem 1.5rem rgb(0 0 0 / 50%);
-    transition: var(--site-transition);
+
+    /* Not --site-transition (all): position changes (the keyboard sliding in, scrolling) must apply at once,
+       or the list glides after the box */
+    transition:
+        opacity var(--site-transition-time) ease,
+        transform var(--site-transition-time) ease;
 }
 
 .suggestion {
@@ -361,11 +370,6 @@ function onKeydown(event: KeyboardEvent) {
         color: var(--standard-white);
         background: var(--dark-4);
     }
-}
-
-.suggestions-enter-active,
-.suggestions-leave-active {
-    transition: var(--site-transition);
 }
 
 .suggestions-enter-from,

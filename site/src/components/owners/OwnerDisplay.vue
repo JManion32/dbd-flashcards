@@ -1,11 +1,12 @@
 <script setup lang="ts">
 import '@/styles/collapse.css';
 
-import { computed } from 'vue';
+import { computed, ref } from 'vue';
 import { ChevronDown } from 'lucide-vue-next';
 
 import GameItemModal from '@/components/gameitem/GameItemModal.vue';
 import GameItemDisplayText from '@/components/gameitem/GameItemDisplayText.vue';
+import { scrollAfterExpand } from '@/utils/scrollAfterExpand';
 import rarityOrder from '../../../../data/validation/rarities.json';
 
 import type { GameItem } from '@/types/gameItem';
@@ -34,10 +35,28 @@ const addOns = computed(() => byRarity(props.addOns ?? []));
 // Add-ons start hidden so the page opens as a short list of each item's variants
 // v-model:add-ons-open lets the page open or close every box at once (Expand All / Collapse All)
 const addOnsOpen = defineModel<boolean>('addOnsOpen', { default: false });
+
+// Opening one box's add-ons scrolls that box to the top of the page (Expand All doesn't scroll)
+const box = ref<HTMLElement>();
+const addOnsCollapse = ref<HTMLElement>();
+function toggleAddOns() {
+    // Read before setting: the page owns the value, so addOnsOpen doesn't change until it re-renders
+    const opening = !addOnsOpen.value;
+    addOnsOpen.value = opening;
+    const target = box.value;
+    if (opening && target && addOnsCollapse.value) {
+        scrollAfterExpand(addOnsCollapse.value, (smooth) =>
+            target.scrollIntoView({ behavior: smooth ? 'smooth' : 'instant', block: 'start' })
+        );
+    }
+}
 </script>
 
 <template>
-    <section class="owner-display-container">
+    <section
+        ref="box"
+        class="owner-display-container"
+    >
         <header class="owner-header">
             <h2 class="owner-title">
                 {{ props.name }}
@@ -70,7 +89,7 @@ const addOnsOpen = defineModel<boolean>('addOnsOpen', { default: false });
             <button
                 class="owner-section-toggle"
                 :aria-expanded="addOnsOpen"
-                @click="addOnsOpen = !addOnsOpen"
+                @click="toggleAddOns"
             >
                 Add-Ons
                 <ChevronDown
@@ -81,6 +100,7 @@ const addOnsOpen = defineModel<boolean>('addOnsOpen', { default: false });
             </button>
             <!-- Always rendered so it can animate; inert while closed so its cards can't be tabbed to -->
             <div
+                ref="addOnsCollapse"
                 class="collapse"
                 :class="{ open: addOnsOpen }"
                 :inert="!addOnsOpen"
@@ -102,6 +122,8 @@ const addOnsOpen = defineModel<boolean>('addOnsOpen', { default: false });
 
 <style scoped>
 .owner-display-container {
+    /* Clears the fixed 4rem header when the box is scrolled to the top */
+    scroll-margin-top: 5rem;
     display: flex;
     flex-direction: column;
     gap: 2rem;

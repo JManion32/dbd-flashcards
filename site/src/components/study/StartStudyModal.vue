@@ -14,11 +14,24 @@ import Modal from '@/components/Modal.vue';
 import OptionSelector from '@/components/OptionSelector.vue';
 import SearchSelector from '@/components/SearchSelector.vue';
 import { filterStudyPool } from '@/utils/filterStudyPool';
+import { scrollAfterExpand } from '@/utils/scrollAfterExpand';
 import { useData } from '@/stores/useData';
 
 const visible = ref(false);
 // Owner pickers live in a collapsed section so the main options don't shift as Side/Type change
 const advancedOpen = ref(false);
+
+// Opening Advanced scrolls the modal to the bottom, so its pickers come into view
+const advancedCollapse = ref<HTMLElement>();
+function toggleAdvanced() {
+    advancedOpen.value = !advancedOpen.value;
+    const scroller = advancedCollapse.value?.closest('.modal-content');
+    if (advancedOpen.value && advancedCollapse.value && scroller) {
+        scrollAfterExpand(advancedCollapse.value, (smooth) =>
+            scroller.scrollTo({ top: scroller.scrollHeight, behavior: smooth ? 'smooth' : 'instant' })
+        );
+    }
+}
 const router = useRouter();
 const { combinedGameItems, survivors, killers, items } = useData();
 
@@ -143,7 +156,7 @@ function restoreDefaults() {
                     <button
                         class="advanced-toggle"
                         :aria-expanded="advancedOpen"
-                        @click="advancedOpen = !advancedOpen"
+                        @click="toggleAdvanced"
                     >
                         <span
                             class="chevron"
@@ -153,6 +166,7 @@ function restoreDefaults() {
                         <span class="advanced-label">Advanced</span>
                     </button>
                     <div
+                        ref="advancedCollapse"
                         class="collapse"
                         :class="{ open: advancedOpen }"
                         :inert="!advancedOpen"
