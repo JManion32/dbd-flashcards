@@ -19,19 +19,6 @@ export const routeMeta = {
         description: 'Quiz yourself on Dead by Daylight perks and add-ons with flashcards.',
         noindex: true,
     },
-    '/killers': {
-        title: 'All Dead by Daylight Killers | DBD Flashcards',
-        description:
-            'Browse every Killer in Dead by Daylight, with their perks and add-ons. Study each Killer as flashcards.',
-        // Remove once the page has content, so search engines don't index an empty page
-        noindex: true,
-    },
-    '/survivors': {
-        title: 'All Dead by Daylight Survivors | DBD Flashcards',
-        description: 'Browse every Survivor in Dead by Daylight, with their perks. Study each Survivor as flashcards.',
-        // Remove once the page has content, so search engines don't index an empty page
-        noindex: true,
-    },
     '/items': {
         title: 'All Dead by Daylight Items | DBD Flashcards',
         description:

@@ -14,8 +14,6 @@ import HomePage from '@/components/home/HomePage.vue';
 import StudyPage from '@/components/study/StudyPage.vue';
 import GameItemPage from '@/components/gameitem/GameItemPage.vue';
 import StatusEffectPage from '@/components/status-effect/StatusEffectPage.vue';
-import KillersPage from '@/components/owners/KillersPage.vue';
-import SurvivorsPage from '@/components/owners/SurvivorsPage.vue';
 import ItemsPage from '@/components/owners/ItemsPage.vue';
 
 import App from '@/App.vue';
@@ -74,16 +72,6 @@ const routes = [
         // Fill in defaults so a config saved in history before a field existed still works.
         props: () => ({ config: history.state?.config && { ...StudyConfigDefault, ...history.state.config } }),
         meta: routeMeta['/study'],
-    },
-    {
-        path: '/killers',
-        component: KillersPage,
-        meta: routeMeta['/killers'],
-    },
-    {
-        path: '/survivors',
-        component: SurvivorsPage,
-        meta: routeMeta['/survivors'],
     },
     {
         path: '/items',

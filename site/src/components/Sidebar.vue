@@ -1,7 +1,5 @@
 <script setup lang="ts">
 import StartStudyModal from '@/components/study/StartStudyModal.vue';
-import killerIcon from '@/assets/killer-icon.webp';
-import survivorIcon from '@/assets/survivor-icon.webp';
 import { getGameItemImage } from '@/utils/resolveGameItemImg';
 import { Menu } from 'lucide-vue-next';
 import { computed, ref } from 'vue';
@@ -13,8 +11,6 @@ const route = useRoute();
 // Keyed by the first part of the path, so /perks/agitation still shows "Perks"
 const pageTitles: Record<string, string> = {
     '/': 'Home',
-    '/killers': 'Killers',
-    '/survivors': 'Survivors',
     '/items': 'Items',
     '/perks': 'Perks',
     '/add-ons': 'Add-Ons',
@@ -32,25 +28,12 @@ interface NavLink {
     zoom?: number;
 }
 
-// Grouped so the list reads as two short sections instead of one long column
-const navGroups: { label: string; links: NavLink[] }[] = [
-    {
-        label: 'Characters',
-        links: [
-            { to: '/killers', label: 'Killers', icon: killerIcon },
-            { to: '/survivors', label: 'Survivors', icon: survivorIcon },
-        ],
-    },
-    {
-        label: 'Loadout',
-        links: [
-            { to: '/items', label: 'Items', icon: getGameItemImage('camping-aid-kit'), zoom: 1.35 },
-            { to: '/perks', label: 'Perks', icon: getGameItemImage('adrenaline'), zoom: 1.6 },
-            { to: '/add-ons', label: 'Add-Ons', icon: getGameItemImage('heavy-duty-battery'), zoom: 1.25 },
-            { to: '/offerings', label: 'Offerings', icon: getGameItemImage('ebony-memento-mori'), zoom: 1.05 },
-            { to: '/status-effects', label: 'Status Effects', icon: getGameItemImage('haste'), zoom: 1.35 },
-        ],
-    },
+const navLinks: NavLink[] = [
+    { to: '/items', label: 'Items', icon: getGameItemImage('camping-aid-kit'), zoom: 1.35 },
+    { to: '/perks', label: 'Perks', icon: getGameItemImage('adrenaline'), zoom: 1.6 },
+    { to: '/add-ons', label: 'Add-Ons', icon: getGameItemImage('heavy-duty-battery'), zoom: 1.25 },
+    { to: '/offerings', label: 'Offerings', icon: getGameItemImage('ebony-memento-mori'), zoom: 1.05 },
+    { to: '/status-effects', label: 'Status Effects', icon: getGameItemImage('haste'), zoom: 1.35 },
 ];
 
 const open = ref(false);
@@ -105,26 +88,19 @@ function close() {
             </RouterLink>
             <hr class="sidebar-divider" />
             <nav class="sidebar-nav">
-                <section
-                    v-for="group in navGroups"
-                    :key="group.label"
-                    class="sidebar-group"
+                <RouterLink
+                    v-for="link in navLinks"
+                    :key="link.to"
+                    class="sidebar-link"
+                    :to="link.to"
+                    @click="close"
                 >
-                    <h3 class="sidebar-group-label">{{ group.label }}</h3>
-                    <RouterLink
-                        v-for="link in group.links"
-                        :key="link.to"
-                        class="sidebar-link"
-                        :to="link.to"
-                        @click="close"
-                    >
-                        <span
-                            class="sidebar-link-icon"
-                            :style="{ '--icon': `url(${link.icon})`, '--zoom': link.zoom ?? 1 }"
-                        />
-                        {{ link.label }}
-                    </RouterLink>
-                </section>
+                    <span
+                        class="sidebar-link-icon"
+                        :style="{ '--icon': `url(${link.icon})`, '--zoom': link.zoom ?? 1 }"
+                    />
+                    {{ link.label }}
+                </RouterLink>
             </nav>
             <div
                 class="sidebar-study"
@@ -259,22 +235,7 @@ function close() {
 .sidebar-nav {
     display: flex;
     flex-direction: column;
-    gap: 2rem;
-}
-
-.sidebar-group {
-    display: flex;
-    flex-direction: column;
     gap: 0.5rem;
-}
-
-.sidebar-group-label {
-    margin: 0 0 0.35rem 1rem;
-    font-size: 0.8rem;
-    font-weight: 800;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--outline-gray);
 }
 
 .sidebar-link {
