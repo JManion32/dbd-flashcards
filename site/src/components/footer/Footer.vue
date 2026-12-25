@@ -6,7 +6,6 @@ import PrivacyPolicyModal from '@/components/footer/PrivacyPolicyModal.vue';
 import WhatsNewModal from '@/components/footer/WhatsNewModal.vue';
 import TwitchLink from '@/components/footer/TwitchLink.vue';
 
-import { siteSections } from '@/siteSections';
 import { useRoute } from 'vue-router';
 
 const route = useRoute();
@@ -16,23 +15,10 @@ const route = useRoute();
         class="footer-container"
         :style="route.path === '/study' ? { flexDirection: 'row', padding: '0.5rem 1rem' } : {}"
     >
-        <!-- The main sections first, as plain links on every page (see siteSections.ts) -->
-        <nav
+        <div
             v-if="route.path !== '/study'"
             class="footer-links-container"
         >
-            <template
-                v-for="section in siteSections"
-                :key="section.path"
-            >
-                <RouterLink
-                    class="footer-link"
-                    :to="section.path"
-                >
-                    {{ section.label }}
-                </RouterLink>
-                <span>•</span>
-            </template>
             <AboutModal />
             <span>•</span>
             <PrivacyPolicyModal />
@@ -46,7 +32,7 @@ const route = useRoute();
             >
                 GitHub
             </a>
-        </nav>
+        </div>
         <HelpModal v-if="route.path === '/study'" />
         <TwitchLink />
     </div>
