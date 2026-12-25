@@ -18,7 +18,6 @@ const focused = ref(false);
 const highlighted = ref(0);
 const input = ref<HTMLInputElement>();
 const list = ref<HTMLUListElement>();
-const box = ref<HTMLDivElement>();
 const listId = useId();
 
 // Unpicked items containing the query, names that start with it first
@@ -36,63 +35,22 @@ const suggestions = computed(() => {
 
 const showSuggestions = computed(() => focused.value && suggestions.value.length > 0);
 
-// The list is teleported to <body> so the modal's scroll area can't clip it. It sits under the box,
-// or above it when there's more room there.
-const GAP = 6;
-const listStyle = ref<Record<string, string>>({});
-
-function place() {
-    if (!box.value) return;
-    const rect = box.value.getBoundingClientRect();
-    // On phones the keyboard covers the bottom of the page without shrinking innerHeight, so measure
-    // against the visual viewport (the part actually on screen) instead
-    const viewport = visualViewport;
-    const visibleTop = viewport?.offsetTop ?? 0;
-    const visibleBottom = viewport ? viewport.offsetTop + viewport.height : innerHeight;
-    const below = visibleBottom - rect.bottom - GAP * 2;
-    const above = rect.top - visibleTop - GAP * 2;
-    const up = below < 200 && above > below;
-    // Always placed by its top edge, from the same rect: a `bottom` offset would need the layout viewport's
-    // height, which innerHeight doesn't give on phones while the keyboard is open (it put the list far
-    // above the box). Opening upward, `translate` lifts the list by its own height.
-    listStyle.value = {
-        left: `${rect.left}px`,
-        maxWidth: `${rect.width}px`,
-        maxHeight: `min(var(--suggestions-max-height), ${up ? above : below}px)`,
-        top: `${up ? rect.top - GAP : rect.bottom + GAP}px`,
-        translate: up ? '0 -100%' : 'none',
-    };
-}
-
-// The keyboard opening or closing resizes the visual viewport, not the window
-function listen() {
-    addEventListener('scroll', place, true);
-    addEventListener('resize', place);
-    visualViewport?.addEventListener('resize', place);
-    visualViewport?.addEventListener('scroll', place);
-}
-
-function unlisten() {
-    removeEventListener('scroll', place, true);
-    removeEventListener('resize', place);
-    visualViewport?.removeEventListener('resize', place);
-    visualViewport?.removeEventListener('scroll', place);
+// The list sits right under the box, inside the same scroll area (positioned by CSS, not measured, so a phone
+// keyboard opening can't throw it off). Once open, scroll just enough to bring all of it on screen, again
+// whenever the keyboard changes how much of the screen is visible.
+function revealList() {
+    nextTick(() => list.value?.scrollIntoView({ block: 'nearest' }));
 }
 
 watch(showSuggestions, (open) => {
     if (open) {
-        place();
-        listen();
+        revealList();
+        visualViewport?.addEventListener('resize', revealList);
     } else {
-        unlisten();
+        visualViewport?.removeEventListener('resize', revealList);
     }
 });
-// Picking or removing chips can change the box's height
-watch(
-    () => props.activeValues.length,
-    () => nextTick(place)
-);
-onBeforeUnmount(unlisten);
+onBeforeUnmount(() => visualViewport?.removeEventListener('resize', revealList));
 
 function add(item: string) {
     emit('selected', [...props.activeValues, item]);
@@ -175,7 +133,6 @@ function onKeydown(event: KeyboardEvent) {
         <div class="search-anchor">
             <!-- Clicking anywhere in the box (not just the input) starts typing -->
             <div
-                ref="box"
                 class="search-box"
                 @click="input?.focus()"
             >
@@ -209,33 +166,30 @@ function onKeydown(event: KeyboardEvent) {
                     @keydown="onKeydown"
                 />
             </div>
-            <Teleport to="body">
-                <Transition name="suggestions">
-                    <ul
-                        v-if="showSuggestions"
-                        :id="listId"
-                        ref="list"
-                        class="suggestions"
-                        :style="listStyle"
-                        role="listbox"
+            <Transition name="suggestions">
+                <ul
+                    v-if="showSuggestions"
+                    :id="listId"
+                    ref="list"
+                    class="suggestions"
+                    role="listbox"
+                >
+                    <!-- mousedown.prevent keeps focus in the input, so the list doesn't close before the click lands -->
+                    <li
+                        v-for="(item, i) in suggestions"
+                        :key="item"
+                        class="suggestion"
+                        :class="{ highlighted: i === highlighted }"
+                        role="option"
+                        :aria-selected="i === highlighted"
+                        @mousedown.prevent
+                        @mouseenter="highlighted = i"
+                        @click="add(item)"
                     >
-                        <!-- mousedown.prevent keeps focus in the input, so the list doesn't close before the click lands -->
-                        <li
-                            v-for="(item, i) in suggestions"
-                            :key="item"
-                            class="suggestion"
-                            :class="{ highlighted: i === highlighted }"
-                            role="option"
-                            :aria-selected="i === highlighted"
-                            @mousedown.prevent
-                            @mouseenter="highlighted = i"
-                            @click="add(item)"
-                        >
-                            {{ item }}
-                        </li>
-                    </ul>
-                </Transition>
-            </Teleport>
+                        {{ item }}
+                    </li>
+                </ul>
+            </Transition>
         </div>
     </div>
 </template>
@@ -333,13 +287,20 @@ function onKeydown(event: KeyboardEvent) {
     height: 2rem;
 }
 
-.suggestions {
-    /* Five rows tall (row = line-height + padding), the rest scrolls */
-    --suggestions-max-height: calc(5 * 2.5rem + 0.7rem + 2px);
+.search-anchor {
+    position: relative;
+}
 
-    position: fixed;
+/* Always directly under the box, as wide as it up to 16rem */
+.suggestions {
+    position: absolute;
+    top: calc(100% + 0.4rem);
+    left: 0;
     z-index: 1001;
-    width: 16rem;
+    width: min(16rem, 100%);
+
+    /* Five rows tall (row = line-height + padding), the rest scrolls */
+    max-height: calc(5 * 2.5rem + 0.7rem + 2px);
     overflow-y: auto;
     margin: 0;
     padding: 0.35rem;
@@ -348,9 +309,6 @@ function onKeydown(event: KeyboardEvent) {
     background: var(--dark-2);
     border: 1px solid var(--dark-4);
     box-shadow: 0 0.5rem 1.5rem rgb(0 0 0 / 50%);
-
-    /* Not --site-transition (all): position changes (the keyboard sliding in, scrolling) must apply at once,
-       or the list glides after the box */
     transition:
         opacity var(--site-transition-time) ease,
         transform var(--site-transition-time) ease;
