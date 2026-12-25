@@ -1,5 +1,10 @@
 [
     {
+        "title": "Merry Christmas!",
+        "date": "2026-12-25",
+        "desc": "The site is officially done! (for now). Every item now includes the last version it was updated. Looking forward, I will maintain the site and keep the data current. Big goal for 2027: an API!"
+    },
+    {
         "title": "Cleanup and Status Effects",
         "date": "2026-11-26",
         "desc": "Polishing things up! Added a sidebar to enhance site navigation and prepare it for the addition of more pages. Added status effects to perks/add-ons, as well as a standalone page for them. Added v10.3.0 changes, and a version field for all data. More to come!"
