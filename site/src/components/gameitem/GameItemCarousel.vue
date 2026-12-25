@@ -412,7 +412,9 @@ function onCardClickCapture(event: MouseEvent, offset: number) {
 .carousel-viewport {
     position: relative;
     width: 100%;
-    height: 17rem;
+
+    /* The 10rem card plus room for its drop shadow below */
+    height: 13.5rem;
     perspective: 75rem;
     overflow: hidden;
     cursor: grab;

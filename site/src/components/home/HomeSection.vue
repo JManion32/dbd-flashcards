@@ -54,7 +54,6 @@ const isVisible = useRevealOnScroll(sectionRef);
 .home-section-container {
     scroll-margin-top: 6rem;
     margin-top: 3rem;
-    height: 20rem;
     width: var(--home-section-width);
 }
 
@@ -64,6 +63,7 @@ const isVisible = useRevealOnScroll(sectionRef);
     justify-content: space-between;
     align-items: center;
     width: 100%;
+    margin-bottom: 1.25rem;
 }
 
 .section-header {
