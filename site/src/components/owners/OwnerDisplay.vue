@@ -130,7 +130,7 @@ const addOnsOpen = defineModel<boolean>('addOnsOpen', { default: false });
     margin: 0;
     max-width: 60rem;
     color: var(--dim-text);
-    font-size: 1rem;
+    font-size: 1.2rem;
     font-weight: 600;
 }
 
@@ -177,6 +177,7 @@ const addOnsOpen = defineModel<boolean>('addOnsOpen', { default: false });
     font-weight: 900;
     cursor: pointer;
     transition: var(--site-transition);
+    margin-top: 0.5rem;
 
     &:hover {
         text-shadow: var(--small-text-glow);

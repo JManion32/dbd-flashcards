@@ -137,7 +137,7 @@ const rarityColor = computed(() => {
     & .display-card-title {
         overflow: hidden;
         text-align: left;
-        font-size: 0.95rem;
+        font-size: 1rem;
         white-space: nowrap;
         text-overflow: ellipsis; /* only if the grid can't give it room, e.g. a very narrow phone */
     }
