@@ -83,7 +83,7 @@ function close() {
                 />
                 <span class="sidebar-home-text">
                     <span class="sidebar-home-title">DBD Flashcards</span>
-                    <span class="sidebar-home-subtitle">Learn all of Dead by Daylight!</span>
+                    <span class="sidebar-home-subtitle">Master the fog!</span>
                 </span>
             </RouterLink>
             <hr class="sidebar-divider" />

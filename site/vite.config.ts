@@ -6,6 +6,7 @@ import { fileURLToPath, URL } from 'node:url';
 import { defineConfig, type Plugin } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
 import { routeMeta, SITE_URL, type PageMeta } from './src/routeMeta.ts';
+import { siteSections } from './src/siteSections.ts';
 import { escapeHtml, gameItemHtml, gameItemMeta, gameItemPath } from './src/utils/gameItemSeo.ts';
 import { statusEffectHtml, statusEffectMeta, statusEffectPath } from './src/utils/statusEffectSeo.ts';
 import type { GameItem } from './src/types/gameItem.ts';
@@ -109,6 +110,17 @@ function renderPage(html: string, path: string, meta: PageMeta, body = '') {
     return page;
 }
 
+// The home page's content for crawlers: what the site is, then each main section with its description
+function homeHtml() {
+    const sections = siteSections
+        .map(({ path, label }) => {
+            const description = escapeHtml((routeMeta as Record<string, PageMeta>)[path].description);
+            return `<li><h2><a href="${path}">${escapeHtml(label)}</a></h2><p>${description}</p></li>`;
+        })
+        .join('');
+    return `<article><h1>DBD Flashcards</h1><p>${escapeHtml(routeMeta['/'].description)}</p><nav><ul>${sections}</ul></nav></article>`;
+}
+
 // Writes a `<route>.html` (served by nginx `try_files $uri $uri.html`) for every route, perk, add-on,
 // offering, and status effect with its own head, so crawlers don't see every page as the home page. Also writes sitemap.xml.
 function routeHtml(): Plugin {
@@ -122,6 +134,9 @@ function routeHtml(): Plugin {
                 if (index?.type !== 'asset') return;
                 const html = String(index.source);
                 const sitemap: { path: string; lastmod?: string }[] = [];
+
+                // index.html itself is the home page; it gets the home content in place
+                index.source = renderPage(html, '/', routeMeta['/'], homeHtml());
 
                 for (const [path, meta] of Object.entries(routeMeta) as [string, PageMeta][]) {
                     if (!meta.noindex) sitemap.push({ path });
